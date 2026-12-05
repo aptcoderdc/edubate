@@ -1,4 +1,10 @@
 User-agent: *
 Allow: /
+# Internal brand-kit material (letterhead, guidelines, banners, raw fonts) is not website content.
+Disallow: /assets/brand-kit/Edubate-Brand-Guidelines.pdf
+Disallow: /assets/brand-kit/README.md
+Disallow: /assets/brand-kit/03-social-thumbnails/
+Disallow: /assets/brand-kit/04-documents-presentations/
+Disallow: /assets/brand-kit/05-fonts/
 
 Sitemap: https://www.edubate.in/sitemap.xml
