@@ -4,7 +4,7 @@
 (function () {
   'use strict';
 
-  var GA_MEASUREMENT_ID = ''; // e.g. 'G-XXXXXXXXXX'
+  var GA_MEASUREMENT_ID = 'G-C2V6JTYZJ3';
   var LIVE_HOSTS = ['www.edubate.in', 'edubate.in'];
 
   if (!GA_MEASUREMENT_ID || LIVE_HOSTS.indexOf(window.location.hostname) === -1) return;
