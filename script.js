@@ -100,6 +100,23 @@
     });
   });
 
+  // Below-the-fold walkthrough videos: download and start only when they come near the viewport.
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('video[data-autoplay-visible]').forEach((v) => {
+    const b = v.closest('figure') && v.closest('figure').querySelector('.video-toggle');
+    if (reduceMotion) return; // the toggle above already shows "Play"
+    const start = () => {
+      v.preload = 'auto';
+      const p = v.play();
+      if (p && p.catch) p.catch(() => { if (b) { b.textContent = 'Play'; b.setAttribute('aria-label', 'Play walkthrough'); } });
+    };
+    if (!('IntersectionObserver' in window)) { start(); return; }
+    const io = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) { io.disconnect(); start(); }
+    }, { rootMargin: '300px 0px' });
+    io.observe(v);
+  });
+
   // ---------- Demo portal pop-up (home) ----------
   const demoModal = document.getElementById('demo-portal-modal');
   const demoSeg = demoModal ? Array.from(demoModal.querySelectorAll('[data-demo-org]')) : [];

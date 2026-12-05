@@ -1,0 +1,30 @@
+# Edubate
+
+> Edubate is a white-labeled SaaS learning platform (LMS), described as a "Learning Experiential Platform", for schools, colleges and universities, coaching institutes, incubators and franchise networks, and corporate training teams. Each institution runs Edubate on its own branded portal. Edubate is an initiative of SNN Eduworld Pvt. Ltd., Noida, India.
+
+Key facts:
+
+- Six classroom formats, seven user roles, five AI tools with human review before learners see AI output, a live classroom, AI content safety and an admissions CRM with Razorpay payments.
+- Plans: Edubate Premium ₹5,999, Edubate Pro ₹12,999 and Edubate Max ₹24,999 per month (excluding 18% GST); yearly billing gives 2 months free; 0% commission on admissions.
+- Contact: hello@edubate.in, +91-9318497057, C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309, India.
+
+## Main pages
+
+- [Home](https://www.edubate.in/): overview of the platform, comparison by organization type and an interactive demo portal
+- [Features](https://www.edubate.in/features.html): classroom formats, roles, AI tools, live classroom, content safety, admissions CRM and integrations
+- [Pricing](https://www.edubate.in/pricing.html): Premium, Pro and Max plans with monthly and yearly billing and a full feature comparison
+- [About](https://www.edubate.in/about.html): vision, mission, ecosystem partners and SNN Eduworld Pvt. Ltd.
+- [Book a demo / Contact](https://www.edubate.in/contact.html): demo request, office address and contact details
+
+## Solutions by organization type
+
+- [Schools (K-12)](https://www.edubate.in/solutions/schools.html): one safe, branded portal for classes, homework, notices, admissions and reports
+- [Colleges & Universities](https://www.edubate.in/solutions/colleges.html): department and campus hierarchy, role-based dashboards and rubric-based assessment
+- [Coaching Institutes](https://www.edubate.in/solutions/coaching.html): enquiry-to-enrolment CRM, AI-built notes and test series, every batch format
+- [Incubators & Franchise Networks](https://www.edubate.in/solutions/incubators.html): one playbook pushed to every cohort and centre, with a head-office view
+- [Corporate L&D & Others](https://www.edubate.in/solutions/general.html): a branded training portal for employee training and independent educators
+
+## Legal
+
+- [Privacy Policy](https://www.edubate.in/privacy.html)
+- [Terms & Conditions](https://www.edubate.in/terms.html)
