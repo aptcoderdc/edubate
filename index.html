@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edubate — White-Label LMS for Schools, Colleges, Coaching & Training</title>
+  <meta name="description" content="Edubate is a white-labeled SaaS LMS: 6 classroom formats, 7 roles, 5 AI tools, admissions with Razorpay, moderated discussions and EduCoins — on your own branded portal." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Edubate" />
+  <meta property="og:title" content="Edubate — White-Label LMS for Schools, Colleges, Coaching & Training" />
+  <meta property="og:description" content="Edubate is a white-labeled SaaS LMS: 6 classroom formats, 7 roles, 5 AI tools, admissions with Razorpay, moderated discussions and EduCoins — on your own branded portal." />
+  <meta property="og:image" content="og-image-1200x630.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="og-image-1200x630.png" />
+  <meta name="theme-color" content="#1D4ED8" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="favicon-32x32.png" type="image/png" sizes="32x32" />
+  <link rel="icon" href="favicon-16x16.png" type="image/png" sizes="16x16" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <link rel="preload" href="assets/fonts/sora-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{sky:{50:'#F0F9FF',100:'#E0F2FE',200:'#BAE6FD',400:'#38BDF8',500:'#0EA5E9',600:'#0284C7',700:'#1D4ED8'},sun:{100:'#FEF9C3',400:'#FACC15',500:'#EAB308'},ink:'#0B1A3A',brand:'#1D4ED8'},maxWidth:{site:'76rem'}}}};</script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-base="">
+
+<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-white focus:px-3 focus:py-2">Skip to content</a>
+<header class="site-nav sticky top-0 z-40">
+  <div class="mx-auto flex max-w-site items-center justify-between gap-6 px-5 py-3.5 lg:px-8">
+    <a href="index.html" class="flex items-center gap-2.5" aria-label="Edubate home">
+      <img class="brand-logo" src="assets/brand-kit/01-logo/svg/edubate-logo-horizontal-color.svg" alt="Edubate" width="160" height="30" />
+    </a>
+    <nav class="hidden items-center gap-7 lg:flex" aria-label="Primary">
+        <a href="index.html" class="nav-link" aria-current="page">Home</a>
+        <a href="features.html" class="nav-link">Features</a>
+        <a href="pricing.html" class="nav-link">Pricing</a>
+        <div class="org-dropdown relative">
+          <button type="button" class="org-dropdown-btn nav-link flex items-center gap-1" aria-haspopup="true" aria-expanded="false">Solutions
+            <svg class="org-chevron h-4 w-4 text-sky-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="org-dropdown-menu glass-strong absolute left-1/2 top-full mt-3 w-[22rem] -translate-x-1/2 rounded-2xl p-2" role="menu" aria-label="Solutions">
+            <p class="px-3 pb-1 pt-2 text-[11px] font-bold uppercase tracking-[.14em] text-slate-500">Choose your organization</p>
+            <a href="solutions/schools.html" role="menuitem" data-org-route="school" class="org-item"><span class="ic">K12</span><span><span class="block text-sm font-bold text-ink">Schools (K-12)</span><span class="block text-xs text-slate-500">One safe, branded portal for every grade and section.</span></span></a>
+            <a href="solutions/colleges.html" role="menuitem" data-org-route="college" class="org-item"><span class="ic">UNI</span><span><span class="block text-sm font-bold text-ink">Colleges & Universities</span><span class="block text-xs text-slate-500">Departments, campuses and consistent assessment on one platform.</span></span></a>
+            <a href="solutions/coaching.html" role="menuitem" data-org-route="coaching" class="org-item"><span class="ic">CI</span><span><span class="block text-sm font-bold text-ink">Coaching Institutes</span><span class="block text-xs text-slate-500">Turn enquiries into enrolled, engaged students.</span></span></a>
+            <a href="solutions/incubators.html" role="menuitem" data-org-route="incubator" class="org-item"><span class="ic">INC</span><span><span class="block text-sm font-bold text-ink">Incubators & Franchise Networks</span><span class="block text-xs text-slate-500">Consistent quality across every cohort and centre.</span></span></a>
+            <a href="solutions/general.html" role="menuitem" data-org-route="other" class="org-item"><span class="ic">L&D</span><span><span class="block text-sm font-bold text-ink">Corporate L&D & Others</span><span class="block text-xs text-slate-500">A branded training portal, live in days.</span></span></a>
+          </div>
+        </div>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="contact.html#book" class="btn btn-sun hidden !py-2.5 sm:inline-flex">Book a Demo</a>
+      <button id="mobile-menu-btn" type="button" class="rounded-lg border border-slate-300 p-2 lg:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-width="2" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white px-5 py-3 lg:hidden">
+    <div class="flex flex-col text-sm text-ink">
+        <a href="index.html" class="py-2 font-semibold">Home</a>
+        <a href="features.html" class="py-2 font-semibold">Features</a>
+        <a href="pricing.html" class="py-2 font-semibold">Pricing</a>
+        <a href="about.html" class="py-2 font-semibold">About</a>
+        <a href="contact.html" class="py-2 font-semibold">Contact</a>
+      <div class="mt-2 border-t border-slate-200 pt-2">
+        <p class="py-1 text-[11px] font-bold uppercase tracking-[.14em] text-sky-700">Solutions</p>
+        <a href="solutions/schools.html" class="block py-1.5 pl-3 text-sm text-slate-700">Schools (K-12)</a>
+            <a href="solutions/colleges.html" class="block py-1.5 pl-3 text-sm text-slate-700">Colleges & Universities</a>
+            <a href="solutions/coaching.html" class="block py-1.5 pl-3 text-sm text-slate-700">Coaching Institutes</a>
+            <a href="solutions/incubators.html" class="block py-1.5 pl-3 text-sm text-slate-700">Incubators & Franchise Networks</a>
+            <a href="solutions/general.html" class="block py-1.5 pl-3 text-sm text-slate-700">Corporate L&D & Others</a>
+      </div>
+      <a href="contact.html#book" class="btn btn-sun mt-3">Book a Demo</a>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<!-- Ecosystem partners: directly under the navbar -->
+<section class="partners-band border-b border-slate-200 bg-white/80" aria-labelledby="partners-label">
+  <div class="mx-auto flex max-w-site flex-col gap-3 px-5 py-4 md:flex-row md:items-center md:gap-8 lg:px-8">
+    <p id="partners-label" class="eyebrow shrink-0">Our Ecosystem Partners</p>
+    <div class="marquee min-w-0 flex-1">
+      <div class="marquee-track"><ul class="marquee-list" aria-label="Our Ecosystem Partners"><li class="partner" title="FITT, IIT Delhi"><img src="assets/partners/web/fitt-iit-delhi.webp" alt="FITT, IIT Delhi" width="46" height="46" decoding="async" class="is-square" /></li><li class="partner" title="Microsoft"><img src="assets/partners/web/microsoft.webp" alt="Microsoft" width="159" height="34" decoding="async" class="" /></li><li class="partner" title="IIM Lucknow EIC"><img src="assets/partners/web/iim-lucknow-eic.webp" alt="IIM Lucknow EIC" width="176" height="34" decoding="async" class="" /></li><li class="partner" title="IIT Ropar"><img src="assets/partners/web/iit-ropar.webp" alt="IIT Ropar" width="98" height="34" decoding="async" class="" /></li><li class="partner" title="Kotak BizLab"><img src="assets/partners/web/kotak-bizlab.webp" alt="Kotak BizLab" width="190" height="34" decoding="async" class="" /></li><li class="partner" title="DST"><img src="assets/partners/web/dst.webp" alt="DST" width="127" height="34" decoding="async" class="" /></li><li class="partner" title="India Exim Bank"><img src="assets/partners/web/india-exim-bank.webp" alt="India Exim Bank" width="177" height="34" decoding="async" class="" /></li><li class="partner" title="Cyran AI Solutions"><img src="assets/partners/web/cyran-ai-solutions.webp" alt="Cyran AI Solutions" width="85" height="34" decoding="async" class="" /></li><li class="partner" title="SIDBI"><img src="assets/partners/web/sidbi.webp" alt="SIDBI" width="93" height="34" decoding="async" class="" /></li><li class="partner" title="NSDC"><img src="assets/partners/web/nsdc.webp" alt="NSDC" width="103" height="34" decoding="async" class="" /></li><li class="partner" title="AICTE"><img src="assets/partners/web/aicte.webp" alt="AICTE" width="46" height="46" decoding="async" class="is-square" /></li><li class="partner" title="Startup Punjab"><img src="assets/partners/web/startup-punjab.webp" alt="Startup Punjab" width="74" height="46" decoding="async" class="is-square" /></li></ul><ul class="marquee-list" aria-hidden="true"><li class="partner" title="FITT, IIT Delhi"><img src="assets/partners/web/fitt-iit-delhi.webp" alt="" width="46" height="46" decoding="async" class="is-square" /></li><li class="partner" title="Microsoft"><img src="assets/partners/web/microsoft.webp" alt="" width="159" height="34" decoding="async" class="" /></li><li class="partner" title="IIM Lucknow EIC"><img src="assets/partners/web/iim-lucknow-eic.webp" alt="" width="176" height="34" decoding="async" class="" /></li><li class="partner" title="IIT Ropar"><img src="assets/partners/web/iit-ropar.webp" alt="" width="98" height="34" decoding="async" class="" /></li><li class="partner" title="Kotak BizLab"><img src="assets/partners/web/kotak-bizlab.webp" alt="" width="190" height="34" decoding="async" class="" /></li><li class="partner" title="DST"><img src="assets/partners/web/dst.webp" alt="" width="127" height="34" decoding="async" class="" /></li><li class="partner" title="India Exim Bank"><img src="assets/partners/web/india-exim-bank.webp" alt="" width="177" height="34" decoding="async" class="" /></li><li class="partner" title="Cyran AI Solutions"><img src="assets/partners/web/cyran-ai-solutions.webp" alt="" width="85" height="34" decoding="async" class="" /></li><li class="partner" title="SIDBI"><img src="assets/partners/web/sidbi.webp" alt="" width="93" height="34" decoding="async" class="" /></li><li class="partner" title="NSDC"><img src="assets/partners/web/nsdc.webp" alt="" width="103" height="34" decoding="async" class="" /></li><li class="partner" title="AICTE"><img src="assets/partners/web/aicte.webp" alt="" width="46" height="46" decoding="async" class="is-square" /></li><li class="partner" title="Startup Punjab"><img src="assets/partners/web/startup-punjab.webp" alt="" width="74" height="46" decoding="async" class="is-square" /></li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- Hero -->
+<section class="mx-auto grid max-w-site items-center gap-12 px-5 pb-20 pt-14 lg:grid-cols-12 lg:px-8 lg:pt-20">
+  <div class="lg:col-span-5">
+    <span class="eyebrow">Edubate · Learning Experiential Platform</span>
+    <h1 class="display mt-5 text-[2.6rem] leading-[1.05] sm:text-6xl">Run your institution’s learning on <em>your own</em> portal.</h1>
+    <p class="lede mt-6">Live classes, self-paced courses, admissions and daily operations in one white-labeled LMS — with AI that drafts the coursework and your people who sign it off.</p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <button type="button" class="btn btn-sun" data-open-demo>Try Interactive Demo Portal</button>
+      <a href="contact.html#book" class="btn btn-line">Book a demo</a>
+    </div>
+    <dl class="mt-10 grid grid-cols-3 gap-6 border-t border-slate-200 pt-6">
+      <div class="flex flex-col-reverse justify-end gap-1"><dt class="text-xs text-slate-500">Classroom formats</dt><dd class="num text-3xl">6</dd></div>
+      <div class="flex flex-col-reverse justify-end gap-1"><dt class="text-xs text-slate-500">Roles, each with a dashboard</dt><dd class="num text-3xl">7</dd></div>
+      <div class="flex flex-col-reverse justify-end gap-1"><dt class="text-xs text-slate-500">AI tools in the workflow</dt><dd class="num text-3xl">5</dd></div>
+    </dl>
+  </div>
+  <div class="relative lg:col-span-7">
+    <figure class="frame">
+      <div class="frame-bar"><i></i><i></i><i></i><span class="frame-url">youracademy.edubate.in</span>
+        <button type="button" class="video-toggle ml-auto rounded-md px-2 py-0.5 text-[11px] font-bold text-slate-500 hover:bg-sky-50" aria-label="Pause walkthrough">Pause</button></div>
+      <video src="assets/portal/walkthrough-tour.mp4" poster="assets/portal/dashboard.webp" autoplay muted loop playsinline preload="metadata" aria-label="Walkthrough of the Edubate admin portal: dashboard, classrooms, AI course builder, materials board and admissions"></video>
+    </figure>
+    <div class="glass absolute -bottom-6 left-4 hidden max-w-[16rem] rounded-xl p-4 text-sm sm:block">
+      <p class="font-bold">Real product, real screens.</p>
+      <p class="mt-1 text-xs text-slate-600">Recorded from the Edubate admin portal with a sample organization.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Organization comparison -->
+<section id="organizations" class="py-20">
+  <div class="mx-auto max-w-site px-5 lg:px-8">
+    <div class="grid gap-6 lg:grid-cols-12 lg:items-end">
+      <div class="lg:col-span-7">
+        <span class="eyebrow">Compare by organization</span>
+        <h2 class="display mt-3 text-4xl">Same platform. Different day-to-day.</h2>
+      </div>
+      <p class="text-slate-600 lg:col-span-5">One Edubate portal, configured for how each kind of institution actually teaches, enrols and reports. Scroll sideways on smaller screens.</p>
+    </div>
+    <div id="org-comparison" class="mt-10">
+      <div class="panel overflow-x-auto" tabindex="0" role="region" aria-label="Comparison of Edubate by organization type">
+      <table class="compare" id="org-comparison-table">
+        <caption class="sr-only">How Edubate is set up for schools, colleges, coaching institutes, incubators and corporate teams</caption>
+        <thead><tr><th scope="col"><span class="sr-only">Capability</span></th><th scope="col"><span class="block text-[11px] font-bold uppercase tracking-[.12em] text-slate-500">K12</span><span class="org-name mt-1 block">Schools</span></th><th scope="col"><span class="block text-[11px] font-bold uppercase tracking-[.12em] text-slate-500">UNI</span><span class="org-name mt-1 block">Colleges</span></th><th scope="col"><span class="block text-[11px] font-bold uppercase tracking-[.12em] text-slate-500">CI</span><span class="org-name mt-1 block">Coaching Institutes</span></th><th scope="col"><span class="block text-[11px] font-bold uppercase tracking-[.12em] text-slate-500">INC</span><span class="org-name mt-1 block">Incubators</span></th><th scope="col"><span class="block text-[11px] font-bold uppercase tracking-[.12em] text-slate-500">L&D</span><span class="org-name mt-1 block">Corporate & Others</span></th></tr></thead>
+        <tbody><tr><th scope="row">Classroom Formats</th><td>Live Group Class for each section, Self-Paced Scheduled homework, Live Webinar for open days.</td><td>Live Group Class per department batch, Live Webinar for guest lectures, Self-Paced Open for recorded modules.</td><td>All 6 formats: batches, 1-to-1 Live Private plans, demo webinars and recorded courses.</td><td>Flexible Live Group: local moderators run sessions, mentors join when needed. Plus webinars and scheduled playbooks.</td><td>Self-Paced Open and Scheduled training, with Live Private and Live Webinar sessions as needed.</td></tr><tr><th scope="row">AI & Teaching Workflows</th><td>AI drafts lessons and worksheets; AI Evaluation marks against your rubric and teachers confirm.</td><td>Rubric-based AI evaluation with faculty review, keeping assessment consistent across large batches.</td><td>AI builds notes, video lessons and test series in days; question banks feed timed competitions.</td><td>Central playbooks and rubrics pushed to every cohort; AI evaluation of written and project work.</td><td>AI Course Builder, video lessons and quizzes take on prep; a Learner Assistant sits inside every course.</td></tr><tr><th scope="row">Content Safety</th><td>Teachers approve posts before they appear; AI moderation blocks abusive language across languages.</td><td>Moderated classroom discussions and AI moderation for every department.</td><td>Moderated batch discussions with strike rules: 24-hour mute, 7-day mute, then blocked until an admin restores.</td><td>The same moderation rules enforced centrally across every cohort and centre.</td><td>Teacher approval and AI moderation for internal teams and public cohorts alike.</td></tr><tr><th scope="row">Admissions & Payments</th><td>Registration link, verified contact, fee via Razorpay into the school’s account, assessment call, enrolled.</td><td>Registration windows per programme, Razorpay fees and verifiable online certificates.</td><td>Enquiry-to-enrolment CRM: lead pipeline, follow-up tasks, Razorpay and in-browser assessment calls.</td><td>Standardised registration links for every cohort and centre, tracked by head office.</td><td>Automated Razorpay fee collection, or internal onboarding and completion tracking.</td></tr><tr><th scope="row">Best-Fit Setup</th><td>yourschool.edubate.in with grades and sections, teacher and moderator roles, daily summary email.</td><td>Multi-department, multi-campus hierarchy with faculty and operations dashboards.</td><td>Multi-centre setup with a Sales Manager role, leaderboards and EduCoins to keep students coming back.</td><td>Head-office analytics across cohorts, with mentor and founder terminology.</td><td>A branded training portal in days, mixing self-paced and live learning.</td></tr></tbody>
+        <tfoot><tr><th scope="row" class="text-[11px] font-bold uppercase tracking-[.12em] text-slate-500">Explore</th><td><div class="flex flex-col items-start gap-2"><a href="solutions/schools.html" class="link-arrow text-sm">View Schools page →</a><button type="button" class="btn btn-line !px-3 !py-1.5 text-xs" data-open-demo="school">Try the demo</button></div></td><td><div class="flex flex-col items-start gap-2"><a href="solutions/colleges.html" class="link-arrow text-sm">View Colleges page →</a><button type="button" class="btn btn-line !px-3 !py-1.5 text-xs" data-open-demo="college">Try the demo</button></div></td><td><div class="flex flex-col items-start gap-2"><a href="solutions/coaching.html" class="link-arrow text-sm">View Coaching page →</a><button type="button" class="btn btn-line !px-3 !py-1.5 text-xs" data-open-demo="coaching">Try the demo</button></div></td><td><div class="flex flex-col items-start gap-2"><a href="solutions/incubators.html" class="link-arrow text-sm">View Incubators page →</a><button type="button" class="btn btn-line !px-3 !py-1.5 text-xs" data-open-demo="incubator">Try the demo</button></div></td><td><div class="flex flex-col items-start gap-2"><a href="solutions/general.html" class="link-arrow text-sm">View Corporate & Others page →</a><button type="button" class="btn btn-line !px-3 !py-1.5 text-xs" data-open-demo="other">Try the demo</button></div></td></tr></tfoot>
+      </table>
+    </div>
+    </div>
+    <div id="org-comparison-end" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- Walkthrough -->
+<section id="walkthrough" class="mx-auto max-w-site px-5 py-24 lg:px-8">
+  <div class="grid gap-12 lg:grid-cols-12">
+    <div class="lg:col-span-4">
+      <span class="eyebrow">How a classroom gets set up</span>
+      <h2 class="display mt-3 text-4xl leading-tight">Five steps. Nothing is created until you review it.</h2>
+      <ol class="step-list mt-8 text-sm text-slate-600">
+        <li class="active"><div><p class="font-bold text-ink">Template</p><p>Pick one of six delivery flows — staffing, video and release rules come with it.</p></div></li>
+        <li><div><p class="font-bold text-ink">Classroom</p><p>Institute, batch name, published course and certificate template.</p></div></li>
+        <li><div><p class="font-bold text-ink">Schedule</p><p>Sessions, lesson release and video settings.</p></div></li>
+        <li><div><p class="font-bold text-ink">People</p><p>Teacher, moderator and students.</p></div></li>
+        <li><div><p class="font-bold text-ink">Review</p><p>Confirm and create.</p></div></li>
+      </ol>
+      <button type="button" class="btn btn-ink mt-8" data-open-demo>Try it in the demo portal</button>
+    </div>
+    <div class="lg:col-span-8">
+      <figure class="frame">
+      <div class="frame-bar"><i></i><i></i><i></i><span class="frame-url">youracademy.edubate.in</span>
+        <button type="button" class="video-toggle ml-auto rounded-md px-2 py-0.5 text-[11px] font-bold text-slate-500 hover:bg-sky-50" aria-label="Pause walkthrough">Pause</button></div>
+      <video src="assets/portal/walkthrough-classroom.mp4" poster="assets/portal/wiz1-selected.webp" autoplay muted loop playsinline preload="metadata" aria-label="Walkthrough of creating a classroom in Edubate"></video>
+    </figure>
+      <p class="shot-caption"><strong>Classrooms · Setup</strong> — the real wizard, from the classroom list to the template and classroom details.</p>
+    </div>
+  </div>
+
+  <div class="mt-20 grid gap-8 lg:grid-cols-12">
+    <div class="lg:col-span-7">
+      <figure class="frame"><div class="frame-bar"><i></i><i></i><i></i><span class="frame-url">youracademy.edubate.in</span></div>
+      <img src="assets/portal/create-user.webp" alt="Edubate Create user dialog with account types Student, Teacher, Moderator, Operation Manager, Content Manager and Sales Manager" loading="lazy" decoding="async" width="1520" height="926" /></figure>
+      <p class="shot-caption"><strong>Create user</strong> — pick a role, institute and grade, then identity and contact details. Seat limits show on each role.</p>
+    </div>
+    <div class="grid gap-8 lg:col-span-5">
+      <div><figure class="frame"><div class="frame-bar"><i></i><i></i><i></i><span class="frame-url">youracademy.edubate.in</span></div>
+      <img src="assets/portal/course-builder.webp" alt="Edubate AI course materials form: course topic, subject, grades, audience, outcomes, language, lessons and narration voice" loading="lazy" decoding="async" width="1600" height="1062" /></figure>
+        <p class="shot-caption"><strong>AI course materials</strong> — describe the course or upload documents; AI plans lessons and videos for review.</p></div>
+      <div><figure class="frame"><div class="frame-bar"><i></i><i></i><i></i><span class="frame-url">youracademy.edubate.in</span></div>
+      <img src="assets/portal/admissions.webp" alt="Edubate admissions pipeline with stage counters (rows blurred)" loading="lazy" decoding="async" width="1600" height="1062" /></figure>
+        <p class="shot-caption"><strong>Admissions</strong> — every registration from first visit to enrolment. Lead rows blurred for privacy.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Formats -->
+<section id="formats" class="tint border-t border-slate-200 py-24">
+  <div class="mx-auto grid max-w-site gap-12 px-5 lg:grid-cols-12 lg:px-8">
+    <div class="lg:col-span-4">
+      <span class="eyebrow">Six classroom formats</span>
+      <h2 class="display mt-3 text-4xl leading-tight">Sell batches, 1-to-1s, webinars and recorded courses from one place.</h2>
+      <p class="mt-5 text-slate-600">Each format is a template with its own staffing and release rules, so operations stay predictable.</p>
+      <a href="features.html#formats" class="link-arrow mt-6 inline-block">All features →</a>
+    </div>
+    <div class="panel overflow-x-auto lg:col-span-8">
+      <table class="data-table"><thead><tr><th>Format</th><th>Best for</th><th>Staffing</th><th>How it runs</th></tr></thead><tbody><tr><td>Live Group Class</td><td>Batches, school sections</td><td>Teacher and moderator</td><td>Pre-scheduled · releases on class start</td></tr><tr><td>Live Private Class</td><td>Tutoring, premium plans</td><td>Teacher only</td><td>Pre-scheduled 1-to-1</td></tr><tr><td>Flexible Live Group</td><td>Franchise centres, labs</td><td>Moderator required, teacher optional</td><td>Coverage chosen at class start</td></tr><tr><td>Live Webinar</td><td>Demos, open days, workshops</td><td>Single staff host</td><td>Open registration or enrolment link</td></tr><tr><td>Self-Paced Scheduled</td><td>Drip programmes, homework</td><td>None needed</td><td>Lessons unlock on a release schedule</td></tr><tr><td>Self-Paced Open</td><td>Revision, recorded courses</td><td>None needed</td><td>All published content open at once</td></tr></tbody></table>
+    </div>
+  </div>
+</section>
+
+<!-- AI -->
+<section class="mx-auto max-w-site px-5 py-24 lg:px-8">
+  <div class="grid gap-12 lg:grid-cols-12">
+    <div class="lg:col-span-5">
+      <span class="eyebrow">AI in the workflow</span>
+      <h2 class="display mt-3 text-5xl leading-[1.05]">AI drafts.<br /><span class="hl">Your people decide.</span></h2>
+      <p class="mt-6 text-slate-600">Every AI output — a blueprint, a video, a question set, a grade — lands in a review queue before learners see it.</p>
+      <div class="mt-8"><figure class="frame"><div class="frame-bar"><i></i><i></i><i></i><span class="frame-url">youracademy.edubate.in</span></div>
+      <img src="assets/portal/material-board.webp" alt="Edubate materials board with columns Needs attention, In progress, Ready to review and Blueprint saved" loading="lazy" decoding="async" width="1600" height="1062" /></figure>
+      <p class="shot-caption"><strong>Material generation board</strong> — Needs attention · In progress · Ready to review · Blueprint saved.</p></div>
+    </div>
+    <ul class="rule-list self-center lg:col-span-7 lg:pl-8"><li class="grid gap-1 sm:grid-cols-[14rem_1fr] sm:gap-6"><p class="spark font-bold text-ink">AI Course Builder</p><p class="text-sm text-slate-600">Brief → blueprint → lessons, practice and assignments → AI video → human review and publish.</p></li><li class="grid gap-1 sm:grid-cols-[14rem_1fr] sm:gap-6"><p class="spark font-bold text-ink">AI Video Lessons</p><p class="text-sm text-slate-600">Narrated, branded videos with in-video checkpoints that record answers; minute limits per plan.</p></li><li class="grid gap-1 sm:grid-cols-[14rem_1fr] sm:gap-6"><p class="spark font-bold text-ink">AI Question Banks & Quizzes</p><p class="text-sm text-slate-600">MCQs with explanations by topic and difficulty, reused in quizzes and timed competitions.</p></li><li class="grid gap-1 sm:grid-cols-[14rem_1fr] sm:gap-6"><p class="spark font-bold text-ink">AI Evaluation + Teacher Review</p><p class="text-sm text-slate-600">Scores written, practical and project work per rubric criterion; teachers adjust and confirm.</p></li><li class="grid gap-1 sm:grid-cols-[14rem_1fr] sm:gap-6"><p class="spark font-bold text-ink">Learner Assistant & App Copilot</p><p class="text-sm text-slate-600">A study companion inside courses for learners, and a copilot for staff.</p></li></ul>
+  </div>
+</section>
+
+<!-- Safety + integrations -->
+<section class="border-t border-slate-200 bg-white/70 py-20">
+  <div class="mx-auto grid max-w-site gap-12 px-5 lg:grid-cols-2 lg:px-8">
+    <div>
+      <span class="eyebrow">Safe by default</span>
+      <h2 class="display mt-3 text-3xl">Moderated discussions, with consequences that scale.</h2>
+      <p class="mt-4 text-slate-600">Teachers approve student posts before they appear. AI moderation blocks profanity, insults and sexual or violent language in multiple languages.</p>
+      <div class="mt-8 grid grid-cols-3 border-t border-slate-200 pt-6">
+        <div><p class="num text-4xl">3</p><p class="text-xs text-slate-500">strikes → 24-hour mute</p></div>
+        <div><p class="num text-4xl">5</p><p class="text-xs text-slate-500">strikes → 7-day mute</p></div>
+        <div><p class="num text-4xl">8</p><p class="text-xs text-slate-500">strikes → blocked until an admin restores</p></div>
+      </div>
+    </div>
+    <div class="lg:pl-10">
+      <span class="eyebrow">Your brand, your tools</span>
+      <h2 class="display mt-3 text-3xl">youracademy.edubate.in</h2>
+      <p class="mt-4 text-slate-600">Your logo, favicon, sign-in images and terminology. Sign-in by password, OTP, WhatsApp OTP from your own number, or Google.</p>
+      <div class="mt-8 flex flex-wrap gap-2"><span class="chip chip-ink !px-3 !py-1.5 !text-sm">Razorpay</span><span class="chip chip-ink !px-3 !py-1.5 !text-sm">WhatsApp</span><span class="chip chip-ink !px-3 !py-1.5 !text-sm">Google Drive</span><span class="chip chip-ink !px-3 !py-1.5 !text-sm">Canva</span><span class="chip chip-ink !px-3 !py-1.5 !text-sm">Google Sign-In</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<!-- Pricing preview -->
+<section id="pricing" class="pricing-block border-t border-slate-200 py-24" data-pricing data-billing="monthly">
+  <div class="mx-auto max-w-site px-5 lg:px-8">
+    <p class="launch-banner"><span class="launch-dot" aria-hidden="true"></span>Launch pricing · join before 31 March 2027 and keep it for 12 months</p>
+    <div class="mt-6 grid gap-8 lg:grid-cols-12 lg:items-end">
+      <div class="lg:col-span-8">
+        <span class="eyebrow">Pricing</span>
+        <h2 class="display mt-3 text-4xl">Simple pricing for every institute</h2>
+        <p class="mt-4 max-w-2xl text-slate-600">Live classes, courses, admissions with 0% commission and your own branding, in every plan. Pay yearly and get 2 months free.</p>
+      </div>
+      <div class="lg:col-span-4 lg:justify-self-end"><div class="billing-toggle" role="group" aria-label="Billing period">
+      <button type="button" data-billing-set="monthly" aria-pressed="true" id="home-m">Monthly</button>
+      <button type="button" data-billing-set="yearly" aria-pressed="false" id="home-y">Yearly <span class="save">2 months free</span></button>
+    </div></div>
+    </div>
+    <div class="mt-10 grid gap-6 lg:grid-cols-3"><article class="plan panel flex flex-col rounded-2xl p-7" data-plan="premium">
+      <div class="flex items-start justify-between gap-3"><h3 class="display text-xl">Edubate Premium</h3></div>
+      <p class="mt-1.5 text-sm text-slate-600">For tutors and small institutes getting started</p>
+      <div class="mt-6 min-h-[5.5rem]">
+        <p class="price-monthly"><span class="num price">₹5,999</span><span class="per">/month</span></p>
+        <p class="price-monthly mt-1 text-xs text-slate-500">Billed monthly · excl. GST</p>
+        <p class="price-yearly"><span class="num price">₹59,999</span><span class="per">/year</span></p>
+        <p class="price-yearly mt-1 text-xs text-slate-500"><strong class="text-ink">₹5,000/mo</strong> effective · 2 months free · excl. GST</p>
+      </div>
+      <ul class="mt-5 space-y-2.5 text-sm text-slate-700"><li class="flex gap-2.5"><span class="tick mt-0.5" aria-hidden="true">✓</span><span>300 active learners</span></li><li class="flex gap-2.5"><span class="tick mt-0.5" aria-hidden="true">✓</span><span>5 teachers · 5 moderators</span></li><li class="flex gap-2.5"><span class="tick mt-0.5" aria-hidden="true">✓</span><span>1 institute</span></li><li class="flex gap-2.5"><span class="tick mt-0.5" aria-hidden="true">✓</span><span>150 live class operations / month</span></li></ul>
+      <div class="mt-auto pt-7"><a href="contact.html#book" class="btn btn-ink w-full" data-plan-cta="premium">Start 14-day free trial</a></div>
+    </article><article class="plan plan-popular glass-strong flex flex-col rounded-2xl p-7" data-plan="pro">
+      <div class="flex items-start justify-between gap-3"><h3 class="display text-xl">Edubate Pro</h3><span class="chip chip-sun shrink-0">Most popular</span></div>
+      <p class="mt-1.5 text-sm text-slate-600">For growing institutes and coaching centres</p>
+      <div class="mt-6 min-h-[5.5rem]">
+        <p class="price-monthly"><span class="num price">₹12,999</span><span class="per">/month</span></p>
+        <p class="price-monthly mt-1 text-xs text-slate-500">Billed monthly · excl. GST</p>
+        <p class="price-yearly"><span class="num price">₹1,29,999</span><span class="per">/year</span></p>
+        <p class="price-yearly mt-1 text-xs text-slate-500"><strong class="text-ink">₹10,833/mo</strong> effective · 2 months free · excl. GST</p>
+      </div>
+      <ul class="mt-5 space-y-2.5 text-sm text-slate-700"><li class="flex gap-2.5"><span class="tick mt-0.5" aria-hidden="true">✓</span><span>1,000 active learners</span></li><li class="flex gap-2.5"><span class="tick mt-0.5" aria-hidden="true">✓</span><span>15 teachers · 15 moderators</span></li><li class="flex gap-2.5"><span class="tick mt-0.5" aria-hidden="true">✓</span><span>3 institutes · 2 sales managers</span></li><li class="flex gap-2.5"><span class="tick mt-0.5" aria-hidden="true">✓</span><span>500 live class operations / month</span></li></ul>
+      <div class="mt-auto pt-7"><a href="contact.html#book" class="btn btn-sun w-full" data-plan-cta="pro">Book a demo</a></div>
+    </article><article class="plan panel flex flex-col rounded-2xl p-7" data-plan="max">
+      <div class="flex items-start justify-between gap-3"><h3 class="display text-xl">Edubate Max</h3></div>
+      <p class="mt-1.5 text-sm text-slate-600">For multi-centre and franchise networks</p>
+      <div class="mt-6 min-h-[5.5rem]">
+        <p class="price-monthly"><span class="num price">₹24,999</span><span class="per">/month</span></p>
+        <p class="price-monthly mt-1 text-xs text-slate-500">Billed monthly · excl. GST</p>
+        <p class="price-yearly"><span class="num price">₹2,49,999</span><span class="per">/year</span></p>
+        <p class="price-yearly mt-1 text-xs text-slate-500"><strong class="text-ink">₹20,833/mo</strong> effective · 2 months free · excl. GST</p>
+      </div>
+      <ul class="mt-5 space-y-2.5 text-sm text-slate-700"><li class="flex gap-2.5"><span class="tick mt-0.5" aria-hidden="true">✓</span><span>3,000 active learners</span></li><li class="flex gap-2.5"><span class="tick mt-0.5" aria-hidden="true">✓</span><span>40 teachers · 40 moderators</span></li><li class="flex gap-2.5"><span class="tick mt-0.5" aria-hidden="true">✓</span><span>10 institutes · 10 sales managers</span></li><li class="flex gap-2.5"><span class="tick mt-0.5" aria-hidden="true">✓</span><span>1,000 live class operations / month</span></li></ul>
+      <div class="mt-auto pt-7"><a href="contact.html#book" class="btn btn-line w-full" data-plan-cta="max">Talk to sales</a></div>
+    </article></div>
+    <div class="mt-6 flex flex-wrap items-center justify-between gap-4">
+      <p class="max-w-3xl text-xs leading-relaxed text-slate-500">All prices in INR, excluding 18% GST. Edubate Premium free trial: 14 days with 50 minutes of AI video; card required. AI course builder and AI video: custom pricing.</p>
+      <a href="pricing.html#compare" class="link-arrow text-sm">Compare every feature →</a>
+    </div>
+  </div>
+</section>
+
+<section class="bg-ink">
+  <div class="mx-auto flex max-w-site flex-col items-start justify-between gap-8 px-5 py-16 lg:flex-row lg:items-center lg:px-8">
+    <h2 class="display max-w-2xl text-4xl text-white">Click through the portal yourself — then let’s set up yours.</h2>
+    <div class="flex flex-wrap gap-3">
+      <button type="button" class="btn btn-sun" data-open-demo>Try Interactive Demo Portal</button>
+      <a href="contact.html#book" class="btn border border-white/30 text-white hover:border-sun-400">Book a demo</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer border-t border-white/10">
+  <div class="mx-auto grid max-w-site gap-10 px-5 py-16 sm:grid-cols-2 lg:grid-cols-12 lg:px-8">
+    <div class="lg:col-span-4">
+      <a href="index.html" class="flex items-center gap-2.5" aria-label="Edubate home">
+        <img class="brand-logo" src="assets/brand-kit/01-logo/svg/edubate-logo-horizontal-reverse.svg" alt="Edubate" width="182" height="34" />
+      </a>
+      <p class="mt-4 max-w-xs text-sm leading-relaxed text-slate-300">The white-labeled learning platform for teaching, training, admissions and operations — under your own name.</p>
+      <p class="mt-4 text-sm text-slate-400"><strong class="font-semibold text-slate-200">Edubate</strong> — An initiative of <strong class="font-semibold text-slate-200">SNN Eduworld Pvt. Ltd.</strong></p>
+    </div>
+    <div class="lg:col-span-2">
+      <h3>Platform &amp; Explore</h3>
+      <ul class="space-y-2.5 text-sm"><li><a href="index.html">Home</a></li><li><a href="features.html">Features</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </div>
+    <div class="lg:col-span-3">
+      <h3>Solutions</h3>
+      <ul class="space-y-2.5 text-sm"><li><a href="solutions/schools.html">Schools (K-12)</a></li><li><a href="solutions/colleges.html">Colleges & Universities</a></li><li><a href="solutions/coaching.html">Coaching Institutes</a></li><li><a href="solutions/incubators.html">Incubators & Franchise Networks</a></li><li><a href="solutions/general.html">Corporate L&D & Others</a></li></ul>
+    </div>
+    <div class="lg:col-span-3">
+      <h3>Get in Touch</h3>
+      <address class="text-sm not-italic leading-relaxed text-slate-300">
+        <strong class="font-semibold text-white">Edubate</strong><br /><span class="text-slate-400">An initiative of SNN Eduworld Pvt. Ltd.</span><br />C-26, C Block, Sector 59<br />Noida, Uttar Pradesh 201309
+      </address>
+      <p class="mt-3 space-y-1 text-sm"><a class="block" href="mailto:hello@edubate.in">hello@edubate.in</a><a class="block" href="tel:+919318497057">+91-9318497057</a></p>
+      <iframe class="footer-map mt-4" title="Map: Edubate office, Sector 59, Noida" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=C-26%2C%20C%20Block%2C%20Sector%2059%2C%20Noida%2C%20Uttar%20Pradesh%20201309&amp;z=15&amp;output=embed"></iframe>
+      <a class="mt-2 inline-block text-sm font-bold" href="https://www.google.com/maps/dir/?api=1&amp;destination=C-26%2C+C+Block%2C+Sector+59%2C+Noida%2C+Uttar+Pradesh+201309" target="_blank" rel="noopener">Get Directions →</a>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <div class="mx-auto flex max-w-site flex-col gap-4 px-5 py-6 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between lg:px-8">
+      <p>&copy; 2026 Edubate · An initiative of SNN Eduworld Pvt. Ltd. All rights reserved.</p>
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <span class="hidden h-4 w-px bg-white/15 sm:block"></span>
+        <a href="#" data-placeholder="LinkedIn URL" aria-label="Edubate on LinkedIn (link to be confirmed)">LinkedIn</a>
+        <a href="#" data-placeholder="YouTube URL" aria-label="Edubate on YouTube (link to be confirmed)">YouTube</a>
+        <a href="#" data-placeholder="Instagram URL" aria-label="Edubate on Instagram (link to be confirmed)">Instagram</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div id="org-lead-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="lead-title">
+  <div class="modal-panel glass-strong relative w-full max-w-lg rounded-2xl p-7">
+    <button type="button" class="modal-close" data-close aria-label="Close">&times;</button>
+    <span class="eyebrow">Tailored for you</span>
+    <h2 id="lead-title" class="display mt-3 text-2xl">Tell us where you teach — we’ll show you what fits.</h2>
+    <p class="mt-2 text-sm text-slate-600">We’ll take you straight to the Edubate page for your kind of organization.</p>
+    <form id="org-modal-form" class="mt-5 grid gap-3 sm:grid-cols-2" novalidate>
+      <label class="field sm:col-span-2"><span>Your name *</span><input class="input" name="name" required autocomplete="name" /></label>
+      <label class="field sm:col-span-2"><span>Organization type *</span><select class="input" name="orgType" required><option value="school">Schools (K-12)</option><option value="college">Colleges & Universities</option><option value="coaching">Coaching Institutes</option><option value="incubator">Incubators & Franchise Networks</option><option value="other">Corporate L&D & Others</option></select></label>
+      <label class="field"><span>Email ID *</span><input class="input" type="email" name="email" required autocomplete="email" /></label>
+      <label class="field"><span>Phone (optional)</span><input class="input" type="tel" name="phone" autocomplete="tel" inputmode="tel" /></label>
+      <p id="org-modal-error" class="hidden text-xs font-semibold text-red-600 sm:col-span-2" role="alert"></p>
+      <button type="submit" class="btn btn-sun sm:col-span-2">Show my solution</button>
+      <p class="form-legal text-[11px] leading-relaxed text-slate-500 sm:col-span-2">By continuing, you agree to our <a href="terms.html">Terms &amp; Conditions</a> and <a href="privacy.html">Privacy Policy</a>.</p>
+    </form>
+    <p id="org-modal-status" class="mt-3 hidden text-sm font-semibold text-sky-700" role="status"></p>
+  </div>
+</div>
+<div id="demo-portal-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="demo-title">
+  <div class="modal-panel glass-strong relative flex h-[92vh] w-full max-w-6xl flex-col overflow-hidden rounded-2xl">
+    <div class="flex flex-wrap items-center gap-4 border-b border-slate-200 bg-white/80 px-5 py-3.5 pr-14">
+      <div>
+        <h2 id="demo-title" class="text-base font-extrabold">Edubate demo portal</h2>
+        <p class="text-xs text-slate-500">Cloned from the real admin portal · sample data that never leaves your browser</p>
+      </div>
+      <div class="seg ml-auto" role="tablist" aria-label="Organization"><button type="button" role="tab" data-demo-org="school" aria-selected="true">Schools</button><button type="button" role="tab" data-demo-org="college" aria-selected="false">Colleges</button><button type="button" role="tab" data-demo-org="coaching" aria-selected="false">Coaching</button><button type="button" role="tab" data-demo-org="incubator" aria-selected="false">Incubators</button><button type="button" role="tab" data-demo-org="other" aria-selected="false">Corporate & Others</button></div>
+      <button type="button" class="modal-close" data-close aria-label="Close demo">&times;</button>
+    </div>
+    <div class="min-h-0 flex-1 overflow-auto bg-[#EEF3F9]">
+      <div id="edubate-sandbox-mount" data-sandbox-org="school"></div>
+    </div>
+  </div>
+</div>
+<div id="sandbox-upsell-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="upsell-title">
+  <div class="modal-panel glass-strong relative w-full max-w-md rounded-2xl p-7">
+    <button type="button" class="modal-close" data-close aria-label="Close">&times;</button>
+    <span class="chip chip-sun">Want to explore more?</span>
+    <h2 id="upsell-title" class="display mt-4 text-2xl">See it set up with your own name on it.</h2>
+    <p class="mt-3 text-sm leading-relaxed text-slate-600">You’ve tried a couple of workflows. In a 20-minute walkthrough we’ll show your branded portal, your terminology and the flows you’d actually use.</p>
+    <div class="mt-6 flex gap-3">
+      <a href="contact.html#book" class="btn btn-sun flex-1">Book a walkthrough</a>
+      <button type="button" class="btn btn-line" data-close>Keep exploring</button>
+    </div>
+  </div>
+</div>
+<script src="script.js"></script>
+<script src="sandbox.js"></script>
+</body>
+</html>
