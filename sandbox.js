@@ -81,6 +81,7 @@
   ];
 
   // ---------- Helpers ----------
+  const pl = (t) => (/faculty$/i.test(t) ? t : /(ch|sh|s|x)$/i.test(t) ? `${t}es` : `${t}s`); // Faculty stays Faculty; Batch → Batches
   const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const initials = (f, l) => esc(((f || '')[0] || '') + ((l || '')[0] || '')).toUpperCase();
   const uname = (f, l) => `${f}.${l}`.toLowerCase().replace(/[^a-z.]/g, '');
@@ -95,12 +96,13 @@
     const c = /Enrolled|Open|Onboarded|Live|On time|Finished/.test(t) ? 'bg-emerald-50 text-emerald-700' : /Assessment|pending|partly|payment|Draft/.test(t) ? 'bg-amber-50 text-amber-700' : /Expired|Ended|Lost/.test(t) ? 'bg-red-50 text-red-600' : 'bg-blue-50 text-[#1D4ED8]';
     return `<span class="inline-block whitespace-nowrap rounded-md px-2 py-0.5 text-xs font-semibold ${c}">${esc(t)}</span>`;
   };
+  const GUIDE_BTN = `<button type="button" data-section-guide class="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-slate-700 hover:border-sky-400" title="Replay this section’s guide"><span class="grid h-4 w-4 place-items-center rounded-full bg-sky-100 text-[10px] font-bold text-[#1D4ED8]" aria-hidden="true">?</span>Section guide</button>`;
   const header = (title, sub, actions = '') => `
-    <div class="flex flex-wrap items-start justify-between gap-3">
+    <div class="flex flex-wrap items-start justify-between gap-3" data-g="head">
       <div><h3 class="text-xl font-bold ${BLUE}">${title}</h3><p class="text-sm text-slate-600">${sub}</p></div>
-      <div class="flex flex-wrap gap-2">${actions}</div>
+      <div class="flex flex-wrap gap-2">${actions}${GUIDE_BTN}</div>
     </div>`;
-  const kpis = (items) => `<div class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 xl:grid-cols-${Math.min(items.length, 6)}">${items.map(([l, v, sub]) => `
+  const kpis = (items) => `<div data-g="kpis" class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 xl:grid-cols-${Math.min(items.length, 6)}">${items.map(([l, v, sub]) => `
     <div class="${CARD} px-4 py-3"><div class="text-[10px] font-bold uppercase tracking-wider text-slate-500">${l}</div><div class="text-xl font-bold text-slate-900">${v}</div>${sub ? `<div class="text-[11px] text-slate-500">${sub}</div>` : ''}</div>`).join('')}</div>`;
   const spark = (pts) => `<svg viewBox="0 0 60 20" class="h-6 w-16" aria-hidden="true"><polyline fill="none" stroke="#1D4ED8" stroke-width="1.6" points="${pts.map((y, i) => `${i * 12},${20 - y}`).join(' ')}"/></svg>`;
   const ring = (p) => `<svg viewBox="0 0 36 36" class="h-9 w-9" aria-label="${p}% progress"><circle cx="18" cy="18" r="15" fill="none" stroke="#E2E8F0" stroke-width="3"/><circle cx="18" cy="18" r="15" fill="none" stroke="#1D4ED8" stroke-width="3" stroke-dasharray="${(p / 100) * 94.2} 94.2" transform="rotate(-90 18 18)"/><text x="18" y="21" text-anchor="middle" font-size="8" font-weight="700" fill="#0F172A">${p ? p + '%' : '–'}</text></svg>`;
@@ -157,6 +159,8 @@
           <div class="mb-1 grid h-9 w-9 place-items-center rounded-lg bg-sky-500 text-sm font-extrabold text-white" title="${esc(o.name)}">E</div>
           <div class="mb-2 grid h-8 w-8 place-items-center rounded-full border border-slate-200 text-[10px] font-bold text-slate-600">${initials(o.admin, o.admin.split(' ')[1] || 'A')}</div>
           ${NAV.map((n) => `<button type="button" data-nav="${n.id}" title="${n.label}" aria-label="${n.label}" class="grid h-10 w-10 place-items-center rounded-xl transition ${S.view === n.id ? 'bg-blue-50 text-[#1D4ED8]' : 'text-slate-500 hover:bg-slate-50'}">${icon(n.icon)}</button>`).join('')}
+          <span class="my-1 h-px w-8 bg-slate-200" aria-hidden="true"></span>
+          <button type="button" data-section-guide title="Section guide" aria-label="Section guide: replay the tutorial for this section" class="grid h-9 w-9 place-items-center rounded-full border border-sky-200 bg-sky-50 text-sm font-extrabold text-[#1D4ED8] transition hover:bg-sky-100">?</button>
         </aside>
         <section class="relative min-w-0 flex-1">
           ${S.toast ? `<div class="absolute right-0 top-0 z-10 rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white shadow-lg" role="status">${esc(S.toast)}</div>` : ''}
@@ -172,21 +176,21 @@
       const o = S.o;
       const stu = S.users.filter((u) => u.role === 'Student').length;
       return `
-        <div class="flex flex-wrap items-baseline gap-3"><h3 class="text-xl font-bold ${BLUE}">Good afternoon, ${esc(o.admin)}</h3><span class="text-sm text-slate-500">Friday, Dec 4 · 3 tasks waiting for you</span></div>
-        <div class="mt-3 flex flex-wrap gap-2 text-xs font-semibold">
-          ${o.teacherFull ? `<span class="rounded-full bg-red-50 px-3 py-1 text-red-600">At the limit: 10 of 10 ${esc(o.teacher.toLowerCase())}s</span>` : ''}
+        <div class="flex flex-wrap items-baseline gap-3" data-g="dash-head"><h3 class="text-xl font-bold ${BLUE}">Good afternoon, ${esc(o.admin)}</h3><span class="text-sm text-slate-500">Friday, Dec 4 · 3 tasks waiting for you</span><span class="ml-auto self-center">${GUIDE_BTN}</span></div>
+        <div class="mt-3 flex flex-wrap gap-2 text-xs font-semibold" data-g="dash-limits">
+          ${o.teacherFull ? `<span class="rounded-full bg-red-50 px-3 py-1 text-red-600">At the limit: 10 of 10 ${esc(pl(o.teacher.toLowerCase()))}</span>` : ''}
           <span class="rounded-full bg-amber-50 px-3 py-1 text-amber-700">Near the limit: ${S.classes.length + 86} of 100 live classrooms</span>
           <span class="rounded-full bg-emerald-50 px-3 py-1 text-emerald-700">● 4 online</span>
         </div>
-        <div class="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-3">
+        <div class="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-3" data-g="dash-kpis">
           ${[['Users', S.users.length, `${stu} ${o.learners.toLowerCase()}`, [4, 5, 5, 8, 14, 16]], ['Live classrooms', S.classes.filter((c) => TEMPLATES[c.t].live).length, `${S.classes.length} in all`, [8, 8, 9, 9, 10, 10]], ['Sessions held', 46, '61 h in rooms', [3, 9, 6, 12, 10, 14]],
              ['Attendance', '88%', 'share of offered seats taken', [10, 12, 11, 13, 14, 15]], ['Lessons completed', 214, `${stu} ${o.learners.toLowerCase()} learning`, [5, 7, 12, 9, 13, 16]], ['Assignments', 73, '61 passed', [6, 8, 7, 11, 12, 13]]]
             .map(([l, v, s, sp]) => `<div class="${CARD} flex items-end justify-between p-4"><div><div class="text-[11px] font-bold uppercase tracking-wider text-slate-500">${l}</div><div class="mt-1 text-2xl font-bold">${v}</div><div class="text-xs text-slate-500">${s}</div></div>${spark(sp)}</div>`).join('')}
         </div>
         <div class="mt-4 grid gap-3 lg:grid-cols-2">
-          <div class="${CARD} p-4"><div class="flex justify-between"><h4 class="font-bold">Today and upcoming</h4><span class="text-sm font-semibold ${BLUE}">Schedule</span></div>
+          <div class="${CARD} p-4" data-g="dash-today"><div class="flex justify-between"><h4 class="font-bold">Today and upcoming</h4><span class="text-sm font-semibold ${BLUE}">Schedule</span></div>
             <ul class="mt-3 divide-y divide-slate-100 text-sm">${S.classes.slice(0, 3).map((c, i) => `<li class="flex items-center justify-between gap-3 py-2"><div><div class="font-semibold">${['10:00 AM', '2:00 PM', '5:30 PM'][i]} · ${esc(c.title)}</div><div class="text-xs text-slate-500">${esc(TEMPLATES[c.t].name)}</div></div>${pill('Scheduled')}</li>`).join('')}</ul></div>
-          <div class="${CARD} p-4"><h4 class="font-bold">Needs your action</h4>
+          <div class="${CARD} p-4" data-g="dash-action"><h4 class="font-bold">Needs your action</h4>
             <ul class="mt-3 space-y-2 text-sm">
               <li class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-amber-400"></span>Assess ${esc(S.leads[0].name)} <span class="text-xs text-slate-400">· assessment call</span></li>
               <li class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-amber-400"></span>Approve 3 discussion posts in ${esc(S.classes[0].title)}</li>
@@ -202,12 +206,12 @@
       const o = S.o;
       const count = (r) => S.users.filter((u) => u.role === r).length;
       return `
-        ${header('Users', `Manage roles and access for ${esc(o.teacher.toLowerCase())}s and ${esc(o.learners.toLowerCase())}.`,
-          `<button type="button" class="${BTN2}" data-toast="Export prepared (sample)">Export</button><button type="button" class="${BTN}" data-open-user>+ Create New User</button><button type="button" class="${BTN2}" data-toast="Bulk import opens a CSV upload in the real portal">Bulk ${esc(o.learners)}</button>`)}
-        ${kpis([['All users', S.users.length], [`${o.teacher}s`, count('Teacher')], [o.learners, count('Student')], ['Moderators', count('Moderator')]])}
+        ${header('Users', `Manage roles and access for ${esc(pl(o.teacher.toLowerCase()))} and ${esc(o.learners.toLowerCase())}.`,
+          `<button type="button" class="${BTN2}" data-g="users-export" data-toast="Export prepared (sample)">Export</button><button type="button" class="${BTN}" data-open-user>+ Create New User</button><button type="button" class="${BTN2}" data-g="users-bulk" data-toast="Bulk import opens a CSV upload in the real portal">Bulk ${esc(o.learners)}</button>`)}
+        ${kpis([['All users', S.users.length], [pl(o.teacher), count('Teacher')], [o.learners, count('Student')], ['Moderators', count('Moderator')]])}
         <div class="${CARD} mt-4 overflow-x-auto">
-          <div class="flex flex-wrap gap-2 border-b border-slate-100 p-3"><input class="${INPUT} max-w-xs" placeholder="Name, username, email or mobile…" aria-label="Search users" /><select class="${INPUT} max-w-[11rem]" aria-label="Institute"><option>All institutes</option>${o.institutes.map((i) => `<option>${esc(i)}</option>`).join('')}</select><select class="${INPUT} max-w-[11rem]" aria-label="${esc(o.level)}"><option>All ${esc(o.level.toLowerCase())}s</option></select></div>
-          <table class="w-full min-w-[40rem] text-left text-sm">
+          <div class="flex flex-wrap gap-2 border-b border-slate-100 p-3" data-g="users-filters"><input class="${INPUT} max-w-xs" placeholder="Name, username, email or mobile…" aria-label="Search users" /><select class="${INPUT} max-w-[11rem]" aria-label="Institute"><option>All institutes</option>${o.institutes.map((i) => `<option>${esc(i)}</option>`).join('')}</select><select class="${INPUT} max-w-[11rem]" aria-label="${esc(o.level)}"><option>All ${esc(pl(o.level.toLowerCase()))}</option></select></div>
+          <table class="w-full min-w-[40rem] text-left text-sm" data-g="users-table">
             <thead><tr class="text-[11px] uppercase tracking-wider text-slate-500"><th class="px-4 py-2">User</th><th class="px-4 py-2">Role</th><th class="px-4 py-2">Username</th><th class="px-4 py-2">Created</th><th class="px-4 py-2">Onboarding</th></tr></thead>
             <tbody class="divide-y divide-slate-100">${S.users.map((u) => `
               <tr${u.isNew ? ' class="bg-blue-50/60"' : ''}><td class="px-4 py-2.5"><div class="flex items-center gap-3"><span class="grid h-8 w-8 place-items-center rounded-full bg-slate-100 text-[11px] font-bold text-slate-600">${initials(u.f, u.l)}</span><div><div class="font-semibold">${esc(u.f)} ${esc(u.l)}</div><div class="text-xs text-slate-500">${[u.level, u.inst, u.parent ? 'Parent: ' + u.parent : ''].filter(Boolean).map(esc).join(' | ')}</div></div></div></td>
@@ -266,7 +270,7 @@
         ${header('Classrooms', 'Manage classroom cohorts, staffing, schedules and course delivery.', `<button type="button" class="${BTN}" data-new-class>+ Create Classroom</button>`)}
         ${kpis([['Classrooms', S.classes.length], ['Live', S.classes.filter((c) => TEMPLATES[c.t].live).length], ['Behind plan', 1], [o.learners, S.classes.reduce((a, c) => a + c.n, 0)], ['Avg progress', avg + '%'], ['Templates', 6]])}
         <div class="${CARD} mt-4 overflow-x-auto">
-          <table class="w-full min-w-[40rem] text-left text-sm">
+          <table class="w-full min-w-[40rem] text-left text-sm" data-g="class-table">
             <thead><tr class="text-[11px] uppercase tracking-wider text-slate-500"><th class="px-4 py-2">Progress</th><th class="px-4 py-2">Classroom · Course</th><th class="px-4 py-2">${esc(o.learners)}</th><th class="px-4 py-2">Starts</th><th class="px-4 py-2">Status</th></tr></thead>
             <tbody class="divide-y divide-slate-100">${S.classes.map((c) => `<tr${c.isNew ? ' class="bg-blue-50/60"' : ''}><td class="px-4 py-2">${ring(c.prog)}</td><td class="px-4 py-2"><div class="font-semibold">${esc(c.title)}</div><div class="text-xs text-slate-500">${esc(TEMPLATES[c.t].name)} · ${esc(c.course)}</div></td><td class="px-4 py-2 font-semibold ${BLUE}">${c.n}</td><td class="px-4 py-2 text-slate-600">${esc(c.starts)}</td><td class="px-4 py-2">${pill(c.status)}</td></tr>`).join('')}</tbody>
           </table>
@@ -328,8 +332,8 @@
       return `
         <div class="flex flex-wrap items-start justify-between gap-3"><div class="flex items-start gap-3"><button type="button" data-wiz-exit class="grid h-8 w-8 place-items-center rounded-lg border border-slate-200 bg-white" aria-label="Back">‹</button><div><h3 class="text-xl font-bold ${BLUE}">Classrooms · Setup</h3><p class="text-sm text-slate-600">Pick a delivery template, then set the classroom, schedule and people. Nothing is created until the review step.</p></div></div>
           <button type="button" data-wiz-create class="${BTN}" ${step === 4 ? '' : 'disabled'}>Create Classroom</button></div>
-        <ol class="mt-4 grid grid-cols-5 gap-2">${STEPS.map(([a, b], i) => `<li class="flex items-center gap-2 rounded-xl border px-3 py-2 ${i === step ? 'border-[#1D4ED8] bg-white' : 'border-transparent'}"><span class="grid h-6 w-6 shrink-0 place-items-center rounded-full text-[11px] font-bold ${i < step ? 'bg-emerald-500 text-white' : i === step ? 'bg-[#1D4ED8] text-white' : 'border border-slate-300 text-slate-500'}">${i < step ? '✓' : i + 1}</span><span class="hidden min-w-0 md:block"><span class="block text-sm font-semibold">${a}</span><span class="block truncate text-[11px] text-slate-500">${b}</span></span></li>`).join('')}</ol>
-        <div class="${CARD} mt-3 p-5">
+        <ol class="mt-4 grid grid-cols-5 gap-2" data-g="wiz-steps">${STEPS.map(([a, b], i) => `<li class="flex items-center gap-2 rounded-xl border px-3 py-2 ${i === step ? 'border-[#1D4ED8] bg-white' : 'border-transparent'}"><span class="grid h-6 w-6 shrink-0 place-items-center rounded-full text-[11px] font-bold ${i < step ? 'bg-emerald-500 text-white' : i === step ? 'bg-[#1D4ED8] text-white' : 'border border-slate-300 text-slate-500'}">${i < step ? '✓' : i + 1}</span><span class="hidden min-w-0 md:block"><span class="block text-sm font-semibold">${a}</span><span class="block truncate text-[11px] text-slate-500">${b}</span></span></li>`).join('')}</ol>
+        <div class="${CARD} mt-3 p-5" data-g="wiz-body">
           <div class="mb-4 flex flex-wrap gap-6 border-b border-slate-100 pb-3 text-xs text-slate-600"><span>Classroom <strong>${S.classes.length} of 100 used</strong></span><span>Class operation <strong>${143 + S.classes.length} of 1000 used</strong></span></div>
           ${body}
           <div class="mt-6 flex items-center justify-between border-t border-slate-100 pt-4 text-sm"><span class="text-slate-500">Step ${step + 1} of 5</span>
@@ -345,14 +349,14 @@
       if (L.ended) return `${header('Class ended', esc(c.title))}
         <div class="mt-4 grid gap-3 sm:grid-cols-3">${[['Attendance', '29 / 32', 'saved automatically'], ['Recording', L.rec ? 'Saved' : 'Off', L.rec ? 'cloud recording ready' : 'recording paused'], ['Coverage', L.coverage || 'Not specified', 'logged at class end']].map(([a, b, d]) => `<div class="${CARD} p-4"><div class="text-[11px] font-bold uppercase text-slate-500">${a}</div><div class="mt-1 text-lg font-bold">${esc(b)}</div><div class="text-xs text-slate-500">${d}</div></div>`).join('')}</div>
         <button type="button" data-live="restart" class="${BTN2} mt-4">Start another class</button>`;
-      return `${header('Live room', `${esc(c.title)} · ${esc(o.teacher)} + Moderator · in the browser, no extra software`, `<span class="rounded-full px-3 py-1.5 text-xs font-bold ${L.rec ? 'bg-red-50 text-red-600' : 'bg-slate-100 text-slate-500'}">${L.rec ? '● Cloud recording' : 'Recording paused'}</span>`)}
+      return `${header('Live room', `${esc(c.title)} · ${esc(o.teacher)} + Moderator · in the browser, no extra software`, `<span data-g="live-rec" class="rounded-full px-3 py-1.5 text-xs font-bold ${L.rec ? 'bg-red-50 text-red-600' : 'bg-slate-100 text-slate-500'}">${L.rec ? '● Cloud recording' : 'Recording paused'}</span>`)}
         <div class="mt-4 grid gap-3 lg:grid-cols-3">
-          <div class="rounded-xl bg-slate-900 p-3 lg:col-span-2">
+          <div class="rounded-xl bg-slate-900 p-3 lg:col-span-2" data-g="live-board">
             <div class="relative grid h-56 place-items-center rounded-lg bg-white">
               <span class="absolute left-3 top-2 text-[10px] font-bold uppercase tracking-wider text-[#1D4ED8]">${L.share ? 'Screen share' : 'Whiteboard'}</span>
               ${L.share ? `<p class="text-sm font-semibold">Sharing: “${esc(c.course)} — slides 4 to 9”</p>` : `<div class="text-center"><svg viewBox="0 0 220 80" class="mx-auto h-24 w-64" aria-hidden="true"><path d="M10 60 C50 10, 90 10, 120 45 S190 70, 210 20" fill="none" stroke="#0EA5E9" stroke-width="3"/><circle cx="120" cy="45" r="5" fill="#FACC15"/></svg><p class="text-xs text-slate-600">Board held by <strong>${esc(L.board)}</strong></p></div>`}
             </div>
-            <div class="mt-3 flex flex-wrap justify-center gap-2 text-xs font-semibold">
+            <div class="mt-3 flex flex-wrap justify-center gap-2 text-xs font-semibold" data-g="live-controls">
               <button type="button" data-live="board" class="rounded-lg bg-slate-800 px-3 py-1.5 text-white hover:bg-slate-700">${L.board === o.teacher ? `Hand board to ${esc(o.people[0][0])}` : 'Take board back'}</button>
               <button type="button" data-live="share" class="rounded-lg bg-slate-800 px-3 py-1.5 text-white hover:bg-slate-700">${L.share ? 'Stop sharing' : 'Share screen'}</button>
               <button type="button" data-live="rec" class="rounded-lg bg-slate-800 px-3 py-1.5 text-white hover:bg-slate-700">${L.rec ? 'Pause recording' : 'Resume recording'}</button>
@@ -360,10 +364,10 @@
             </div>
           </div>
           <div class="space-y-3">
-            <div class="${CARD} p-4"><div class="flex justify-between text-xs font-bold uppercase text-slate-500">Class timer<button type="button" data-live="mode" class="normal-case ${BLUE}">${L.mode === 'countdown' ? 'Countdown' : 'Stopwatch'} ⇄</button></div>
+            <div class="${CARD} p-4" data-g="live-timer"><div class="flex justify-between text-xs font-bold uppercase text-slate-500">Class timer<button type="button" data-live="mode" class="normal-case ${BLUE}">${L.mode === 'countdown' ? 'Countdown' : 'Stopwatch'} ⇄</button></div>
               <div id="sbx-timer" class="mt-1 font-mono text-3xl font-bold">${fmt(L.secs)}</div>
               <div class="mt-2 flex gap-2"><button type="button" data-live="timer" class="${BTN} !px-3 !py-1">${L.running ? 'Pause' : 'Start'}</button><button type="button" data-live="treset" class="rounded-lg border border-slate-300 px-3 py-1 text-sm font-semibold">Reset</button></div></div>
-            <div class="${CARD} p-4 text-sm"><p class="text-slate-600">People <strong>29 / 32</strong> · Chat <strong>6</strong> new</p>
+            <div class="${CARD} p-4 text-sm" data-g="live-end"><p class="text-slate-600">People <strong>29 / 32</strong> · Chat <strong>6</strong> new</p>
               <label class="mt-3 block text-xs font-bold uppercase text-slate-500">Coverage at class end<input id="sbx-coverage" maxlength="80" value="${esc(L.coverage)}" placeholder="e.g. Chapter 4, sections 4.1–4.3" class="${INPUT} mt-1 normal-case" /></label>
               <button type="button" data-live="end" class="mt-3 w-full rounded-lg bg-slate-900 px-3 py-2 font-semibold text-white">End class &amp; log coverage</button></div>
           </div>
@@ -377,10 +381,10 @@
       const cols = [['Needs attention', 'border-red-500', 'text-red-600'], ['In progress', 'border-[#1D4ED8]', BLUE], ['Ready to review', 'border-emerald-600', 'text-emerald-700'], ['Blueprint saved', 'border-slate-400', 'text-slate-600']];
       return `${header('Material generation', 'Saved course blueprints. Open a course to generate, review and publish its videos.', `<button type="button" class="${BTN}" data-ai-new>✦ Generate course materials</button>`)}
         ${kpis([['Courses', S.boards.length], ['Lessons', S.boards.reduce((a, b) => a + parseInt(b.meta, 10), 0)], ['Planned videos', S.boards.reduce((a, b) => a + b.total, 0)]])}
-        <div class="mt-4 grid gap-3 md:grid-cols-2 xl:grid-cols-4">${cols.map(([name, bc, tc], ci) => `
+        <div class="mt-4 grid gap-3 md:grid-cols-2 xl:grid-cols-4" data-g="ai-board">${cols.map(([name, bc, tc], ci) => `
           <div class="rounded-xl border border-slate-200 bg-white/70 p-2"><div class="flex justify-between border-b-2 ${bc} px-2 pb-2 text-sm font-bold"><span>${name}</span><span class="${tc}">${S.boards.filter((b) => b.col === ci).length}</span></div>
             <div class="mt-2 space-y-2">${S.boards.filter((b) => b.col === ci).map((b) => `<div class="rounded-lg border-l-4 ${bc} bg-white p-3 shadow-sm${b.isNew ? ' ring-2 ring-[#FACC15]' : ''}"><div class="truncate text-sm font-bold">${esc(b.title)}</div><div class="text-xs text-slate-500">${esc(b.meta)}</div><div class="mt-2 h-1.5 rounded bg-slate-100"><div class="h-1.5 rounded bg-[#1D4ED8]" style="width:${Math.round((b.done / b.total) * 100)}%"></div></div><div class="mt-1 flex justify-between text-[11px] text-slate-500"><span>${esc(b.note)}</span><span class="font-semibold">${b.done} / ${b.total}</span></div></div>`).join('') || '<p class="px-2 py-3 text-xs text-slate-400">Nothing here</p>'}</div></div>`).join('')}</div>
-        <p class="mt-3 text-xs text-slate-500">Every AI draft is reviewed by your ${esc(o.teacher.toLowerCase())}s or Content Manager before ${esc(o.learners.toLowerCase())} see it.</p>`;
+        <p class="mt-3 text-xs text-slate-500" data-g="ai-note">Every AI draft is reviewed by your ${esc(pl(o.teacher.toLowerCase()))} or Content Manager before ${esc(o.learners.toLowerCase())} see it.</p>`;
     }
 
     function vAIForm() {
@@ -392,7 +396,7 @@
           <div class="space-y-3"><p class="text-[11px] font-bold uppercase tracking-wider ${BLUE}">What to teach</p>
             <label class="${LBL}">Course topic *<input data-ai="topic" maxlength="80" value="${esc(a.topic)}" placeholder="Topic or skills to teach" class="${INPUT} mt-1 normal-case tracking-normal" /></label>
             <div class="grid grid-cols-2 gap-3"><label class="${LBL}">Subject *<input data-ai="subject" maxlength="40" value="${esc(a.subject)}" placeholder="e.g. Science, Commerce" class="${INPUT} mt-1 normal-case tracking-normal" /></label>
-              <label class="${LBL}">${esc(o.level)}s *<select data-ai="level" class="${INPUT} mt-1 normal-case tracking-normal"><option value="">Select</option>${o.levels.map((l) => `<option ${a.level === l ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select></label></div>
+              <label class="${LBL}">${esc(pl(o.level))} *<select data-ai="level" class="${INPUT} mt-1 normal-case tracking-normal"><option value="">Select</option>${o.levels.map((l) => `<option ${a.level === l ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select></label></div>
             <label class="${LBL}">Target audience *<input data-ai="audience" maxlength="80" value="${esc(a.audience)}" placeholder="Age or ${esc(o.level.toLowerCase())} and prior experience" class="${INPUT} mt-1 normal-case tracking-normal" /></label>
             <label class="${LBL}">What learners will be able to do *<input data-ai="outcome" maxlength="120" value="${esc(a.outcome)}" placeholder="Observable skills the course will teach and assess" class="${INPUT} mt-1 normal-case tracking-normal" /></label>
           </div>
@@ -413,8 +417,8 @@
       }
       const valid = a.step !== 0 || (a.topic.trim() && a.subject.trim() && a.level && a.audience.trim() && a.outcome.trim());
       return `<div class="flex items-start gap-3"><button type="button" data-ai-exit class="grid h-8 w-8 place-items-center rounded-lg border border-slate-200 bg-white" aria-label="Back">‹</button><div><h3 class="text-xl font-bold ${BLUE}">Course materials</h3><p class="text-sm text-slate-600">Describe the course or upload reference documents; AI plans the lessons and videos for you to review.</p></div></div>
-        <ol class="mt-4 grid grid-cols-3 gap-2">${steps.map(([s, d], i) => `<li class="flex items-center gap-2 rounded-xl border px-3 py-2 ${i === a.step ? 'border-[#1D4ED8] bg-white' : 'border-transparent'}"><span class="grid h-6 w-6 shrink-0 place-items-center rounded-full text-[11px] font-bold ${i < a.step ? 'bg-emerald-500 text-white' : i === a.step ? 'bg-[#1D4ED8] text-white' : 'border border-slate-300 text-slate-500'}">${i < a.step ? '✓' : i + 1}</span><span class="hidden md:block"><span class="block text-sm font-semibold">${s}</span><span class="block text-[11px] text-slate-500">${d}</span></span></li>`).join('')}</ol>
-        <div class="${CARD} mt-3 p-5">${body}
+        <ol class="mt-4 grid grid-cols-3 gap-2" data-g="ai-steps">${steps.map(([s, d], i) => `<li class="flex items-center gap-2 rounded-xl border px-3 py-2 ${i === a.step ? 'border-[#1D4ED8] bg-white' : 'border-transparent'}"><span class="grid h-6 w-6 shrink-0 place-items-center rounded-full text-[11px] font-bold ${i < a.step ? 'bg-emerald-500 text-white' : i === a.step ? 'bg-[#1D4ED8] text-white' : 'border border-slate-300 text-slate-500'}">${i < a.step ? '✓' : i + 1}</span><span class="hidden md:block"><span class="block text-sm font-semibold">${s}</span><span class="block text-[11px] text-slate-500">${d}</span></span></li>`).join('')}</ol>
+        <div class="${CARD} mt-3 p-5" data-g="ai-body">${body}
           <div class="mt-5 flex justify-end gap-2 border-t border-slate-100 pt-4">${a.step === 0 ? `<button type="button" data-ai-next class="${BTN}" ${valid ? '' : 'disabled'}>Generate blueprint</button>` : a.step === 1 ? `<button type="button" data-ai-next class="${BTN}">Generate videos</button>` : `<button type="button" data-ai-done class="${BTN}" ${a.gen >= 100 ? '' : 'disabled'}>Open materials board</button>`}</div></div>`;
     }
 
@@ -422,13 +426,13 @@
     function vAdmissions() {
       const o = S.o;
       const count = (i) => S.leads.filter((l) => l.stage === i).length;
-      const actions = ['Verify contact →', 'Mark paid (Razorpay) →', 'Complete assessment →'];
-      return `${header('Admissions', 'Everyone who started registering through a classroom’s portal link, from first visit to enrolment.', `<button type="button" class="${BTN2}" data-toast="CSV export prepared (sample)">Export CSV</button>`)}
+      const actions = ['Verify contact →', 'Mark fee received →', 'Complete assessment →'];
+      return `${header('Admissions', 'Everyone who started registering through a classroom’s portal link, from first visit to enrolment.', `<button type="button" class="${BTN2}" data-g="adm-export" data-toast="CSV export prepared (sample)">Export CSV</button>`)}
         ${kpis([['All leads', S.leads.length], ['New', count(0)], ['Awaiting payment', count(1)], ['Paid · Assessment', count(2)], ['Enrolled', count(3)]])}
         <form id="sbx-lead-form" class="mt-4 flex flex-wrap gap-2" novalidate><input name="n" maxlength="50" placeholder="New enquiry — name" class="${INPUT} max-w-xs" aria-label="Enquiry name" /><select name="c" class="${INPUT} max-w-xs" aria-label="Classroom">${S.classes.map((c) => `<option>${esc(c.title)}</option>`).join('')}</select><button class="${BTN}">Add enquiry</button></form>
-        <div class="${CARD} mt-3 overflow-x-auto"><table class="w-full min-w-[38rem] text-left text-sm"><thead><tr class="text-[11px] uppercase tracking-wider text-slate-500"><th class="px-4 py-2">Lead</th><th class="px-4 py-2">Classroom</th><th class="px-4 py-2">Stage</th><th class="px-4 py-2">Source</th><th class="px-4 py-2">Next step</th></tr></thead>
+        <div class="${CARD} mt-3 overflow-x-auto"><table class="w-full min-w-[38rem] text-left text-sm" data-g="adm-table"><thead><tr class="text-[11px] uppercase tracking-wider text-slate-500"><th class="px-4 py-2">Lead</th><th class="px-4 py-2">Classroom</th><th class="px-4 py-2">Stage</th><th class="px-4 py-2">Source</th><th class="px-4 py-2">Next step</th></tr></thead>
           <tbody class="divide-y divide-slate-100">${S.leads.map((l, i) => `<tr${l.isNew ? ' class="bg-blue-50/60"' : ''}><td class="px-4 py-2.5 font-semibold">${esc(l.name)}</td><td class="px-4 py-2.5 text-slate-600">${esc(l.cls)}</td><td class="px-4 py-2.5">${pill(l.stage === 2 ? 'Assessment' : LEAD_STAGES[l.stage])}</td><td class="px-4 py-2.5 text-slate-600">direct</td><td class="px-4 py-2.5">${l.stage < 3 ? `<button type="button" data-lead="${i}" class="text-sm font-semibold ${BLUE} hover:underline">${actions[l.stage]}</button>` : '<span class="text-sm font-semibold text-emerald-700">Enrolled ✓</span>'}</td></tr>`).join('')}</tbody></table></div>
-        <p class="mt-2 text-xs text-slate-500">Fees go through Razorpay straight into ${esc(o.name)}’s own account.</p>`;
+        <p class="mt-2 text-xs text-slate-500">Each lead moves from enquiry to enrolment in one place, with the next step for your team on every row.</p>`;
     }
 
     // ----- Competitions & EduCoins -----
@@ -436,10 +440,10 @@
       const o = S.o;
       return `${header('Competitions', 'Create, publish and monitor quiz competitions.')}
         <div class="mt-4 grid gap-3 lg:grid-cols-3">
-          <div class="${CARD} p-4 lg:col-span-2"><div class="flex items-center justify-between">${pill('Live')}<span class="text-xs text-slate-500">Ends Dec 21, 2026</span></div>
+          <div class="${CARD} p-4 lg:col-span-2" data-g="comp-card"><div class="flex items-center justify-between">${pill('Live')}<span class="text-xs text-slate-500">Ends Dec 21, 2026</span></div>
             <h4 class="mt-2 text-lg font-bold">${esc(o.comp)}</h4><p class="text-sm text-slate-600">15 questions · 20 min · 150 EduCoins</p>
             <p class="mt-3 text-xs text-slate-500">Questions drawn from the AI question bank, with explanations shown after submission. Winners get a verifiable certificate.</p></div>
-          <div class="${CARD} p-4"><h4 class="text-xs font-bold uppercase tracking-wider text-slate-500">Live leaderboard · EduCoins</h4>
+          <div class="${CARD} p-4" data-g="comp-board"><h4 class="text-xs font-bold uppercase tracking-wider text-slate-500">Live leaderboard · EduCoins</h4>
             <ol class="mt-2 space-y-1.5 text-sm">${[...S.coins].sort((a, b) => b[1] - a[1]).map(([n, c], i) => `<li class="flex justify-between"><span>${i + 1}. ${esc(n)}</span><strong>${c}</strong></li>`).join('')}</ol>
             <button type="button" data-award class="${BTN} mt-3 w-full justify-center">Award 50 EduCoins to ${esc(S.coins[2][0].split(' ')[0])}</button></div>
         </div>`;
@@ -574,10 +578,234 @@
     };
   }
 
+  // ---------- Guided tutorial (7 steps in the home pop-up, 6 on solution pages) + per-section guides ----------
+  const TOUR_KEY = 'edubate_tour_done';
+  const GUIDES_KEY = 'edubate_guides_seen';
+  const ORG_NAMES = { school: 'Schools', college: 'Colleges', coaching: 'Coaching', incubator: 'Incubators', other: 'Corporate & Others' };
+  const TOUR = [
+    { org: true, nav: null, sel: '[data-tour-org]', title: 'Select your organization',
+      body: () => 'Switch between Schools, Colleges, Coaching, Incubators and Corporate. Roles, fields and sample data change to match.' },
+    { nav: 'users', sel: '[data-open-user]', title: 'Create a user', body: () => 'Add a student, teacher or any of six roles. Each role tile shows how many seats your plan has left.' },
+    { nav: 'classrooms', sel: '[data-new-class]', title: 'Create a classroom', body: () => 'Pick one of six delivery templates, then set the classroom, schedule and people. Nothing is created until you review it.' },
+    { nav: 'live', sel: '[data-g="live-board"]', title: 'Preview the live classroom', body: () => 'Hand over the whiteboard, run the class timer and record attendance — all in the browser.' },
+    { nav: 'materials', sel: '[data-ai-new]', title: 'Explore AI content creation', body: () => 'Describe a course and AI plans the lessons and videos. Every output waits for an educator’s review.' },
+    { nav: 'admissions', sel: '[data-g="kpis"]', title: 'Admissions pipeline', body: () => 'Follow every enquiry from registration to enrolment, with follow-up tasks for your team.' },
+    { nav: 'competitions', sel: '[data-g="comp-card"]', title: 'Competitions & leaderboards', body: () => 'Run timed quiz competitions and reward learners with EduCoins on a live leaderboard. Tap “?” in the sidebar any time for a guide to the section you are in.' },
+  ];
+  const lc = (t) => t.toLowerCase();
+  // One mini-tutorial per sidebar section. Steps whose target is not on screen (e.g. wizard vs. list view) are skipped.
+  const GUIDES = {
+    dashboard: { name: 'Dashboard', steps: [
+      { sel: '[data-g="dash-head"]', title: 'Your day at a glance', body: (o) => `The ${esc(o.admin)}’s home screen: today’s date and how many tasks are waiting for you.` },
+      { sel: '[data-g="dash-limits"]', title: 'Plan limit chips', body: () => 'Red means a limit is reached, amber means you are close to it, so you can add seats before anyone is blocked. The green chip shows who is online right now.' },
+      { sel: '[data-g="dash-kpis"]', title: 'Key numbers', body: (o) => `Users, live classrooms, sessions held, attendance, lessons completed and assignments. Each tile has a short trend line and a note on your ${esc(lc(o.learners))}.` },
+      { sel: '[data-g="dash-today"]', title: 'Today and upcoming', body: () => 'The next scheduled classes with the delivery template each one uses. “Schedule” opens the full calendar.' },
+      { sel: '[data-g="dash-action"]', title: 'Needs your action', body: () => 'Assessments, discussion posts and AI evaluations waiting for your approval. The “Try” links underneath jump straight to common tasks.' },
+    ] },
+    users: { name: 'Users', steps: [
+      { sel: '[data-open-user]', title: '+ Create New User', body: () => 'Opens the Create User form. Pick a role (Student, Teacher, Moderator, Operation, Content or Sales Manager), then the institute and personal details. A role tile is greyed out when its seats are full.' },
+      { sel: '[data-g="users-bulk"]', title: 'Bulk import', body: (o) => `Add a whole ${esc(lc(o.level))} of ${esc(lc(o.learners))} at once from a CSV file instead of one at a time.` },
+      { sel: '[data-g="users-export"]', title: 'Export', body: () => 'Downloads the current list, with your filters applied, as a spreadsheet.' },
+      { sel: '[data-g="kpis"]', title: 'Role counts', body: (o) => `Live totals for all users, ${esc(pl(lc(o.teacher)))}, ${esc(lc(o.learners))} and moderators. They update as soon as you add someone.` },
+      { sel: '[data-g="users-filters"]', title: 'Search and filters', body: (o) => `Search by name, username, email or mobile, then narrow the list by institute and ${esc(lc(o.level))}.` },
+      { sel: '[data-g="users-table"]', title: 'User table', body: () => 'Each person’s role, auto-generated username, created date and onboarding status. Anyone you just added is highlighted at the top.' },
+    ] },
+    classrooms: { name: 'Classrooms', steps: [
+      { sel: '[data-new-class]', title: '+ Create Classroom', body: () => 'Starts a five-step wizard: Template → Classroom → Schedule → People → Review.' },
+      { sel: '[data-g="kpis"]', title: 'Classroom health', body: (o) => `Total and live classrooms, how many are behind plan, ${esc(lc(o.learners))} enrolled, average progress and the six delivery templates.` },
+      { sel: '[data-g="class-table"]', title: 'Classroom list', body: (o) => `The ring shows how far each course has run. Each row lists the template, course, ${esc(lc(o.learners))}, start date and status.` },
+      { sel: '[data-g="wiz-steps"]', title: 'Wizard steps', body: () => 'Your place in the five steps. “Next” unlocks once the required fields on the current step are filled in.' },
+      { sel: '[data-g="wiz-body"]', title: 'Step details', body: () => 'The usage bar shows how many classrooms and class operations your plan has used. Fill in this step; on Template, the cards show how each flow is delivered and staffed.' },
+      { sel: '[data-wiz-create]', title: 'Create Classroom', body: () => 'Turns on only on the Review step, so nothing is created until you have checked it. Use ‹ to go back to the list.' },
+    ] },
+    live: { name: 'Live room', steps: [
+      { sel: '[data-g="live-rec"]', title: 'Recording status', body: () => 'Shows whether cloud recording is running. Recordings are saved to the classroom when the class ends.' },
+      { sel: '[data-g="live-board"]', title: 'Whiteboard and screen', body: () => 'The shared stage. It shows the whiteboard, or your slides while you share your screen.' },
+      { sel: '[data-g="live-controls"]', title: 'Class controls', body: (o) => `Hand the board to a ${esc(lc(o.learner))} and take it back, share your screen, pause recording, and save attendance in one click.` },
+      { sel: '[data-g="live-timer"]', title: 'Class timer', body: () => 'Switch between stopwatch and countdown with ⇄, then use Start, Pause and Reset to keep activities on time.' },
+      { sel: '[data-g="live-end"]', title: 'End class and log coverage', body: () => 'Shows who is in the room and new chat messages. Note what was covered, then end the class to save attendance, the recording and coverage together.' },
+      { sel: '[data-live="restart"]', title: 'Class summary', body: () => 'The ended class shows attendance, the recording and coverage. “Start another class” reopens the room.' },
+    ] },
+    materials: { name: 'AI course materials', steps: [
+      { sel: '[data-ai-new]', title: '✦ Generate course materials', body: () => 'Describe what to teach, to whom and the outcome. AI drafts a blueprint of lessons and videos for you to review.' },
+      { sel: '[data-g="kpis"]', title: 'Content totals', body: () => 'Courses, lessons and planned videos across all saved blueprints.' },
+      { sel: '[data-g="ai-board"]', title: 'Course board', body: () => 'Courses move across four columns: Needs attention, In progress, Ready to review and Blueprint saved. The bar on each card shows how many videos are generated.' },
+      { sel: '[data-g="ai-note"]', title: 'Educators stay in charge', body: (o) => `No AI draft reaches ${esc(lc(o.learners))} until a ${esc(lc(o.teacher))} or Content Manager approves it.` },
+      { sel: '[data-g="ai-steps"]', title: 'Three steps', body: () => 'Course details → Review blueprint → Generate videos. You can edit the blueprint before any video is made.' },
+      { sel: '[data-g="ai-body"]', title: 'Course details', body: (o) => `Fill in the topic, subject, ${esc(lc(o.level))}, audience and outcome, plus the number of lessons and videos per lesson. Then choose “Generate blueprint”.` },
+    ] },
+    admissions: { name: 'Admissions', steps: [
+      { sel: '[data-g="kpis"]', title: 'Stage counters', body: () => 'How many leads sit at each stage: New, Awaiting payment, Paid · Assessment and Enrolled.' },
+      { sel: '[data-g="adm-export"]', title: 'Export CSV', body: () => 'Downloads every lead and their stage for your counsellors or reports.' },
+      { sel: '#sbx-lead-form', title: 'Add an enquiry', body: () => 'Log a walk-in or phone enquiry against a classroom. It joins the pipeline as a New lead.' },
+      { sel: '[data-g="adm-table"]', title: 'Lead pipeline', body: () => 'Each lead’s classroom, stage and source. The “Next step” button moves them forward: verify contact, record the fee, complete the assessment, then enrol.' },
+    ] },
+    competitions: { name: 'Competitions', steps: [
+      { sel: '[data-g="comp-card"]', title: 'Live competition', body: () => 'A timed quiz with its question count, duration, EduCoins prize and end date. Questions come from the AI question bank and winners get a certificate.' },
+      { sel: '[data-g="comp-board"]', title: 'Live leaderboard', body: (o) => `${esc(o.learners)} ranked by EduCoins, updated as answers come in.` },
+      { sel: '[data-award]', title: 'Award EduCoins', body: () => 'Reward effort or a great answer. The leaderboard reorders straight away.' },
+    ] },
+  };
+  const tStore = {
+    get() { try { return sessionStorage.getItem(TOUR_KEY); } catch (_) { return '1'; } },
+    set() { try { sessionStorage.setItem(TOUR_KEY, '1'); } catch (_) { /* ignore */ } },
+  };
+  const gStore = {
+    seen() { try { return JSON.parse(sessionStorage.getItem(GUIDES_KEY) || '[]'); } catch (_) { return Object.keys(GUIDES); } },
+    add(v) { try { const s = gStore.seen(); if (!s.includes(v)) { s.push(v); sessionStorage.setItem(GUIDES_KEY, JSON.stringify(s)); } } catch (_) { /* ignore */ } },
+  };
+
+  function createTour(mount) {
+    const modal = mount.closest('.modal');
+    const host = mount.closest('.modal-panel') || mount.closest('.frame') || mount.parentElement;
+    const scroller = mount.parentElement;
+    if (getComputedStyle(host).position === 'static') host.style.position = 'relative';
+    // The organization step belongs only to the home-page pop-up, where the org switcher exists.
+    const tourSteps = TOUR.filter((s) => !s.org || (modal && modal.querySelector('[data-tour-org]')));
+    let i = -1; let steps = []; let kind = 'tour'; let guideName = ''; let quiet = false;
+    let ring = null; let cardEl = null; let pulsed = null;
+
+    const orgKey = () => (instances.find((x) => x.mount === mount) || {}).org || mount.dataset.sandboxOrg || 'school';
+    const profile = () => ORG[orgKey()] || ORG.school;
+    const currentView = () => { const b = mount.querySelector('aside [data-nav].bg-blue-50'); return b ? b.dataset.nav : 'dashboard'; };
+    function q(sel) {
+      if (sel === '[data-tour-org]') return (modal && modal.querySelector('[data-tour-org]')) || null;
+      return mount.querySelector(sel);
+    }
+    const target = () => (i >= 0 && steps[i] ? q(steps[i].sel) : null);
+
+    function place() {
+      if (i < 0 || !ring) return;
+      const el = target();
+      if (!el) { if (kind === 'guide') end(); return; }
+      const hr = host.getBoundingClientRect(); const r = el.getBoundingClientRect();
+      const pad = 6;
+      const top = Math.max(r.top - hr.top - pad, 4); const left = Math.max(r.left - hr.left - pad, 4);
+      const w = Math.max(Math.min(r.width + pad * 2, hr.width - left - 4), 24); const h = Math.max(Math.min(r.height + pad * 2, hr.height - top - 4), 24);
+      Object.assign(ring.style, { top: `${top}px`, left: `${left}px`, width: `${w}px`, height: `${h}px` });
+      const cw = cardEl.offsetWidth; const ch = cardEl.offsetHeight;
+      let ct = top + h + 12; if (ct + ch > hr.height - 8) ct = top - ch - 12; if (ct < 8) ct = Math.max(8, hr.height - ch - 12);
+      let cl = left; if (cl + cw > hr.width - 12) cl = hr.width - cw - 12; cl = Math.max(12, cl);
+      if (hr.width < 560) { cl = (hr.width - cw) / 2; ct = hr.height - ch - 12; }
+      Object.assign(cardEl.style, { top: `${ct}px`, left: `${cl}px` });
+    }
+
+    function show(n) {
+      i = n;
+      const s = steps[i];
+      if (pulsed) { pulsed.classList.remove('tour-pulse'); pulsed = null; }
+      if (s.nav) {
+        const nb = mount.querySelector(`[data-nav="${s.nav}"]`);
+        if (nb && !nb.className.includes('bg-blue-50')) { quiet = true; nb.click(); quiet = false; }
+        const nb2 = mount.querySelector(`[data-nav="${s.nav}"]`);
+        if (nb2) { nb2.classList.add('tour-pulse'); pulsed = nb2; }
+      }
+      const last = i === steps.length - 1;
+      const label = kind === 'tour' ? `Step ${i + 1} of ${steps.length}` : `${guideName} guide · ${i + 1} of ${steps.length}`;
+      cardEl.innerHTML = `<p class="step">${label}</p><h3 id="tour-title-${uid}">${s.title}</h3><p>${s.body(profile(), orgKey())}</p>
+        <div class="tour-dots" aria-hidden="true">${steps.map((_, k) => `<i class="${k === i ? 'on' : ''}"></i>`).join('')}</div>
+        <div class="tour-actions"><button type="button" class="tour-skip" data-tour-skip>${kind === 'tour' ? 'Skip tutorial' : 'Close guide'}</button>
+        ${i > 0 ? '<button type="button" class="btn btn-line !px-3 !py-1.5 text-xs" data-tour-back>Back</button>' : ''}
+        <button type="button" class="btn btn-sun !px-3 !py-1.5 text-xs" data-tour-next>${last ? (kind === 'tour' ? 'Finish' : 'Got it') : 'Next →'}</button></div>`;
+      cardEl.querySelector('[data-tour-skip]').addEventListener('click', end);
+      const back = cardEl.querySelector('[data-tour-back]'); if (back) back.addEventListener('click', () => show(i - 1));
+      cardEl.querySelector('[data-tour-next]').addEventListener('click', () => (i === steps.length - 1 ? end() : show(i + 1)));
+      later(() => {
+        if (i !== n) return;
+        const el = target();
+        if (el && scroller && scroller.contains(el)) {
+          const sr = scroller.getBoundingClientRect(); const r = el.getBoundingClientRect();
+          if (r.top < sr.top || r.bottom > sr.bottom) scroller.scrollTop += r.top - sr.top - 24;
+        }
+        place();
+        const nx = cardEl && cardEl.querySelector('[data-tour-next]'); if (nx && document.activeElement !== nx) nx.focus({ preventScroll: true });
+      });
+    }
+
+    const uid = Math.random().toString(36).slice(2, 7);
+    const later = (fn) => { requestAnimationFrame(fn); setTimeout(fn, 80); };
+    const mo = new MutationObserver(() => later(place));
+    function onKey(e) {
+      if (i < 0) return;
+      if (e.key === 'ArrowRight' && i < steps.length - 1) { e.preventDefault(); show(i + 1); }
+      if (e.key === 'ArrowLeft' && i > 0) { e.preventDefault(); show(i - 1); }
+      if (e.key === 'Escape' && !modal) end();
+    }
+    function teardown() {
+      if (pulsed) pulsed.classList.remove('tour-pulse');
+      mo.disconnect();
+      if (scroller) scroller.removeEventListener('scroll', place);
+      window.removeEventListener('resize', place);
+      document.removeEventListener('keydown', onKey);
+      if (ring) ring.remove(); if (cardEl) cardEl.remove();
+      ring = cardEl = pulsed = null; i = -1;
+    }
+    function open(list, k, name) {
+      if (i >= 0) teardown();
+      if (!list.length) return;
+      steps = list; kind = k; guideName = name || '';
+      ring = document.createElement('div'); ring.className = 'tour-ring'; ring.setAttribute('aria-hidden', 'true');
+      cardEl = document.createElement('div'); cardEl.className = 'tour-card glass-strong';
+      cardEl.setAttribute('role', 'dialog'); cardEl.setAttribute('aria-labelledby', `tour-title-${uid}`); cardEl.setAttribute('aria-live', 'polite');
+      host.append(ring, cardEl);
+      mo.observe(mount, { childList: true, subtree: true });
+      if (scroller) scroller.addEventListener('scroll', place, { passive: true });
+      window.addEventListener('resize', place);
+      document.addEventListener('keydown', onKey);
+      show(0);
+    }
+    function start() { if (i >= 0 && kind === 'tour') return; open(tourSteps, 'tour'); }
+    function guide(view) {
+      const v = view || currentView(); const g = GUIDES[v]; if (!g) return;
+      gStore.add(v);
+      const list = g.steps.filter((s) => q(s.sel));
+      open(list.length ? list : [{ sel: 'section', title: g.name, body: () => 'Explore this section freely. Everything here uses sample data.' }], 'guide', g.name);
+    }
+    function end() {
+      const wasTour = kind === 'tour' && i >= 0;
+      teardown();
+      if (wasTour) {
+        tStore.set();
+        const dash = mount.querySelector('[data-nav="dashboard"]'); if (dash) { quiet = true; dash.click(); quiet = false; }
+      }
+    }
+
+    // "?" / "Section guide" buttons are re-rendered with the portal, so listen on the mount.
+    mount.addEventListener('click', (e) => {
+      if (e.target.closest('[data-section-guide]')) { e.preventDefault(); guide(); return; }
+      const nav = e.target.closest('[data-nav]');
+      if (nav && !quiet && i >= 0 && kind === 'guide') end(); // a section guide belongs to its section
+      // First visit to a section (after the main tour) plays its guide once per session.
+      if (nav && !quiet && i < 0 && tStore.get() && !gStore.seen().includes(nav.dataset.nav)) {
+        const v = nav.dataset.nav; setTimeout(() => { if (i < 0 && currentView() === v) guide(v); }, 250);
+      }
+    });
+
+    // Restart control for the full tour
+    let restart = modal && modal.querySelector('[data-tour-restart]');
+    if (!restart) {
+      const bar = host.querySelector('.frame-bar');
+      if (bar) { restart = document.createElement('button'); restart.type = 'button'; restart.className = 'tour-restart'; restart.textContent = 'Take the tour'; bar.appendChild(restart); }
+    }
+    if (restart) restart.addEventListener('click', () => { if (i >= 0 && kind === 'tour') show(0); else open(tourSteps, 'tour'); });
+
+    // Auto-start once per session: when the demo pop-up opens, or when an embedded portal scrolls into view
+    if (modal) {
+      modal.addEventListener('modal:open', () => { if (!tStore.get()) setTimeout(start, 450); });
+      modal.addEventListener('modal:close', () => { if (i >= 0) end(); });
+    } else if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((en) => {
+        if (en.some((x) => x.isIntersecting) && !tStore.get()) { io.disconnect(); setTimeout(start, 600); }
+      }, { threshold: 0.55 });
+      io.observe(host);
+    }
+    return { start, end, guide, get step() { return i; }, get kind() { return kind; }, get steps() { return steps.length; } };
+  }
+
   // ---------- Auto-mount ----------
   const instances = [];
   function init() {
-    document.querySelectorAll('[data-sandbox-org]').forEach((el) => { instances.push(createPortal(el, el.dataset.sandboxOrg)); });
+    document.querySelectorAll('[data-sandbox-org]').forEach((el) => { const p = createPortal(el, el.dataset.sandboxOrg); p.mount = el; p.tour = createTour(el); instances.push(p); });
   }
   window.EdubateSandbox = {
     setOrg(key) { instances.forEach((i) => i.setOrg(key)); },

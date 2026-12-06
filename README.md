@@ -4,27 +4,32 @@ Official marketing and product website for **Edubate** (*Learning Experiential P
 
 ---
 
-## Pages & Structure
+## Pages & Structure (clean URLs)
 
-- `index.html` — Home page (Ecosystem Partners marquee, Hero, high-res portal showcase, interactive organization comparison table, scroll-triggered lead modal, and pop-up interactive demo portal)
-- `features.html` — Full platform capabilities (6 classroom formats, 7 roles, 5 AI tools, live classroom, AI content moderation, admissions CRM, and native integrations)
-- `pricing.html` — Launch plans (**Edubate Premium**, **Edubate Pro**, **Edubate Max**) with Monthly/Yearly toggle and full feature comparison table
-- `about.html` — About Edubate, Vision & Mission, Ecosystem Partners, and SNN Eduworld Pvt. Ltd.
-- `contact.html` — Demo request form, office address, and embedded map
-- `privacy.html` & `terms.html` — Privacy Policy and Terms & Conditions
-- `solutions/` — Tailored solution pages with organization-specific interactive portal demos:
-  - `solutions/schools.html`
-  - `solutions/colleges.html`
-  - `solutions/coaching.html`
-  - `solutions/incubators.html`
-  - `solutions/general.html`
+Every page lives in its own folder, so the address bar never shows `.html`:
+
+| URL | File | What it is |
+|---|---|---|
+| `/` | `index.html` | Home: partner ribbon, hero portal carousel, organization roulette, "How an AI course is built", classroom-formats carousel, pricing preview, demo portal pop-up |
+| `/features/` | `features/index.html` | Capabilities as diagrams and visuals |
+| `/pricing/` | `pricing/index.html` | 4 plans, Monthly/Yearly (Save 20%), comparison table — from `docs/PRICING_SPEC.md` |
+| `/about/` | `about/index.html` | The Edubate story, vision & mission, SNN Eduworld Pvt. Ltd. |
+| `/contact/` | `contact/index.html` | Demo request form, office address and map |
+| `/privacy/`, `/terms/` | `privacy/index.html`, `terms/index.html` | Legal pages — from `docs/LEGAL_SPEC.md` |
+| `/solutions/schools/` … `/solutions/general/` | `solutions/*/index.html` | Organization pages with an embedded demo portal |
+| — | `404.html` | Not-found page; forwards old `*.html` links to the clean URLs |
+
+Internal links are written relative to each page (e.g. `../pricing/`), so they resolve to the same clean URLs on `edubate.in` and also work from a GitHub Pages project URL.
 
 ### Core Assets & Scripts
-- `styles.css` — Custom styling, Liquid-Glass surfaces, and responsive utilities
-- `script.js` — Navigation, Solutions dropdown, scroll-triggered lead modal, and form handling
-- `sandbox.js` — Cloned interactive portal demo container with organization-specific workflows
-- `assets/` — Brand kit (`brand-kit/`), partner logos (`partners/`), and portal screenshots (`portal/`)
+- `styles.css` — Brand tokens, Liquid-Glass surfaces and all components
+- `script.js` — Navigation, Solutions dropdown, carousels, organization roulette, AI-course stepper, pricing toggle, scroll-triggered lead modal, forms
+- `sandbox.js` — Interactive demo portal (organization-specific) with the 7-step guided tutorial
+- `assets/` — Brand kit (`brand-kit/`), fonts (`fonts/`), partner logos (`partners/`), portal screenshots and walkthroughs (`portal/`)
 - Root favicons & manifest — `favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `og-image-1200x630.png`, `site.webmanifest`
+
+### Docs
+Internal specs and logs live in `docs/`: `CONTENT_BRIEF.md`, `PRICING_SPEC.md`, `LEGAL_SPEC.md`, `PORTAL_NOTES.md`, `PROGRESS_LOG.md`. `CLAUDE.md` stays at the root.
 
 ---
 
@@ -36,7 +41,7 @@ Run a lightweight static server from this folder:
 python3 -m http.server 8080
 ```
 
-Then open `http://localhost:8080` in your browser.
+Then open `http://localhost:8080` in your browser. (Opening the files directly with `file://` won’t resolve folder URLs like `features/`.)
 
 ---
 

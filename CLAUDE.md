@@ -1,76 +1,63 @@
-# CLAUDE.md — Edubate Website Project Guide
+# CLAUDE.md — Edubate Website Project Guide (CEO Review & V2 Polish)
 
-This file provides full context, rules, architecture, and build instructions for **Claude Code** working on the **Edubate** SaaS LMS marketing & sales website.
-
----
-
-## 1. Project Overview & Strict Rules
-- **Product**: **Edubate** — a pure **B2B SaaS white-labeled Learning Management System (LMS)** ("Learning Experiential Platform") by **SNN Eduworld Pvt. Ltd.**, sold to Schools, Colleges/Universities, Coaching Institutes, Incubators/Accelerators, and Corporate/Training Organizations.
-- **Strict SaaS Positioning Rule**: Position Edubate strictly as a **general-purpose SaaS LMS platform** for teaching, training, admissions, and operations. Do **NOT** position it as a coding helper, and do **NOT** mention any code compiler, Blockly/codely, or coding-specific IDE anywhere in the website.
-- **Strict Branding Rule**: Brand everything **exclusively as Edubate** (with `SNN Eduworld Pvt. Ltd.` as the parent company in the footer/about). Do **NOT** mention `AptCoder` or `AptCortex` anywhere in visible UI, copy, HTML comments, metadata, or filenames. Use **`EduCoins`** for learner reward points.
-  - **Single exception (approved 2026-12-05)**: AptCoder may appear **only** as a sister brand of SNN Eduworld Pvt. Ltd., always written **APTCODER** — the very-bottom footer line "SNN Eduworld Pvt. Ltd. brands: APTCODER · Kaushal Hub · Edubate" (all three linked), the About page's parent-company sentence, the matching `subOrganization` entries in the JSON-LD and the "SNN Eduworld" section of `llms.txt`, linking to `https://aptcoder.com/`. Never describe Edubate itself with AptCoder (or AptCortex) wording, and never mention coding features.
-- **Brand Kit & Logo Assets (`assets/brand-kit/`)**: Replace `#edubate-logo-placeholder` and add the official `<link rel="icon">` favicon using the files extracted from `Edubate-Brand-Kit-v1.zip` inside `assets/brand-kit/`.
-- **Incremental Logging**: After every completed milestone or file update, append a short entry to `PROGRESS_LOG.md`.
+This file provides full context, rules, architecture, and build instructions for **Claude Code** working on the **Edubate** SaaS LMS website.
 
 ---
 
-## 2. Visual Design — Non-AI-ish, Authentic B2B SaaS Aesthetic
-- **Avoid Generic "AI-ish" Templates**:
-  - Do NOT use repetitive 3-column numbered-badge grids, generic purple/indigo gradients, or cliché AI hero layouts.
-  - Design an **authentic, bespoke, human-crafted B2B SaaS website** for decision-makers aged 25–50: clean editorial typography, balanced asymmetry, generous whitespace, **high-resolution crisp portal screenshots**, and sober **Yellow & Light Blue** accents with subtle Liquid-Glass surfaces.
-- **Brand Palette**:
-  - **Light Blue** (primary highlights, soft surfaces, trust accents): `#0EA5E9`, `#38BDF8`, `#E0F2FE`
-  - **Yellow** (primary CTAs, active highlights): `#FACC15`, `#EAB308` (paired with `#0F172A` dark slate text for crisp contrast)
-- **Motion & Media (Sharp, High-Resolution & Lightweight)**:
-  - Re-capture / export all portal screenshots at **2x Retina resolution (`deviceScaleFactor: 2`)** and optimize them (crisp WebP / compressed PNG) so UI text is razor-sharp with small file sizes—never blurry or low-res.
+## 1. Strict Branding, Positioning & Clean URLs
+- **Product & Company**: **Edubate** (*Learning Experiential Platform*), an initiative of **SNN Eduworld Pvt. Ltd.** (`C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309`, `hello@edubate.in`, `+91-9318497057`).
+- **Strict SaaS Positioning**: Pure **B2B SaaS LMS platform**—NEVER mention code compilers, Blockly/codely, or coding-helper tools. Use **`EduCoins`** for reward coins. Never mention `AptCoder` or `AptCortex`.
+- **Clean Extensionless URLs (CRITICAL)**:
+  - The live site on GitHub Pages (`edubate.in`) must NOT show `.html` in the address bar (e.g., `edubate.in/`, `edubate.in/features/`, `edubate.in/pricing/`, `edubate.in/about/`, `edubate.in/contact/`, `edubate.in/solutions/schools/`).
+  - Convert pages to directory-based clean routes (`features/index.html`, `pricing/index.html`, `about/index.html`, `contact/index.html`, `privacy/index.html`, `terms/index.html`, `solutions/schools/index.html`, etc.) and update all navbar, footer, and internal links to `/` or `/features/`, `/pricing/`, `/about/`, `/contact/`, `/solutions/schools/`, etc.
 
 ---
 
-## 3. Multi-Page Site Architecture (Link Every Page Together)
-Convert the site from a 1-page layout into a **full multi-page website** where every page shares a consistent navbar and detailed footer:
-1. `index.html` — **Home Page**:
-   - **Flowing Ecosystem Partners Image Ribbon (Immediately Below Navbar)**: Place the continuous horizontal marquee ribbon labeled **"Our Ecosystem Partners"** **directly under the navbar at the very top of `index.html`** (before the hero), using **all partner logo images** from `assets/partners/` (extracted from `organisations.zip`)—not plain text.
-   - Hero with crisp high-res portal screenshots & animated product walkthroughs, plus a **"Try Interactive Demo Portal"** CTA button that opens a **pop-up modal container** (do **not** embed the large sandbox inline on `index.html`).
-   - **Tabular Organization Comparison Section** (replacing the clicker-only list): Display a clean, side-by-side **comparison/features table** across all 5 organization types (**Schools**, **Colleges**, **Coaching Institutes**, **Incubators**, **Corporate & Others**) showing key capabilities (Classroom Formats, AI & Teaching Workflows, Content Safety, Admissions & Payments, Best-Fit Setup) with direct links to each organization's page and demo.
-2. `features.html` — **Platform Features** (6 classroom formats, 7 roles, 5 AI tools, live classroom, AI content safety, admissions CRM, integrations).
-3. `pricing.html` — **Pricing & Plans**: Build directly from **`PRICING_SPEC.md`** (Launch offer banner, Monthly/Yearly toggle, 3 plan cards: Edubate Premium ₹5,999, Edubate Pro ₹12,999, Edubate Max ₹24,999, plus full feature comparison table underneath).
-4. `about.html` — **About Edubate** (Match the About section style from `kaushalhub.in`: **"An initiative of SNN Eduworld Pvt. Ltd."**, practical learning + real-world impact, Vision & Mission blocks, and **all partner logo images** from `assets/partners/`).
-5. `contact.html` — **Book a Demo / Contact** (Lead form, office address, confirmed contact `+91-9318497057`, `hello@edubate.in`, embedded map).
-6. `terms.html` & `privacy.html` — **Legal Pages**: Built strictly from **`LEGAL_SPEC.md`** (adapted for **Edubate** SaaS LMS under **SNN Eduworld Pvt. Ltd.**, Noida jurisdiction, zero AptCoder mentions).
-7. `solutions/` — **Tailored Organization Pages**:
-   - `solutions/schools.html`
-   - `solutions/colleges.html`
-   - `solutions/coaching.html`
-   - `solutions/incubators.html`
-   - `solutions/general.html`
+## 2. CEO Review Changes — Home Page (`index.html`)
+1. **Hero Image / Carousel Size**:
+   - Enlarge the right-hand hero portal carousel so it spans cleanly from the top headline (`Run your institution's learning on your own portal.`) down to the bottom CTA buttons—so the portal frame never looks cut off or incomplete.
+2. **Organization Selector (Roulette / Interactive Switcher + Visuals)**:
+   - Replace the static 5-column comparison table with an **interactive roulette / switcher style** across **Schools, Colleges, Coaching Institutes, Incubators, and Corporate & Others**.
+   - Selecting an organization updates the content on one side (left/right) and displays a **custom generated visual / animated GIF / illustration** for that specific platform on the opposite side.
+3. **Replace "Five steps. Nothing is created until you review it." (Fix Overlapping Screenshot)**:
+   - Remove the overlapping classroom-setup screenshot and the old "creating users / course materials" steps.
+   - Replace with **"How an AI Course is Built"**—a clean, attractive, client-friendly flow (e.g., 4–5 crisp visual steps showing how an educator goes from brief/syllabus to reviewed AI course).
+4. **Rephrase & Upgrade the 6 Classroom Formats Section**:
+   - Rephrase the headline *"Sell batches, 1-to-1s, webinars and recorded courses from one place."* into polished executive SaaS language (e.g., *"Deliver live cohorts, 1-to-1 mentoring, webinars, and self-paced programs from one unified platform."*).
+   - Replace the plain 6-row table with an **interactive Carousel + Floating Caption Container** showing each format (**Live Group Class**, **Live Private Class**, **Flexible Live Group**, **Live Webinar**, **Self-Paced Scheduled**, **Self-Paced Open**) with its caption/details and a generated visual/GIF/video preview.
+5. **Upgrade "AI drafts. Your people decide."**:
+   - Make the headline and copy sharper and more compelling (e.g., *"AI builds the first draft. Your educators own the final word."*).
+   - After the 5 AI tools, clearly add **"and more..."** (highlighting automated attendance, AI content moderation, daily summary briefs, etc.) so it doesn't feel limited to 5 items.
+6. **Highlight `youracademy.edubate.in`**:
+   - In the *"Your brand, your tools"* section, give **`youracademy`** in `youracademy.edubate.in` a clean, subtle **animated highlight** (e.g., animated underline/shimmer/badge).
 
 ---
 
-## 4. Navigation, Lead Modal & Exact Portal Cloning Rules
-1. **Navbar "Solutions" Auto-Selector (Renamed from "Our Organization")**:
-   - Rename `"Our Organization"` to **`Solutions`** in the navbar across all pages—a clean dropdown menu that routes visitors to `solutions/schools.html`, `colleges.html`, `coaching.html`, `incubators.html`, or `general.html`.
-   - Link cleanly to Home, Features, Pricing, Solutions, About, Contact, and Book a Demo.
-2. **Scroll-Triggered Lead Modal After Comparison Table (`script.js`)**:
-   - Do **NOT** trigger `#org-lead-modal` on a 5-second timer (it feels too early).
-   - Trigger `#org-lead-modal` **only when the visitor scrolls past the Organization Comparison Table** on `index.html` (using `IntersectionObserver` or scroll position, once per session).
-   - Captures Name, Organization Type, Email ID, and optional Phone, then redirects to the selected `solutions/*.html` page.
-3. **Exact Portal Cloning + Org-Specific Demo Pop-Up (`sandbox.js`)**:
-   - **Do NOT invent or recreate the portal UI from imagination.**
-   - Open `https://coding.app.staging.platform.aptcoder.com/dashboard` using the login credentials provided by the user (**strictly read-only**: do not edit, create, or delete anything).
-   - Document the exact UI, sidebar, colors, and step-by-step flows in `PORTAL_NOTES.md`, and capture real screenshots + animated walkthrough GIFs/videos into `assets/portal/`.
-   - **Home Page (`index.html`)**: Display the real screenshots & animated walkthroughs inline, and wire **"Try Interactive Demo Portal"** to open a **pop-up modal container** housing the cloned interactive portal. Inside that pop-up, include an **Organization Selector** (School, College, Coaching, Incubator, Corporate/Other) that dynamically switches the demo portal's tabs, fields, and workflows to match **that organization's specific use cases** (e.g., adding students/founders, creating classrooms/batches, running live sessions).
-   - **Solution Pages (`solutions/*.html`)**: Embed the same cloned interactive portal container pre-set to that page's organization, triggering `#sandbox-upsell-modal` after 2+ interactions.
+## 3. Page-by-Page Changes (`features`, `pricing`, `about`, `contact`)
+1. **`features/` (`features/index.html`)**:
+   - Eliminate repeated text from `index.html`. Reduce copy length and present capabilities primarily through **pictorial formats, diagrams, generated GIFs, images, and short visual previews**.
+2. **`pricing/` (`pricing/index.html`)**:
+   - Rebuild strictly from **`PRICING_SPEC.md`** (4 plans in one row: **Edubate Premium ₹5,999**, **Edubate Pro ₹12,999**, **Edubate Max ₹24,999**, **Enterprise Custom**; Monthly / Yearly `Save 20%` toggle; `"EVERYTHING IN PREMIUM/PRO/MAX, PLUS"` predecessor bullets; Founding 50 offer banner; `"Every plan includes"` strip; full comparison table; `+ 18% GST` on every price; no payment gateway claims).
+3. **`about/` (`about/index.html`)**:
+   - Remove repeated content, remove the "Our Ecosystem Partners" ribbon, and remove the "Edubate Admin Dashboard" mockup from `about`.
+   - Feature the **official Edubate logo** prominently and craft a fresh, creative story about Edubate & **SNN Eduworld Pvt. Ltd.**
+4. **`contact/` (`contact/index.html`)**:
+   - Keep the layout as-is; keep the form ready for Google Sheets / `hello@edubate.in` backend integration (pending sheet URL).
 
 ---
 
-## 5. Detailed Footer (Matched to Kaushal Hub + SNN Eduworld Pvt. Ltd.)
-Every page must include a rich, multi-column footer modeled on `https://kaushalhub.in/`:
-- **Column 1 (Brand)**: Official Edubate logo, short tagline, and *"Edubate — An initiative of SNN Eduworld Pvt. Ltd."*
-- **Column 2 (Platform & Explore)**: Links to `index.html`, `features.html`, `pricing.html`, `about.html`, `contact.html`.
-- **Column 3 (Solutions)**: Links to `solutions/schools.html`, `solutions/colleges.html`, `solutions/coaching.html`, `solutions/incubators.html`, `solutions/general.html`.
-- **Column 4 (Get in Touch + Small Map)**:
-  - Company: **Edubate** (*An initiative of SNN Eduworld Pvt. Ltd.*)
-  - Office Address: **`C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309`**
-  - Email & Phone: **`hello@edubate.in`** · **`+91-9318497057`**
-  - **Small Embedded Map**: Compact Google Maps `<iframe>` showing Sector 59, Noida + a `"Get Directions"` link.
-- **Bottom Bar**: `© 2026 Edubate · An initiative of SNN Eduworld Pvt. Ltd. All rights reserved.` + clickable links to `privacy.html` and `terms.html` + Social links.
+## 4. Guided Interactive Tutorial Inside Demo Portal (`sandbox.js`)
+- Add a **step-by-step interactive onboarding tutorial overlay** inside the `#edubate-sandbox-mount` demo portal modal so first-time visitors immediately discover every interactive control (sidebar, buttons, forms):
+  - **Step 1**: Select your Organization Type (Schools / Colleges / Coaching / Incubators / Corporate)
+  - **Step 2**: Create a User (highlight sidebar/button)
+  - **Step 3**: Create a Classroom
+  - **Step 4**: Preview the Live Classroom
+  - **Step 5**: Explore AI Content Creation
+  - **Step 6**: Admissions Pipeline
+  - **Step 7**: Competitions & Leaderboards
+- Include `Step X of 7`, `Next →`, `Back`, and `Skip Tutorial` controls with a clean spotlight/highlight ring around the active UI element.
+
+---
+
+## 5. Repository Cleanup & Organization
+- Clean up stray/duplicate files in the root folder (`sandbox 2.js`, `script 2.js`, `PROGRESS_LOG 2.md`, `ACTION_LOG.txt`, `PROMPT.md`, `HANDOFF.md`) and move internal planning/spec `.md` files (`CLAUDE.md`, `CONTENT_BRIEF.md`, `PRICING_SPEC.md`, `LEGAL_SPEC.md`, `PORTAL_NOTES.md`, `PROGRESS_LOG.md`) into a neat `docs/` folder (or keep `CLAUDE.md` + `README.md` at root and move the rest to `docs/`) so the GitHub repo root looks clean and professional.

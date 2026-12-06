@@ -61,18 +61,69 @@
 - **Open items**: legal text should be reviewed by legal counsel before launch (especially trial/refund and liability wording); social links are placeholders; og:image uses a relative URL (needs the final domain); unused old PNGs in assets/portal/ (dashboard.png, courses.png, coding-lab.png, white-label-settings.png) should be deleted before publishing.
 - **Cleanup (2026-12-05)**: deleted the four unused pre-2x PNGs from `assets/portal/` (dashboard, courses, white-label-settings and the coding-named file); PORTAL_NOTES.md and HANDOFF.md updated to match.
 
-## 2026-12-05 — Technical SEO & search-visibility pass (no visible content/design changes)
-- **All 12 pages (`<head>` only):** unique `<title>` ≤60 chars ending "| Edubate"; unique meta description 120–160 chars (facts already on the page); absolute canonical (`https://www.edubate.in/…`, `.html` URLs as linked site-wide, home = `/`); full OG/Twitter set (`og:url`, `og:locale en_IN`, absolute `og:image` + alt, twitter title/description/image); favicon set declared at root URLs (ico 16/32/48, svg, 48/32/16 PNG, 180px apple-touch, manifest); JSON-LD `@graph` = Organization+LocalBusiness (address, email, phone, parentOrganization SNN Eduworld Pvt. Ltd., square logo; `sameAs` left out until real social URLs exist), WebSite, WebPage/AboutPage/ContactPage, BreadcrumbList on inner pages; `analytics.js` include.
-- **index.html:** commented Google Search Console verification meta (single place); below-the-fold classroom walkthrough video now `preload="none"` and starts when scrolled near (`data-autoplay-visible`), same poster/look.
-- **New files:** `analytics.js` (single GA4 ID constant, loads only on www.edubate.in / edubate.in), `robots.txt`, `sitemap.xml` (12 URLs, lastmod), `llms.txt`, `404.html` (noindex, shared header/footer, root-absolute links).
-- **script.js:** IntersectionObserver that lazy-starts `video[data-autoplay-visible]` (respects reduced motion).
-- **Verified locally** (staged exactly like the deploy workflow + robots/sitemap/llms/PNG favicons, served GitHub-Pages-style): every page 200 with title/description/canonical/og:url/one h1/parsing JSON-LD/no noindex; titles & descriptions unique; robots, sitemap, llms, all favicons, manifest, og-image 200; unknown URL → 404 + noindex; GA not loaded on localhost; lazy video stays unloaded until scrolled to. 320–430px: no sideways scroll on any page except home (pre-existing, unchanged by this pass: the "youracademy.edubate.in" h2 can't wrap).
-- **Blocking for deploy:** `.github/workflows/deploy-pages.yml` copies only `favicon.*`, so `robots.txt`, `sitemap.xml`, `llms.txt` and `favicon-16/32/48x48.png` are NOT published until the `cp` line is extended (left unchanged per instructions).
-- **Follow-up (same day):** deploy workflow `cp` line now also publishes `favicon-*.png`, `robots.txt`, `sitemap.xml`, `llms.txt` (user approved). Deleted unused `sandbox 2.js` / `script 2.js` (no references; previously published by `*.js`). Re-verified a build staged with the workflow's own commands: all checks pass. DNS checked read-only: apex A records → GitHub Pages, `www` CNAME → aptcoderdc.github.io, HTTPS (Let's Encrypt) + HTTP→HTTPS 301 working, Zoho MX + SPF + DKIM + DMARC (p=quarantine) already in place.
-- **Search Console (2026-12-05):** added the Google Search Console verification meta tag (URL-prefix property `https://www.edubate.in/`, HTML-tag method, no DNS needed) to the `<head>` of `index.html` only.
-- **Google Analytics 4 (2026-12-05):** set `GA_MEASUREMENT_ID = 'G-C2V6JTYZJ3'` in `analytics.js` (included on all 13 pages). Tested: gtag loads with this ID only on www.edubate.in / edubate.in; not on localhost, 127.0.0.1 or github.io.
-- **Final indexing audit (2026-12-05):** live crawl of all 12 sitemap pages: 47 internal URLs, no broken links/anchors, `lang` set, every image has width/height; schema.org validator: 0 errors. Added `solutions/index.html` (noindex redirect `/solutions/` → `/#organizations`, was a 404); `site.webmanifest` gains `id`, `start_url`, `scope`, `lang`, `description`; `robots.txt` now disallows internal brand-kit material (guidelines PDF, README, social banners, letterhead/presentations, raw fonts). Pages, logos, partner images and og-image remain crawlable (checked with robotparser).
-- **Images, video & SNN Eduworld brands (2026-12-05):** `sitemap.xml` now carries `image:image` entries for the Edubate portal screenshots on each page (12 images; partner logos excluded). Home-page JSON-LD adds two `VideoObject`s for the walkthrough MP4s (name/description from the on-page labels, poster thumbnails, 13 s / 10 s). Four short screenshot alts on `features.html` now name Edubate. Organization JSON-LD: `parentOrganization` SNN Eduworld Pvt. Ltd. lists `subOrganization` AptCoder (aptcoder.com), Kaushal Hub (kaushalhub.in) and Edubate. Footer brand column on all 13 footer pages: small muted line "SNN Eduworld brands: AptCoder · Kaushal Hub · Edubate"; About parent-company block: "SNN Eduworld also runs AptCoder and Kaushal Hub." `llms.txt` gets an SNN Eduworld section. CLAUDE.md branding rule updated with this single approved AptCoder exception. Verified: all SEO checks + crawl pass, schema graph parses, no new overflow at 320px (home's pre-existing overflow unchanged), deploy workflow untouched, nothing removed.
-- **Brand spelling (2026-12-05):** sister brand now written **APTCODER** everywhere it appears (footer line on all pages, About sentence, JSON-LD `subOrganization` name, `llms.txt`); CLAUDE.md exception updated to match. Checks re-run: all pass.
-- **Brands line moved (2026-12-05):** "SNN Eduworld Pvt. Ltd. brands: APTCODER · Kaushal Hub · Edubate" now sits as its own row at the very bottom of the footer on all 13 footer pages (all three linked: aptcoder.com, kaushalhub.in, www.edubate.in); removed from the brand column. CLAUDE.md exception wording updated. Checks + crawl re-run.
-- **Tab title, new-tab links, favicon (2026-12-05):** home `<title>`/og/twitter title now brand-first "Edubate | White-Label LMS for Schools, Colleges & Coaching" (inner pages keep "Page | Edubate"). APTCODER and Kaushal Hub links (footer ×13 + About) open in a new tab (`target="_blank" rel="noopener"`); the Edubate link stays same-tab. Every page (incl. 404 and /solutions/ redirect) now also declares `/android-chrome-192x192.png` (192×192, a multiple of 48 as Google prefers). Google's favicon service still returns its default globe for edubate.in (no icon processed yet); all icon URLs return 200, are square, crawlable by Googlebot-Image and show the Edubate mark.
+## 2026-12-06 — CEO review (V2): clean URLs, home redesign, pricing, features, about, guided tour
+- **Clean URLs**: every page moved into its own folder (`features/index.html`, `pricing/`, `about/`, `contact/`, `privacy/`, `terms/`, `solutions/*/`). All navbar, footer, in-page and script links (`script.js` routes) now use extensionless paths, written relative to each page so they resolve to `/features/`, `/solutions/schools/` etc. on edubate.in and also from a GitHub Pages project URL. Asset paths re-based (`../` / `../../assets/…`). Canonical + `og:url` per page; `og:image` is now absolute (`https://edubate.in/og-image-1200x630.png`). New `404.html` forwards old `*.html` links to the clean URLs.
+- **Repo cleanup**: removed `sandbox 2.js`, `script 2.js`, `PROGRESS_LOG 2.md`, `ACTION_LOG.txt`, `PROMPT.md`, `HANDOFF.md`; moved `CONTENT_BRIEF.md`, `PRICING_SPEC.md`, `LEGAL_SPEC.md`, `PORTAL_NOTES.md`, `PROGRESS_LOG.md` into `docs/` (README.md + CLAUDE.md stay at root). Stopped tracking `.DS_Store`; added `.gitignore`.
+- **Home**: hero carousel of 5 real 2x portal screens now spans from the headline to the CTA buttons (caption, dots, pause; stats moved below). Static comparison table replaced by an interactive **organization roulette** (spin or pick; tailored copy + a generated visual per segment: real screen backdrop with animated sample-data cards). "Five steps" section and overlapping screenshot replaced by **How an AI course is built** (Brief → Blueprint → Lessons & assessments → AI video → Review & publish; auto-advancing stepper, real screens for steps 1 and 5, animated illustrations for 2–4). Classroom formats rewritten ("Deliver live cohorts, 1-to-1 mentoring, webinars and self-paced programmes from one unified platform.") as a **carousel with floating captions** and an animated illustration per format. AI section sharpened ("AI builds the first draft. Your educators own the final word.") with **"and more…"** chips. Animated highlight on **youracademy** in youracademy.edubate.in. Pricing preview rebuilt to the new spec.
+- **Pricing** (from docs/PRICING_SPEC.md): Founding 50 banner, 4 plans in one row (Premium ₹5,999, Pro ₹12,999, Max ₹24,999, Enterprise Custom), Monthly/Yearly **Save 20%** (₹4,799 / ₹10,399 / ₹19,999 a month; ₹57,590 / ₹1,24,790 / ₹2,39,990 a year), "+ 18% GST" next to every price, "Everything in Premium/Pro/Max, plus", "Every plan includes" strip, 4-column comparison table, spec footer note, refreshed FAQ. No payment-gateway claims, no crossed-out prices, no competitor names.
+- **Features**: text cut down; capabilities shown as format thumbnails, a 7-role org chart, AI tool tiles + "and more…", a live-classroom illustration, a moderation flow + strike ladder, an admissions funnel, an annotated dashboard with hotspots, a white-label sign-in illustration and integration tiles. Razorpay removed from the integrations list.
+- **About**: partners ribbon and admin-dashboard mockup removed; official stacked Edubate logo featured in a glass panel; new concise story (patchwork problem → one platform → the Woven Spark mark and "Learning that never stops"), vision & mission, SNN Eduworld Pvt. Ltd. block with contacts.
+- **Demo portal tutorial** (`sandbox.js`): 7-step guided tour (organization → create user → create classroom → live classroom → AI content → admissions → competitions) with spotlight ring, pulsing sidebar icon, "Step X of 7", Back / Next → / Finish, Skip tutorial, arrow-key support. Auto-starts once per session when the demo pop-up opens or an embedded portal scrolls into view; "Take the tour" restarts it.
+- **Fixes**: Terms trial wording aligned with the pricing spec (14 days, 30 min AI video, no card, OTP, one trial per institute; Enterprise listed); "facultys/batchs" typo on the Colleges and Coaching pages.
+- **Checks**: 13 pages / 832 internal references (links, anchors, assets, canonical URLs) resolve with no `.html` links left; banned-term scan clean; no horizontal overflow at 390px on any page; no script errors; roulette, carousels, stepper, pricing toggle and the full tour exercised in the browser.
+- **Open items**: Razorpay / "0% commission" claims still appear on the Schools, Coaching and Corporate solution pages, in the demo portal, and in Terms/Privacy (from LEGAL_SPEC) — conflicts with the pricing spec's "payment collected outside the platform"; confirm before removing. Social links are still placeholders. Legal text still needs counsel review.
+
+## 2026-12-06 — V3: fluid widths, mobile pass, section guides, payment copy archived
+
+**Fluid zoom-out scaling**
+- Every page container now uses `max-w-site`, which reads `--site-max: min(1440px, max(76rem, 92vw))` (`styles.css` `:root` and each page's Tailwind config).
+- Measured widths: 1216px at 1280, then 1440px at 1600, 1920 and 2560.
+
+**Mobile (375 / 390 / 768)**
+- An audit of all 12 pages at all 3 widths found zero horizontal overflow.
+- Fixed: the demo frame bar on solution pages overflowed at 375. The URL now truncates and the bar keeps its buttons.
+- Modals:
+  - Lead and upsell modals cap their height at the viewport and scroll inside.
+  - Tighter padding on phones, and 44px close buttons.
+  - The demo pop-up has a compact header, and its org switcher scrolls sideways.
+- Navigation:
+  - The mobile menu button and links are 44px touch targets.
+  - The menu closes on link tap or Escape, scrolls when it is tall, and switches its aria-label between Open and Close.
+- Tables:
+  - The solution-page format tables stack into labelled cards on phones (`data-label` is set by `script.js`).
+  - The pricing comparison keeps feature names and group labels pinned while swiping, with a "Swipe sideways" hint.
+
+**Demo portal tutorials (`sandbox.js`)**
+- Main tour:
+  - 7 steps in the home pop-up, including "Select your organization".
+  - 6 steps on `solutions/*/` pages, where the org step is dropped because there is no switcher.
+- Per-section guides: each sidebar section has its own mini-tutorial that spotlights its exact buttons, filters and workflows.
+  - Dashboard: 5 steps.
+  - Users: 6.
+  - Classrooms: list 3, plus wizard steps when the wizard is open.
+  - Live room: 5, plus the class-ended summary.
+  - AI course materials: board 4, plus the form steps when the form is open.
+  - Admissions: 4.
+  - Competitions: 3.
+- When guides play:
+  - Each guide auto-plays the first time a section is opened in a session, after the main tour.
+  - Replay anytime from the "?" button at the bottom of the portal sidebar, or the "Section guide" button in each section header.
+  - A guide closes itself when you switch section.
+- Also fixed plurals in the portal: "Faculty", not "Facultys"; "batches", not "batchs".
+
+**Payment wording removed, archived**
+- Razorpay and "0% commission" copy was removed from:
+  - `solutions/schools|coaching|general`
+  - the demo portal's Admissions view
+  - `terms/`: the learner-fees bullet was removed.
+  - `privacy/`: the gateway is no longer named.
+- The original text and the replacement text are kept in the hidden file `docs/.archive/payment-gateway-copy.md`, ready to restore.
+
+**About page**
+- The bottom company block now reads "Edubate — An initiative of SNN Eduworld Pvt. Ltd."
+- The story line now reads "So we set out to build…".
+
+**Checks**
+- Link check: 13 pages, 832 refs, 0 problems.
+- Banned-term and Razorpay scan: clean.
+- Tours and all 7 section guides exercised in the browser.
