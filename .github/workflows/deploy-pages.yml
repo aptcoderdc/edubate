@@ -1,4 +1,4 @@
-﻿name: Deploy to GitHub Pages
+name: Deploy to GitHub Pages
 
 on:
   push:
@@ -27,7 +27,7 @@ jobs:
         run: |
           mkdir -p _site
           cp CNAME *.html *.css *.js favicon.* favicon-*.png apple-touch-icon.png android-chrome-*.png og-image-*.png site.webmanifest robots.txt sitemap.xml llms.txt _site/
-          cp -r assets solutions _site/
+          cp -r assets solutions about contact features pricing privacy terms _site/
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
