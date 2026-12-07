@@ -3,62 +3,58 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.edubate.in/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <image:image><image:loc>https://www.edubate.in/assets/portal/dashboard.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.edubate.in/assets/portal/wiz1-selected.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.edubate.in/assets/portal/create-user.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.edubate.in/assets/portal/course-builder.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.edubate.in/assets/portal/admissions.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.edubate.in/assets/portal/material-board.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.edubate.in/features.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <image:image><image:loc>https://www.edubate.in/assets/portal/create-user.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.edubate.in/assets/portal/classrooms-list.webp</image:loc></image:image>
     <image:image><image:loc>https://www.edubate.in/assets/portal/course-builder.webp</image:loc></image:image>
     <image:image><image:loc>https://www.edubate.in/assets/portal/material-board.webp</image:loc></image:image>
     <image:image><image:loc>https://www.edubate.in/assets/portal/admissions.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.edubate.in/features/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image><image:loc>https://www.edubate.in/assets/portal/course-builder.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.edubate.in/assets/portal/admissions.webp</image:loc></image:image>
     <image:image><image:loc>https://www.edubate.in/assets/portal/dashboard.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.edubate.in/pricing.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <loc>https://www.edubate.in/pricing/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://www.edubate.in/solutions/schools.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <loc>https://www.edubate.in/solutions/schools/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://www.edubate.in/solutions/colleges.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <loc>https://www.edubate.in/solutions/colleges/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://www.edubate.in/solutions/coaching.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <loc>https://www.edubate.in/solutions/coaching/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://www.edubate.in/solutions/incubators.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <loc>https://www.edubate.in/solutions/incubators/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://www.edubate.in/solutions/general.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <loc>https://www.edubate.in/solutions/general/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://www.edubate.in/about.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <image:image><image:loc>https://www.edubate.in/assets/portal/dashboard.webp</image:loc></image:image>
+    <loc>https://www.edubate.in/about/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://www.edubate.in/contact.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <loc>https://www.edubate.in/contact/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://www.edubate.in/privacy.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <loc>https://www.edubate.in/privacy/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://www.edubate.in/terms.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <loc>https://www.edubate.in/terms/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
 </urlset>

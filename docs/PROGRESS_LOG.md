@@ -127,3 +127,11 @@
 - Link check: 13 pages, 832 refs, 0 problems.
 - Banned-term and Razorpay scan: clean.
 - Tours and all 7 section guides exercised in the browser.
+
+## 2026-12-07 — SEO re-applied on top of V2 (clean URLs)
+- V2 (791f818/762f9f0) had dropped the SEO layer. Local SEO commit saved on branch `seo-backup`; `main` synced to origin/main; SEO re-applied without changing V2 design/copy.
+- **Heads (12 pages, via `tools/seo_head.py`)**: titles (home "Edubate | Learning Experiential Platform Under Your Brand"), 120–160-char descriptions matching V2 copy (no payment-gateway wording), canonical/og:url on `https://www.edubate.in/<folder>/` (V2 had non-www `edubate.in`, which redirects), OG/Twitter, favicon set incl. 192px, JSON-LD (Organization+LocalBusiness with SNN Eduworld parent and Kaushal Hub sister brand; WebSite; breadcrumbs; pricing `FAQPage` from V2's 6 FAQs and `OfferCatalog` from V2's plans), `analytics.js` include. GSC verification tag restored on home. Video data dropped (V2 home has no videos).
+- **404.html**: added 192px icon, apple-touch icon, analytics; V2's JS forwarder kept.
+- **Redirect files** for the 11 old `.html` URLs → clean folders (canonical + meta refresh + JS), so Google's known URLs don't 404.
+- **sitemap.xml** rebuilt with clean URLs + 8 portal screenshot image entries; **llms.txt** updated to clean URLs and V2 pricing; **llms-full.txt** regenerated from V2 pages and added to the deploy `cp` line; **site.webmanifest** restored (id/start_url/scope/lang/description).
+- **CLAUDE.md**: added "SEO Essentials — Keep These" section. APTCODER footer line / JSON-LD entry NOT re-added (V2 CLAUDE.md forbids AptCoder) pending confirmation.

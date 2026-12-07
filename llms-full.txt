@@ -1,0 +1,1611 @@
+# Edubate — full site content
+
+> The complete text of www.edubate.in in Markdown, for AI assistants and search tools. Edubate is a white-labeled SaaS learning platform (LMS) for schools, colleges and universities, coaching institutes, incubators and franchise networks, and corporate training teams. Edubate is an initiative of SNN Eduworld Pvt. Ltd., C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309, India. Contact: hello@edubate.in, +91-9318497057.
+
+A shorter map of the site is at https://www.edubate.in/llms.txt. Prices are in INR and exclude 18% GST.
+
+
+---
+
+# Edubate | Learning Experiential Platform Under Your Brand
+
+URL: https://www.edubate.in/
+
+> Edubate is a white-label LMS for schools, colleges, coaching institutes and training teams, with live classes, AI course tools and admissions on one portal.
+
+Our Ecosystem Partners
+
+Edubate · Learning Experiential Platform
+
+## Run your institution’s learning on your own portal.
+
+Live classes, self-paced courses, admissions and daily operations in one white-labeled LMS — with AI that drafts the coursework and your people who sign it off.
+
+[Image: Edubate admin dashboard with users, live classrooms, sessions, attendance, lessons and assignments]
+
+[Image: Edubate classrooms list with progress rings, courses, students, start dates and status]
+
+[Image: Edubate AI course materials form: course topic, subject, grades, audience, outcomes and narration voice]
+
+[Image: Edubate materials board with columns Needs attention, In progress, Ready to review and Blueprint saved]
+
+[Image: Edubate admissions pipeline with stage counters (rows blurred)]
+
+Admin dashboard — plan limits, KPIs and trends at a glance: 6
+
+Classroom formats: 7
+
+Roles, each with a dashboard: 5+
+
+AI tools in the workflow
+
+Real product, real screens. Captured from the Edubate admin portal with a sample organization; personal data blurred.
+
+Built for your kind of institution
+
+### Same platform. Different day-to-day.
+
+Spin the wheel or pick your organization — see how one Edubate portal is set up for the way you teach, enrol and report.
+
+Schools (K-12)
+
+#### One safe, branded portal for every grade and section.
+
+Classes, homework, notices and marks in one place — with teachers in control of what students see and post.
+
+- Live Group Class per section, Self-Paced Scheduled homework
+
+- AI drafts lessons and worksheets; teachers confirm AI-marked work
+
+- Teacher-approved posts and AI moderation in every discussion
+
+- Daily summary email for leadership on yourschool.edubate.in
+
+Explore Schools →
+
+Colleges & Universities
+
+#### Departments, campuses and consistent assessment on one platform.
+
+Every department runs its own batches on one governed platform, while AI-assisted grading keeps large cohorts consistent.
+
+- Live Group Class per department batch; webinars for guest lectures
+
+- Rubric-based AI evaluation, confirmed by faculty
+
+- Multi-campus hierarchy with faculty and operations dashboards
+
+- Course certificates issued on completion
+
+Explore Colleges →
+
+Coaching Institutes
+
+#### Turn enquiries into enrolled, engaged students.
+
+Run batches, 1-to-1 plans and demo webinars, follow every lead to enrolment, and keep students coming back with competitions.
+
+- All 6 formats: batches, 1-to-1s, demo webinars, recorded courses
+
+- AI builds notes, video lessons and test series in days
+
+- Admissions pipeline from enquiry to assessment call to enrolment
+
+- Timed competitions, leaderboards and EduCoins
+
+Explore Coaching →
+
+Incubators & Franchise Networks
+
+#### Consistent quality across every cohort and centre.
+
+Push one playbook to every cohort or centre. Local moderators run sessions, mentors join when needed, and head office sees it all.
+
+- Flexible Live Group: moderator-led, mentor optional
+
+- Central playbooks and rubrics for every cohort
+
+- The same moderation rules enforced across centres
+
+- Head-office analytics with founder and mentor terminology
+
+Explore Incubators →
+
+Corporate L&D & Others
+
+#### A branded training portal, live in days.
+
+Onboarding, compliance and skills programmes on your own portal — self-paced by default, live when it matters.
+
+- Self-Paced Open and Scheduled tracks, plus live sessions
+
+- AI Course Builder turns SOPs and documents into courses
+
+- Learner Assistant inside every course
+
+- Completion tracking and certificates
+
+Explore Corporate →
+
+How an AI course is built
+
+### From a one-paragraph brief to a reviewed, published course.
+
+Your educators set the direction and approve every step. AI does the heavy lifting in between — so a full course takes days, not months.
+
+youracademy.edubate.inReal screen
+
+[Image: Edubate AI course materials form: course topic, subject, grades, audience, outcomes, language, lessons and narration voice]
+
+youracademy.edubate.inReal screen
+
+[Image: Edubate materials board with columns Needs attention, In progress, Ready to review and Blueprint saved]
+
+Nothing goes live without review. Every blueprint, video and question set lands on the materials board for an educator to approve.
+
+Six classroom formats
+
+### Deliver live cohorts, 1-to-1 mentoring, webinars and self-paced programmes from one unified platform.
+
+Each format is a ready-made template with its own staffing, scheduling and release rules — so operations stay predictable as you scale.
+
+Format 1 of 6
+
+#### Live Group Class
+
+Your core cohort format — a teacher leads, a moderator keeps chat and attendance on track.
+
+Best for
+
+Batches, school sections
+
+Staffing
+
+Teacher + moderator
+
+How it runs
+
+Pre-scheduled; lessons release on class start
+
+Illustrations with sample data.
+
+How formats work →
+
+AI in the workflow
+
+### AI builds the first draft. Your educators own the final word.
+
+Course plans, video lessons, question banks and first-pass grading arrive in hours instead of weeks. Every output waits in a review queue until a teacher approves it — speed from AI, judgement from your people.
+
+[Image: Edubate materials board with columns Needs attention, In progress, Ready to review and Blueprint saved]
+
+Materials board — Needs attention · In progress · Ready to review · Blueprint saved.
+
+AI Course Builder
+
+Brief → blueprint → lessons, practice and assignments → AI video → human review and publish.
+
+AI Video Lessons
+
+Narrated, branded videos with in-video checkpoints that record answers; minutes included per plan.
+
+AI Question Banks & Quizzes
+
+MCQs with explanations by topic and difficulty, reused in quizzes and timed competitions.
+
+AI Evaluation + Teacher Review
+
+Scores written, practical and project work per rubric criterion; teachers adjust and confirm.
+
+Learner Assistant & App Copilot
+
+A study companion inside every course for learners, and a copilot for staff.
+
+and more…Automated attendanceAI content moderationDaily summary briefsPlan-usage alerts
+
+Safe by default
+
+### Moderated discussions, with consequences that scale.
+
+Teachers approve student posts before they appear. AI moderation blocks profanity, insults and sexual or violent language in multiple languages.: 3
+
+strikes → 24-hour mute: 5
+
+strikes → 7-day mute: 8
+
+strikes → blocked until an admin restores
+
+Your brand, your tools
+
+### youracademy.edubate.in
+
+Your logo, favicon, sign-in images and terminology. Sign-in by password, OTP, WhatsApp OTP from your own number, or Google.
+
+WhatsAppGoogle DriveCanvaGoogle Sign-In
+
+Founding 50 offer: the first 50 institutes get AI video built into their plan: 100 min a month on Premium, 250 on Pro, 500 on Max.
+
+Pricing
+
+### Run your institute on your own learning platform
+
+Live classes, courses, AI course building and video storage in every plan. Go white-label from Pro.
+
+#### Edubate Premium
+
+For coaching institutes starting online, under the Edubate name
+
+₹5,999/month+ 18% GST
+
+Billed monthly
+
+₹4,799/month+ 18% GST
+
+Billed ₹57,590/year + 18% GST, or ₹5,999/month billed monthly
+
+Includes
+
+- 300 active learners
+
+- 5 teachers
+
+- All 6 class formats (live, webinar, self-paced)
+
+Start free trial
+
+14 days · 30 min AI video · no card needed
+
+#### Edubate Pro
+
+Most popular
+
+For growing institutes that want their own brand, domain and admissions
+
+₹12,999/month+ 18% GST
+
+Billed monthly
+
+₹10,399/month+ 18% GST
+
+Billed ₹1,24,790/year + 18% GST, or ₹12,999/month billed monthly
+
+Everything in Premium, plus
+
+- White-label: your domain, no Edubate branding
+
+- Open registration link for admissions
+
+- Discussion forum and session recordings
+
+#### Edubate Max
+
+For multi-centre institutes and franchise networks
+
+₹24,999/month+ 18% GST
+
+Billed monthly
+
+₹19,999/month+ 18% GST
+
+Billed ₹2,39,990/year + 18% GST, or ₹24,999/month billed monthly
+
+Everything in Pro, plus
+
+- 3,000 learners, 40 teachers
+
+- Up to 10 institutes under one account
+
+- 500 min AI video a month (first 50)
+
+#### Enterprise
+
+For universities, school groups and government programmes
+
+Custom+ 18% GST
+
+Annual contract, priced to your scale
+
+Everything in Max, plus
+
+- 5,000+ learners, unlimited institutes
+
+- Custom storage and AI video volume
+
+- SLA and priority infrastructure
+
+Book a sales call
+
+All prices in INR + 18% GST. Yearly billing saves 20%. Free trial on Edubate Premium: 14 days with 30 minutes of AI video, no credit card; phone verified by OTP, one trial per institute.
+
+Compare every feature →
+
+### Click through the portal yourself — then let’s set up yours.
+
+---
+
+# LMS Features: Live Classes, AI Tools & Admissions | Edubate
+
+URL: https://www.edubate.in/features/
+
+> Edubate at a glance: six classroom formats, seven roles, AI course building, a live classroom, content safety, admissions, white-label and integrations.
+
+Platform features
+
+## The whole platform, at a glance.
+
+Less reading, more seeing — every capability below as a picture.
+
+Formats Roles AI Live classroom Safety Admissions Operations White-label Integrations
+
+6 classroom formats
+
+### Pick a template. The rules come with it.
+
+Live Group Class
+
+Teacher + moderator · batches, school sections
+
+Live Private Class
+
+Teacher only · tutoring, premium plans
+
+Flexible Live Group
+
+Moderator required, teacher optional · franchise centres, clubs, labs
+
+Live Webinar
+
+Single host · open days, demos, workshops
+
+Self-Paced Scheduled
+
+None needed · drip programmes, homework
+
+Self-Paced Open
+
+None needed · revision, recorded courses
+
+7 roles
+
+### Everyone gets their own menu and dashboard.
+
+Rename roles to fit you — Tutor, Faculty or Mentor; Learner instead of Student.
+
+AI tools
+
+### Five AI tools — and more — with a human sign-off.
+
+AI Course Builder
+
+Brief to reviewed course
+
+AI Video Lessons
+
+Narrated, with checkpoints
+
+Question Banks
+
+MCQs by topic & difficulty
+
+AI Evaluation
+
+Rubric scores, teacher confirms
+
+Assistant & Copilot
+
+For learners and staff
+
+and more…
+
+Automated attendance, AI moderation, daily summary briefs
+
+youracademy.edubate.inReal screen
+
+[Image: Edubate AI course materials form: course topic, subject, grades, audience, outcomes, language, lessons and narration voice]
+
+Live classroom
+
+### Built for teaching, not for meetings.
+
+- Interactive whiteboard
+
+- Screen share & chat
+
+- Class timer
+
+- Cloud recordings
+
+- Automatic attendance
+
+- Runs in the browser
+
+Content safety
+
+### Every post is checked before the class sees it.
+
+Admissions CRM
+
+### Every visit becomes a lead you can follow.
+
+youracademy.edubate.inReal screen
+
+[Image: Edubate admissions pipeline with stage counters (rows blurred)]
+
+Lead rows blurred for privacy.
+
+Operations & analytics
+
+### Know what needs attention before it becomes a problem.
+
+youracademy.edubate.inHighlights
+
+[Image: Edubate admin dashboard with plan limits, KPI cards and change over time]
+
+Plan limits at a glanceKPIs with trend and changeChange over time: month, week, dayRole-based menu
+
+- Classroom health
+
+- Daily summary email
+
+- My Tasks & notice board
+
+- Campuses & centres
+
+- Registration windows
+
+- Plan usage
+
+White-label
+
+### Your brand, your portal.
+
+Your address, logo, sign-in and words — learners never see ours. Full white-label from Edubate Pro.
+
+Integrations
+
+### Works with what you already use.
+
+WhatsApp
+
+OTP and messages from your number
+
+Google Drive
+
+Bring course files across
+
+Canva
+
+Slides and certificates
+
+Google Sign-In
+
+One-click sign-in
+
+### Rather click than read? Try the demo portal.
+
+Try Interactive Demo Portal Book a demo
+
+---
+
+# Pricing & Plans: Learning Platform from ₹5,999 | Edubate
+
+URL: https://www.edubate.in/pricing/
+
+> Edubate plans: Premium ₹5,999, Pro ₹12,999 and Max ₹24,999 a month + 18% GST, plus custom Enterprise. Save 20% yearly. Premium has a 14-day free trial.
+
+Founding 50The first 50 institutes get AI video built into their plan: 100 min a month on Premium, 250 on Pro, 500 on Max.
+
+Pricing & plans
+
+## Run your institute on your own learning platform
+
+Live classes, courses, AI course building and video storage in every plan. Go white-label from Pro.
+
+#### Edubate Premium
+
+For coaching institutes starting online, under the Edubate name
+
+₹5,999/month+ 18% GST
+
+Billed monthly
+
+₹4,799/month+ 18% GST
+
+Billed ₹57,590/year + 18% GST, or ₹5,999/month billed monthly
+
+Includes
+
+- 300 active learners
+
+- 5 teachers
+
+- All 6 class formats (live, webinar, self-paced)
+
+- 100 min AI video a month (first 50)
+
+- 250 GB video storage
+
+- Your logo and colours
+
+Start free trial
+
+14 days · 30 min AI video · no card needed
+
+#### Edubate Pro
+
+Most popular
+
+For growing institutes that want their own brand, domain and admissions
+
+₹12,999/month+ 18% GST
+
+Billed monthly
+
+₹10,399/month+ 18% GST
+
+Billed ₹1,24,790/year + 18% GST, or ₹12,999/month billed monthly
+
+Everything in Premium, plus
+
+- White-label: your domain, no Edubate branding
+
+- Open registration link for admissions
+
+- Discussion forum and session recordings
+
+- 250 min AI video a month (first 50)
+
+- 1,000 learners, 15 teachers
+
+- 1 TB video storage
+
+#### Edubate Max
+
+For multi-centre institutes and franchise networks
+
+₹24,999/month+ 18% GST
+
+Billed monthly
+
+₹19,999/month+ 18% GST
+
+Billed ₹2,39,990/year + 18% GST, or ₹24,999/month billed monthly
+
+Everything in Pro, plus
+
+- 3,000 learners, 40 teachers
+
+- Up to 10 institutes under one account
+
+- 500 min AI video a month (first 50)
+
+- 2 TB video storage
+
+- Dedicated success manager
+
+#### Enterprise
+
+For universities, school groups and government programmes
+
+Custom+ 18% GST
+
+Annual contract, priced to your scale
+
+Everything in Max, plus
+
+- 5,000+ learners, unlimited institutes
+
+- Custom storage and AI video volume
+
+- SLA and priority infrastructure
+
+- Onboarding and data migration
+
+- Dedicated account team
+
+Book a sales call
+
+Every plan includes
+
+- Live group & 1-to-1 classes
+
+- Flexible group classes
+
+- Live webinars
+
+- Self-paced courses
+
+- AI course builder
+
+- AI quiz generation
+
+- AI assistant
+
+- Competitions with EduCoins
+
+Compare plans
+
+### Everything in each plan.
+
+|  | Premium | Pro | Max | Enterprise |
+|---|---|---|---|---|
+| People |  |  |  |  |
+| Active learners | 300 | 1,000 | 3,000 | 5,000+ |
+| Teachers | 5 | 15 | 40 | Custom |
+| Moderators | 1 | 3 | 6 | Custom |
+| Operations / content managers | 2 / 2 | 4 / 4 | 10 / 10 | Custom |
+| Institutes | 1 | 3 | 10 | Custom |
+| Classes & content |  |  |  |  |
+| All 6 class formats |  |  |  |  |
+| Video storage | 250 GB | 1 TB | 2 TB | Custom |
+| Session recordings |  |  |  |  |
+| Discussion forum |  |  |  |  |
+| Brand & admissions |  |  |  |  |
+| Your logo and colours |  |  |  |  |
+| White-label: own domain, no Edubate branding |  |  |  |  |
+| Open registration link |  |  |  |  |
+| Registration leads + CSV export |  |  |  |  |
+| Certificates | Default | Custom | Custom | Custom |
+| AI |  |  |  |  |
+| AI video minutes / month (first 50 customers) | 100 | 250 | 500 | Custom |
+| AI course builder, quiz generation, assistant |  |  |  |  |
+| Support |  |  |  |  |
+| Support | Email | Priority email + chat | Success manager | Dedicated team + SLA |
+
+All prices in INR + 18% GST. Yearly billing saves 20%. Free trial on Edubate Premium: 14 days with 30 minutes of AI video, no credit card; phone verified by OTP, one trial per institute.
+
+FAQ
+
+### Questions we hear most.
+
+**Q:** How does yearly billing work?
+
+Yearly billing saves 20%: you pay 12 months at 80% of the monthly price. Edubate Premium is ₹57,590/year + 18% GST (₹4,799/month), Edubate Pro ₹1,24,790/year + 18% GST (₹10,399/month) and Edubate Max ₹2,39,990/year + 18% GST (₹19,999/month).
+
+**Q:** What is the Founding 50 offer?
+
+The first 50 institutes get AI video built into their plan: 100 minutes a month on Premium, 250 on Pro and 500 on Max.
+
+**Q:** How does the free trial work?
+
+Edubate Premium comes with a 14-day free trial that includes 30 minutes of AI video. No credit card is needed; your phone is verified by OTP, and there is one trial per institute.
+
+**Q:** When do I get my own domain and remove Edubate branding?
+
+Every plan carries your logo and colours. Full white-label — your own domain and no Edubate branding — starts with Edubate Pro.
+
+**Q:** What does Enterprise include?
+
+Everything in Max, plus 5,000+ learners, unlimited institutes, custom storage and AI video volume, an SLA with priority infrastructure, onboarding and data migration, and a dedicated account team — on an annual contract priced to your scale.
+
+**Q:** Are taxes included?
+
+No. All prices are in INR, and 18% GST is added to every plan, including Enterprise.
+
+---
+
+# LMS for Schools (K-12): One Branded Portal | Edubate
+
+URL: https://www.edubate.in/solutions/schools/
+
+> Edubate gives K-12 schools one safe, branded portal for classes, homework, notices, admissions and reports, with AI for teachers and moderation parents trust.
+
+← All organizations Schools (K-12)
+
+## One safe, branded portal for your whole school.
+
+Classes, homework, notices, admissions and reports in one place at yourschool.edubate.in — with AI that gives teachers their evenings back and moderation parents can trust.
+
+Try the Schools demo portal Book a tailored walkthrough
+
+What gets in the way today
+
+Too many tools
+
+Classes, homework, notices and marks live in four different places.
+
+Teachers out of time
+
+Lesson plans, worksheets and marking eat into evenings and weekends.
+
+No cross-section view
+
+Leaders can’t see attendance and completion across grades and sections.
+
+Parents expect safety
+
+Open chat groups make it hard to promise children a safe space.
+
+How Edubate helps
+
+### Built around how schools actually work.
+
+#### One branded school portal
+
+Your logo, sign-in images and web address. Call levels grades or classes; sign in by password, OTP, WhatsApp OTP or Google.
+
+#### Safe, moderated discussions
+
+Teachers approve posts before they appear. AI moderation works across languages, with automatic mutes after repeat strikes.
+
+#### AI drafts, teachers decide
+
+The AI Course Builder drafts lessons and worksheets; AI Evaluation scores work against your rubric for teachers to confirm.
+
+#### Cross-section dashboards
+
+Attendance and completion for every grade and section, plus a daily summary email for leadership.
+
+#### Admissions built in
+
+Run admissions from registration link to enrolment without a separate CRM.
+
+#### Motivation that lasts
+
+Competitions with live leaderboards, verifiable certificates and EduCoins.
+
+Interactive demo portal
+
+### Try it the way a school would.
+
+Cloned from the real Edubate admin portal, pre-set with students, teachers and grades. Sample data only.
+
+yourschool.edubate.inSample data
+
+Recommended formats
+
+### Start with these. All six are included.
+
+Compare all formats →
+
+| Format | Best for | Staffing |
+|---|---|---|
+| Live Group Class | Batches, school sections | Teacher and moderator |
+| Live Webinar | Demos, open days, workshops | Single staff host |
+| Self-Paced Scheduled | Drip programmes, homework | None needed |
+
+### See Edubate set up for your school — with your name on it.
+
+---
+
+# LMS for Colleges & Universities | Edubate
+
+URL: https://www.edubate.in/solutions/colleges/
+
+> One Edubate platform for every department and campus: campus hierarchy, role-based dashboards and rubric-based assessment that stays consistent at scale.
+
+← All organizations Colleges & Universities
+
+## One platform across every department and campus.
+
+Bring fragmented department tools together with a campus hierarchy, role-based dashboards and rubric-based assessment that stays consistent at scale.
+
+Try the Colleges demo portal Book a tailored walkthrough
+
+What gets in the way today
+
+Fragmented department tools
+
+Each department runs its own apps, so data and standards never line up.
+
+Manual work at scale
+
+Attendance and grading across large batches cost faculty hours every week.
+
+Inconsistent assessment
+
+Different evaluators apply the same rubric differently.
+
+Scattered reporting
+
+Deans and quality teams stitch reports together by hand.
+
+How Edubate helps
+
+### Built around how colleges and universities actually work.
+
+#### Department & campus hierarchy
+
+Multiple campuses and departments in one organization, each with its own staff and classrooms.
+
+#### Role-based dashboards
+
+Admin, Operations Manager, Content Manager, Faculty, Moderator and Learner each get their own menu and dashboard.
+
+#### Rubric-based AI evaluation
+
+AI scores submissions per criterion; faculty review, adjust and confirm.
+
+#### Automatic attendance & recordings
+
+Coverage is logged at class end, so syllabus progress is always visible.
+
+#### Verifiable online certificates
+
+Course and competition certificates with your design and a verification ID.
+
+#### Unified reporting
+
+Session, classroom and learner dashboards across departments, plus a daily summary email.
+
+Interactive demo portal
+
+### Try it the way a college would.
+
+Cloned from the real Edubate admin portal, pre-set with learners, faculty and semesters. Sample data only.
+
+yourcollege.edubate.inSample data
+
+Recommended formats
+
+### Start with these. All six are included.
+
+Compare all formats →
+
+| Format | Best for | Staffing |
+|---|---|---|
+| Live Group Class | Batches, school sections | Teacher and moderator |
+| Live Webinar | Demos, open days, workshops | Single staff host |
+| Self-Paced Open | Revision, recorded courses | None needed |
+
+### See Edubate set up for your college — with your name on it.
+
+---
+
+# LMS & Admissions CRM for Coaching Institutes | Edubate
+
+URL: https://www.edubate.in/solutions/coaching/
+
+> Edubate helps coaching institutes turn enquiries into enrolled students: a built-in CRM, AI-built notes and test series, and every batch format under your name.
+
+← All organizations Coaching Institutes
+
+## Turn enquiries into enrolled, engaged students.
+
+A built-in CRM that stops leads going cold, AI that builds notes and test series in days, and every batch format you sell — under your institute’s name.
+
+Try the Coaching demo portal Book a tailored walkthrough
+
+What gets in the way today
+
+Enquiries slip away
+
+Leads sit in notebooks and spreadsheets until they go cold.
+
+Content takes months
+
+Notes, videos and test series take a full season to build.
+
+Batches pile up
+
+Batches, 1-to-1s, demos and recorded courses spread across tools.
+
+Week-one drop-off
+
+Students lose momentum soon after joining.
+
+How Edubate helps
+
+### Built around how coaching institutes actually work.
+
+#### Enquiry-to-enrolment CRM
+
+Registration link → verified contact → fee recorded → in-browser assessment call → enrolled.
+
+#### AI builds content in days
+
+AI Course Builder, AI Video Lessons and AI Question Banks draft notes, videos and full test series.
+
+#### All 6 classroom formats
+
+Batches, 1-to-1 plans, demo webinars, scheduled homework and recorded courses from one portal.
+
+#### Retention built in
+
+Competitions with live leaderboards, verifiable certificates and EduCoins.
+
+#### Multi-centre management
+
+Campuses, branches or centres, each with its own dashboard and a daily summary email.
+
+#### WhatsApp-first sign-in
+
+WhatsApp OTP from your own number, plus password, OTP and Google sign-in.
+
+Interactive demo portal
+
+### Try it the way a coaching institute would.
+
+Cloned from the real Edubate admin portal, pre-set with students, faculty and batches. Sample data only.
+
+yourcoaching.edubate.inSample data
+
+Recommended formats
+
+### Start with these. All six are included.
+
+Compare all formats →
+
+| Format | Best for | Staffing |
+|---|---|---|
+| Live Group Class | Batches, school sections | Teacher and moderator |
+| Live Private Class | Tutoring, premium plans | Teacher only |
+| Live Webinar | Demos, open days, workshops | Single staff host |
+| Self-Paced Open | Revision, recorded courses | None needed |
+
+### See Edubate set up for your coaching institute — with your name on it.
+
+---
+
+# LMS for Incubators & Franchise Networks | Edubate
+
+URL: https://www.edubate.in/solutions/incubators/
+
+> Edubate helps incubators and franchise networks push one playbook to every cohort and centre, with local moderators, visiting mentors and a head-office view.
+
+← All organizations Incubators & Franchise Networks
+
+## Consistent quality across every cohort and centre.
+
+Push one playbook to every location, let local moderators run sessions while scarce mentors join when needed, and see everything from head office.
+
+Try the Incubators demo portal Book a tailored walkthrough
+
+What gets in the way today
+
+Uneven quality
+
+Each cohort or centre delivers the programme its own way.
+
+Scarce mentors
+
+Experts can’t attend every session at every location.
+
+No head-office view
+
+Leadership can’t compare cohorts or centres as they run.
+
+Inconsistent local growth
+
+Each centre runs its own enquiry and registration process.
+
+How Edubate helps
+
+### Built around how incubators and franchise networks actually work.
+
+#### Central playbooks & rubrics
+
+Publish programmes, assignments and rubrics once and push them to every cohort and centre.
+
+#### Flexible Live Group
+
+Local moderators run sessions on schedule; mentors and experts join when they’re most useful.
+
+#### Head-office analytics
+
+Dashboards across every cohort, plus a daily summary email.
+
+#### Standard registration links
+
+Every centre grows through the same links and windows, so growth is comparable.
+
+#### Consistent evaluation
+
+AI Evaluation scores against your central rubric; mentors review and confirm.
+
+#### Your terminology
+
+Call them founders and mentors, or franchisees and trainers.
+
+Interactive demo portal
+
+### Try it the way a incubator or franchise network would.
+
+Cloned from the real Edubate admin portal, pre-set with founders, mentors and cohorts. Sample data only.
+
+yourincubator.edubate.inSample data
+
+Recommended formats
+
+### Start with these. All six are included.
+
+Compare all formats →
+
+| Format | Best for | Staffing |
+|---|---|---|
+| Flexible Live Group | Franchise centres, labs | Moderator required, teacher optional |
+| Live Webinar | Demos, open days, workshops | Single staff host |
+| Self-Paced Scheduled | Drip programmes, homework | None needed |
+
+### See Edubate set up for your incubator or franchise network — with your name on it.
+
+---
+
+# Corporate Training & L&D Portal | Edubate
+
+URL: https://www.edubate.in/solutions/general/
+
+> Edubate gives corporate L&D teams and independent educators a branded training portal, live in days, replacing scattered apps for calls, files and payments.
+
+← All organizations Corporate L&D & Others
+
+## Your branded training portal, live in days.
+
+Whether you train employees or teach independently, Edubate replaces the patchwork of apps and lets you scale beyond your live hours.
+
+Try the Corporate & Others demo portal Book a tailored walkthrough
+
+What gets in the way today
+
+Patchwork of apps
+
+Calls, files, payments and tracking in different tools.
+
+Manual onboarding
+
+Training completion tracked by hand in spreadsheets.
+
+Capped by live hours
+
+Reach and income limited by how many hours you can teach live.
+
+Slow content prep
+
+Courses, videos and quizzes delay every launch.
+
+How Edubate helps
+
+### Built around how training teams and independent educators actually work.
+
+#### Branded portal in days
+
+Your web address, logo, favicon, sign-in images and terminology.
+
+#### AI handles the prep
+
+AI Course Builder, AI Video Lessons and AI Question Banks draft your course; you review and publish.
+
+#### Self-paced + live
+
+Scheduled or open self-paced courses alongside live sessions, 1-to-1 coaching and webinars.
+
+#### Fees or compliance
+
+Paid programmes through registration links, or internal completion tracking with certificates.
+
+#### Assistant & Copilot
+
+A Learner Assistant inside every course and an App Copilot for staff.
+
+#### Works with your tools
+
+WhatsApp, Google Drive, Canva and Google Sign-In.
+
+Interactive demo portal
+
+### Try it the way a training team would.
+
+Cloned from the real Edubate admin portal, pre-set with trainees, trainers and tracks. Sample data only.
+
+yourother.edubate.inSample data
+
+Recommended formats
+
+### Start with these. All six are included.
+
+Compare all formats →
+
+| Format | Best for | Staffing |
+|---|---|---|
+| Live Private Class | Tutoring, premium plans | Teacher only |
+| Live Webinar | Demos, open days, workshops | Single staff host |
+| Self-Paced Scheduled | Drip programmes, homework | None needed |
+| Self-Paced Open | Revision, recorded courses | None needed |
+
+### See Edubate set up for your training team — with your name on it.
+
+---
+
+# About Us: An Initiative of SNN Eduworld | Edubate
+
+URL: https://www.edubate.in/about/
+
+> Edubate is the white-labeled Learning Experiential Platform for schools, colleges, coaching institutes, incubators and training teams, by SNN Eduworld Pvt. Ltd.
+
+About Edubate
+
+## A learning platform that carries your name.
+
+Edubate is the white-labeled Learning Experiential Platform behind schools, colleges, coaching institutes, incubators and training teams — each running learning on a portal that is unmistakably their own.
+
+An initiative of SNN Eduworld Pvt. Ltd.
+
+[Image: Edubate logo]
+
+Learning that never stops.The Woven Spark mark
+
+Our story
+
+### Built for the people who run the classroom.
+
+It started with a familiar sight: institutes running their teaching on a patchwork — one app for live classes, another for homework, WhatsApp for notices and spreadsheets for every enquiry.
+
+Each tool worked on its own. Together they cost teachers hours, lost leads between chats, and put someone else’s brand in front of every student.
+
+So we set out to build one platform an institution could run end to end and call its own: live and self-paced classrooms, AI that drafts the coursework, admissions in the same place, and dashboards that show leaders what needs attention.
+
+“AI takes on the preparation. Educators stay in charge.”
+
+Our mark, the Woven Spark, is two strands woven into one continuous loop with a single amber spark — teaching and learning feeding each other, with a little help from AI. It is why our line is learning that never stops.
+
+Our vision
+
+Every institution, whatever its size, running learning on a platform that is truly its own.
+
+Our mission
+
+Give educators one safe, branded portal — with AI that takes on the preparation and people who stay in charge.
+
+The company
+
+### Edubate
+
+An initiative of SNN Eduworld Pvt. Ltd.
+
+Edubate is built and run from Noida, working with institutions across schooling, higher education, coaching, incubation and skilling.
+
+Book a demo Contact us
+
+Company
+
+Edubate
+
+An initiative of SNN Eduworld Pvt. Ltd.
+
+Office
+
+C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309
+
+Get in touch
+
+hello@edubate.in · +91-9318497057
+
+---
+
+# Book a Demo & Contact Us | Edubate
+
+URL: https://www.edubate.in/contact/
+
+> Book an Edubate demo or contact us at hello@edubate.in or +91-9318497057. Office: C-26, C Block, Sector 59, Noida. An initiative of SNN Eduworld Pvt. Ltd.
+
+Book a demo · Contact
+
+## Let’s set up your portal.
+
+Tell us a little about your organization. We’ll come back with a walkthrough built around your formats, roles and terminology.
+
+Company
+
+Edubate — An initiative of SNN Eduworld Pvt. Ltd.
+
+Office
+
+C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309
+
+Email
+
+hello@edubate.in
+
+Phone
+
++91-9318497057
+
+### Request a walkthrough
+
+---
+
+# Privacy Policy | Edubate
+
+URL: https://www.edubate.in/privacy/
+
+> Read how Edubate, an initiative of SNN Eduworld Pvt. Ltd., Noida, collects, uses, shares and protects personal data on its website and learning platform.
+
+Legal · Privacy
+
+## Privacy Policy
+
+This Privacy Policy explains how Edubate collects, uses, shares and protects personal data when you visit our website or use the Edubate platform.
+
+Last updated 5 December 2026
+
+Edubate — An initiative of SNN Eduworld Pvt. Ltd. C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309
+
+hello@edubate.in · +91-9318497057
+
+On this page
+
+- 1. Introduction
+
+- 2. Definition of Personal Data
+
+- 3. Collection of Information
+
+- 4. Types of Information Collected & Payments
+
+- 5. Usage & Retention of Information
+
+- 6. Community & Moderated Spaces
+
+- 7. Sharing & Disclosure
+
+- 8. Security of Personal Information
+
+- 9. Cookies & Tracking Technologies
+
+- 10. Third-Party Websites & Service Providers
+
+- 11. Your Choices & Communication Preferences
+
+- 12. Intellectual Property, Consent & Conditions of Use
+
+- 13. Grievance Officer (IT Act, 2000)
+
+- 14. Privileged Services (Live Classrooms)
+
+- 15. Governing Law & Jurisdiction
+
+See also: Terms & Conditions
+
+### 1. Introduction
+
+This policy describes the privacy practices of Edubate, an initiative of SNN Eduworld Pvt. Ltd. (“Edubate”, “we”, “us”), for visitors to our website, Organizations that subscribe to Edubate, and Users of Organization portals built on Edubate.
+
+When an Organization runs its portal on Edubate, that Organization decides what learner and staff data it collects and why. We process that data on the Organization’s behalf to provide the Services, in line with this policy and our Terms & Conditions .
+
+### 2. Definition of Personal Data
+
+“Personal data” means information that identifies you or can reasonably be linked to you — personally identifying information (PII) such as your name, email address or phone number — together with usage data that is linked to such information.
+
+### 3. Collection of Information
+
+- Website visitors — basic analytics about pages visited, device and browser.
+
+- Demo and lead forms — the details you submit when you book a demo, ask about pricing or tell us your organization type.
+
+- Organization onboarding — the administrator’s contact details, organization details, branding and billing information.
+
+- Portal activity — what learners and staff do in an Organization’s portal: classes attended, lessons completed, assessments, discussions and admissions records.
+
+### 4. Types of Information Collected & Payments
+
+- Contact information — name, email address, phone number and organization.
+
+- Account credentials — username and sign-in details (passwords are stored in hashed form; OTP and Google sign-in are handled through secure providers).
+
+- Learning activity — classroom attendance, progress, assignments, assessment results, certificates and EduCoins.
+
+- Technical data — device, browser, IP address and log data.
+
+- Payments — subscription payments are processed by our payment partners (card, UPI, net banking, NEFT). Edubate does not store full card numbers.
+
+### 5. Usage & Retention of Information
+
+We use personal data to:
+
+- deliver the LMS Services and each Organization’s branded portal;
+
+- show personalized dashboards and send service messages such as the daily summary email;
+
+- run admissions workflows that an Organization sets up;
+
+- detect fraud, keep accounts secure and moderate content for safety;
+
+- respond to enquiries and arrange demos; and
+
+- comply with legal obligations.
+
+We keep personal data only as long as needed for these purposes, for the duration of an Organization’s subscription, or as required by law. Organizations can ask us to export or delete their data when their subscription ends.
+
+### 6. Community & Moderated Spaces
+
+Classrooms can include discussion forums. Organizations can require teacher approval before learner posts appear, and AI content-safety filtering automatically blocks abusive, sexual or violent language before it is posted. Moderation records (for example, strikes and mutes) are kept to protect learners and are visible to the Organization’s administrators.
+
+### 7. Sharing & Disclosure
+
+We share personal data only as needed to provide the Services:
+
+- with trusted service providers for infrastructure, payments and communication — for example WhatsApp, and Google Drive / Google Sign-In — under appropriate confidentiality and security obligations;
+
+- with our group company, SNN Eduworld Pvt. Ltd., which operates Edubate;
+
+- with the Organization whose portal you use; and
+
+- where required by law, court order or to protect the safety of Users.
+
+We never sell or rent personal data to third parties for their marketing.
+
+### 8. Security of Personal Information
+
+- SSL/TLS encryption for data in transit;
+
+- access controls and role-based permissions, so each role sees only what it needs;
+
+- per-organization data isolation, so one Organization’s data is never visible to another; and
+
+- breach-notification procedures — if a breach affects you, we notify the affected Organization within 7 working days of becoming aware of it.
+
+### 9. Cookies & Tracking Technologies
+
+We use session cookies to keep you signed in, preference cookies to remember settings such as your organization type, and analytics cookies to understand how the website is used. We do not store personally identifying information in cookies. You can control cookies through your browser settings; some features may not work without them.
+
+### 10. Third-Party Websites & Service Providers
+
+The Platform links to and integrates with third-party tools such as payment gateways, messaging, storage and sign-in services. Your use of those services is governed by their own privacy policies, and we encourage you to read them.
+
+### 11. Your Choices & Communication Preferences
+
+You can opt out of marketing communications at any time using the unsubscribe link in our emails, by replying STOP on WhatsApp, or by contacting us at hello@edubate.in or +91-9318497057 . Service and account messages that are needed to run your account may continue while your account is active.
+
+You can also ask to access, correct or delete your personal data. If you use an Organization’s portal, you may be asked to contact that Organization first.
+
+### 12. Intellectual Property, Consent & Conditions of Use
+
+The Edubate website and Platform, including their design, software and trademarks, are the property of Edubate / SNN Eduworld Pvt. Ltd., as described in our Terms & Conditions . By using the website or Platform, you consent to the collection and use of your information as described in this policy. If we make material changes, we will update the date at the top of this page and, where appropriate, notify you.
+
+### 13. Grievance Officer (IT Act, 2000)
+
+In accordance with the Information Technology Act, 2000 and the rules made under it, you may contact our Grievance Officer with any complaint or concern about the processing of your personal data:
+
+Email
+
+hello@edubate.in
+
+Phone
+
++91-9318497057
+
+Address
+
+C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309
+
+We will acknowledge your complaint and work to resolve it within the timelines required by law.
+
+### 14. Privileged Services (Live Classrooms)
+
+Live classrooms use your camera and microphone, and sessions may be recorded by the Organization for attendance and later review. Your browser asks for your explicit permission before your camera or microphone is used, and you can turn them off at any time. When a session is being recorded, this is shown in the live room. By joining a live classroom, you consent to these features as configured by your Organization.
+
+### 15. Governing Law & Jurisdiction
+
+This Privacy Policy is governed by the laws of India. Disputes shall be resolved by arbitration seated at Noida, Uttar Pradesh, India, under the Arbitration and Conciliation Act, 1996, and subject to that, the courts at Noida shall have exclusive jurisdiction.
+
+Questions about this page? Write to hello@edubate.in or call +91-9318497057 . Edubate · An initiative of SNN Eduworld Pvt. Ltd., C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309.
+
+---
+
+# Terms & Conditions | Edubate
+
+URL: https://www.edubate.in/terms/
+
+> Edubate Terms & Conditions: the agreement for using the Edubate website and white-labeled learning platform, an initiative of SNN Eduworld Pvt. Ltd., Noida.
+
+Legal · Terms
+
+## Terms & Conditions
+
+These Terms & Conditions govern your access to and use of the Edubate website and platform. Please read them carefully. By using Edubate you agree to be bound by them.
+
+Last updated 5 December 2026
+
+Edubate — An initiative of SNN Eduworld Pvt. Ltd. C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309
+
+hello@edubate.in · +91-9318497057
+
+On this page
+
+- 1. Introduction
+
+- 2. Definitions
+
+- 3. Terms of Service & Communication Consent
+
+- 4. GDPR Compliance Statement
+
+- 5. Eligibility
+
+- 6. Usage of Platform & SaaS Scope
+
+- 7. Account Registration & Security
+
+- 8. Subscription Plans, Admissions Payments & Taxes
+
+- 9. Cancellations & Refunds
+
+- 10. User Conduct & Anti-Piracy
+
+- 11. Child Safety Policy
+
+- 12. Privacy
+
+- 13. Intellectual Property Ownership
+
+- 14. Member / Client Content License
+
+- 15. Hyperlinks, Feedback & Copyright Policy
+
+- 16. Termination & Suspension
+
+- 17. Disclaimers, Limitation of Liability & Indemnification
+
+- 18. Governing Law & Jurisdiction
+
+See also: Privacy Policy
+
+### 1. Introduction
+
+Edubate is an initiative of SNN Eduworld Pvt. Ltd., with its office at C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309 (“Edubate”, “we”, “us”, “our”). Edubate provides a cloud-based, white-labeled Learning Management System (the “Platform” or “Services”) to educational institutions, coaching centres, incubators, franchise networks and independent educators (“Organizations” or “Clients”), and to their authorized staff and learners (“Users” or “Members”).
+
+These Terms apply to everyone who visits our website or uses the Platform, including Organizations that subscribe to a plan and Users who access a portal provided by an Organization.
+
+### 2. Definitions
+
+- Platform — the Edubate software, websites, white-labeled portals, mobile experiences, live classroom tools, AI tools, admissions workflows and related services.
+
+- Organization / Client — the institution, business or individual educator that subscribes to Edubate and offers learning to its own Users.
+
+- Courses & Classrooms — the courses, batches, live classes, webinars and self-paced programmes an Organization creates and runs on the Platform.
+
+- Subscription Fees — the fees payable by an Organization for its Edubate plan, as shown on the pricing page or in its order form.
+
+- Client Content — the courses, materials, recordings, assessments, branding and other content an Organization or its Users upload or create on the Platform.
+
+- Edubate Content — the Platform software, interface, templates, AI workflows, documentation and other material provided by Edubate.
+
+- Learner / Student — a User enrolled by an Organization to take part in its courses or classrooms.
+
+- Teacher / Faculty / Mentor — a User authorized by an Organization to teach, moderate, review or evaluate learners.
+
+- Taxes (GST) — Goods and Services Tax and any other applicable taxes, charged in addition to Subscription Fees.
+
+### 3. Terms of Service & Communication Consent
+
+By accessing the website or using the Platform, you enter into a binding agreement with Edubate (SNN Eduworld Pvt. Ltd.) on these Terms. If you use Edubate on behalf of an Organization, you confirm that you are authorized to accept these Terms for it.
+
+When you request a demo, start a trial or create an account, you consent to receive service, onboarding and account-related calls, WhatsApp messages, SMS and emails from Edubate (SNN Eduworld Pvt. Ltd.). Because you have requested these communications, they are not subject to Do-Not-Disturb (DND) restrictions. You can opt out of marketing communications at any time (see the Privacy Policy ).
+
+### 4. GDPR Compliance Statement
+
+Where the EU General Data Protection Regulation (GDPR) applies, we follow these principles:
+
+- Clear consent — we ask for consent in plain language and record it; you can withdraw it at any time.
+
+- Breach notification — if a personal data breach affects you or your Organization, we notify the affected Organization within 7 working days of becoming aware of it.
+
+- Right to access — you can request a copy of the personal data we hold about you.
+
+- Right to be forgotten — you can ask us to erase your personal data, subject to legal and contractual retention obligations.
+
+- Data portability — you can request your data in a commonly used, machine-readable format.
+
+- Privacy by design and data minimization — we collect only the data needed to provide the Services and build privacy into the Platform from the start.
+
+Requests can be sent to hello@edubate.in . Where an Organization controls the data, we will work with that Organization to respond.
+
+### 5. Eligibility
+
+You must be at least 18 years old and competent to contract under Indian law to subscribe to Edubate or accept these Terms on behalf of an Organization.
+
+Learners under 18 may use the Platform only under the supervision and account of their enrolled Organization, or of a parent or legal guardian who accepts these Terms on their behalf.
+
+### 6. Usage of Platform & SaaS Scope
+
+Edubate provides the white-labeled LMS infrastructure — branded portals, classroom formats, live classroom tools, AI content and assessment tools, engagement features and admissions workflows — on a software-as-a-service basis.
+
+Each Organization remains responsible for its own curriculum, teaching staff, course quality, learner admissions, fees charged to its learners, and its relationship with its Users. Edubate is not a party to the agreement between an Organization and its learners.
+
+### 7. Account Registration & Security
+
+- Each person may hold one account per Organization portal; accounts must not be shared or transferred.
+
+- You must provide accurate, current details and keep them up to date.
+
+- You are responsible for keeping your sign-in secure, whether you sign in by password, one-time password (OTP), Google sign-in or WhatsApp OTP.
+
+- You must notify your Organization’s administrator and Edubate (hello@edubate.in ) promptly of any unauthorized use of your account or any security breach.
+
+- We may suspend an account we reasonably believe has been compromised, to protect Users and data.
+
+### 8. Subscription Plans, Admissions Payments & Taxes
+
+- Organizations subscribe to an Edubate plan — Edubate Premium, Edubate Pro, Edubate Max or Enterprise — billed monthly or yearly as shown on the pricing page or in the Organization’s order form.
+
+- All prices are in Indian Rupees (INR) and exclude 18% GST, which is charged in addition.
+
+- Each plan includes the learners, teachers, video storage and AI features shown on the pricing page. The Founding 50 AI video allowance applies to the first 50 institutes only. Enterprise is priced on an annual contract.
+
+- Subscription Fees are payable in advance for each billing period. Unpaid fees may lead to suspension of the Services after notice.
+
+### 9. Cancellations & Refunds
+
+Free trial. Edubate Premium includes a 14-day free trial with 30 minutes of AI video. No credit card is required; the phone number is verified by OTP, and one trial is allowed per institute. To keep using Edubate after the trial, the Organization subscribes to a paid plan.
+
+Cancellation. Organizations may cancel a subscription at any time from their account or by writing to us. Cancellation takes effect at the end of the current billing period, and the portal remains available until then.
+
+Refunds. Subscription Fees already paid are non-refundable except where a pro-rata or other refund is stated in the Organization’s order form, required by law, or agreed in writing by Edubate. Refunds of learner fees collected by an Organization are the responsibility of that Organization under its own refund policy.
+
+### 10. User Conduct & Anti-Piracy
+
+You agree not to:
+
+- scrape, crawl, frame or mirror any part of the Platform or Client Content;
+
+- copy, modify, reverse-engineer, decompile or create derivative works of the Platform;
+
+- record, download, share or redistribute live classes, recordings, courses or other Client Content without the Organization’s permission;
+
+- bypass or interfere with security, access controls, digital rights management or usage limits;
+
+- upload malware, or content that is unlawful, infringing, defamatory, obscene or harmful;
+
+- harass, abuse, threaten or impersonate any person, or behave abusively in classes or discussions.
+
+We may remove content and suspend or terminate accounts that breach these rules.
+
+### 11. Child Safety Policy
+
+Many Organizations on Edubate teach minors. Everyone who interacts with minor learners on the Platform — Organization staff, teachers, moderators, mentors, other learners and Edubate personnel — must follow this code of conduct:
+
+- Respectful, age-appropriate behaviour in all classes, messages, discussions and recordings.
+
+- Zero tolerance for abuse, exploitation, grooming, bullying, or sharing inappropriate or sexual content. Violations lead to immediate removal and, where required, reporting to the authorities.
+
+- Moderated discussions — Organizations can require teacher approval before learner posts appear, and AI moderation automatically blocks profanity, insults and sexual or violent language before posting, with automatic mutes after repeated strikes.
+
+- Mandatory reporting — any concern about a child’s safety must be reported to the Organization and to Edubate at hello@edubate.in without delay.
+
+- Parental consent for media — Organizations must obtain consent from a parent or guardian before recording, photographing or publishing images or video of a minor.
+
+### 12. Privacy
+
+Our collection and use of personal data is described in our Privacy Policy , which forms part of these Terms.
+
+### 13. Intellectual Property Ownership
+
+Edubate and SNN Eduworld Pvt. Ltd. retain all rights, title and interest in the Platform, including its software, user interface, design, AI workflows, templates, documentation and the Edubate name, logo and trademarks. Except for the limited rights expressly granted in these Terms, no rights are transferred to you.
+
+Organizations retain ownership of their own courses and Client Content. Using the Platform does not give Edubate ownership of Client Content.
+
+### 14. Member / Client Content License
+
+Each Organization and User grants Edubate a limited, non-exclusive, royalty-free licence to host, store, stream, copy, process (including AI moderation, AI evaluation and transcription) and display Client Content, solely to provide, secure and support the Services for that Organization. This licence ends when the Client Content is deleted from the Platform, subject to backup cycles and legal retention requirements.
+
+You confirm that you have the rights needed to upload your Client Content and to grant this licence.
+
+### 15. Hyperlinks, Feedback & Copyright Policy
+
+- Third-party links. The Platform may link to third-party websites and services. We do not control them and are not responsible for their content, policies or practices.
+
+- Feedback. If you send us suggestions or feedback about Edubate, you assign to us any rights in that feedback, and we may use it without obligation to you.
+
+- Copyright complaints. If you believe content on the Platform infringes your copyright, write to hello@edubate.in with details of the work and where it appears. We will act on valid notices and terminate the accounts of repeat infringers.
+
+### 16. Termination & Suspension
+
+Either party may terminate a subscription for convenience with 30 days’ written notice. We may suspend or terminate access immediately for material breach of these Terms, fraud, non-payment after notice, or where continued access poses a safety or security risk to Users — particularly minors.
+
+On termination, an Organization may request an export of its Client Content within 30 days, after which we may delete it in line with our retention practices.
+
+### 17. Disclaimers, Limitation of Liability & Indemnification
+
+- Disclaimer. The Platform is provided on an “as is” and “as available” basis. To the extent permitted by law, we disclaim all implied warranties, including merchantability, fitness for a particular purpose and non-infringement, and we do not guarantee uninterrupted or error-free service. AI-generated drafts, evaluations and suggestions should be reviewed by people before use.
+
+- Limitation of liability. To the extent permitted by law, Edubate and SNN Eduworld Pvt. Ltd. are not liable for indirect, incidental, special, consequential or punitive damages, or loss of profits, revenue or data. Our aggregate liability for any claim relating to the Services is capped at the Subscription Fees paid by the Organization in the 3 months before the event giving rise to the claim.
+
+- Indemnification. You agree to indemnify and hold harmless Edubate, SNN Eduworld Pvt. Ltd. and their officers, employees and partners from claims, losses and expenses arising from your Client Content, your use of the Platform, or your breach of these Terms or applicable law.
+
+### 18. Governing Law & Jurisdiction
+
+These Terms are governed by the laws of India. Any dispute arising out of or relating to these Terms or the Services shall be referred to arbitration under the Arbitration and Conciliation Act, 1996, by a sole arbitrator. The seat and venue of arbitration shall be Noida, Uttar Pradesh, India, and the proceedings shall be in English.
+
+Subject to the arbitration clause, the courts at Noida, Uttar Pradesh shall have exclusive jurisdiction.
+
+Questions about this page? Write to hello@edubate.in or call +91-9318497057 . Edubate · An initiative of SNN Eduworld Pvt. Ltd., C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309.
