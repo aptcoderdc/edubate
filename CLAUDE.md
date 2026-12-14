@@ -5,7 +5,7 @@ This file provides full context, rules, architecture, and build instructions for
 ---
 
 ## 1. Strict Branding, Positioning & Clean URLs
-- **Product & Company**: **Edubate** (*Learning Experiential Platform*), an initiative of **SNN Eduworld Pvt. Ltd.** (`C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309`, `hello@edubate.in`, `+91-9318497057`).
+- **Product & Company**: **Edubate** (*Learning Experiential Platform*), an initiative of **SNN Eduworld Pvt. Ltd.** (`C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309`, `hello@edubate.in`, `+91 93197 06153` and `+91 93184 97057` — show both, new number first).
 - **Strict SaaS Positioning**: Pure **B2B SaaS LMS platform**—NEVER mention code compilers, Blockly/codely, or coding-helper tools. Use **`EduCoins`** for reward coins. Never mention `AptCoder` or `AptCortex`.
 - **Clean Extensionless URLs (CRITICAL)**:
   - The live site on GitHub Pages (`edubate.in`) must NOT show `.html` in the address bar (e.g., `edubate.in/`, `edubate.in/features/`, `edubate.in/pricing/`, `edubate.in/about/`, `edubate.in/contact/`, `edubate.in/solutions/schools/`).

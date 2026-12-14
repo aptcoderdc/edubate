@@ -59,4 +59,4 @@ Then open `http://localhost:8080` in your browser. (Opening the files directly w
 - **Edubate** — *An initiative of SNN Eduworld Pvt. Ltd.*
 - **Address**: C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309
 - **Email**: `hello@edubate.in`
-- **Phone**: `+91-9318497057`
+- **Phone**: `+91 93197 06153`, `+91 93184 97057`

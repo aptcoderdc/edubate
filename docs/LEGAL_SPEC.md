@@ -3,7 +3,7 @@
 > **Adapted from**: `APTCODER _ Terms & Conditions.pdf` and `APTCODER _ Privacy Policy.pdf`
 > **Brand / Platform**: **Edubate** (under **SNN Eduworld Pvt. Ltd.**)
 > **Office Address**: `C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309`
-> **Contact**: `hello@edubate.in` · `+91-9318497057`
+> **Contact**: `hello@edubate.in` · `+91 93197 06153` · `+91 93184 97057`
 > **Governing Law & Seat of Arbitration**: **Noida, Uttar Pradesh, India**
 > **Strict Rule**: Zero mentions of `AptCoder`, `AptCortex`, or coding-school-only services. Frame Edubate accurately as a **white-labeled B2B SaaS LMS platform**.
 
@@ -48,11 +48,11 @@
   8. **Security of Personal Information**: SSL/TLS encryption, access controls, role-based permissions, per-organization data isolation, and breach notification procedures.
   9. **Cookies & Tracking Technologies**: Session, preference, and analytics cookies (no PII stored in cookies).
   10. **Third-Party Websites & Service Providers**: Linked tools and integrations governed by their respective policies.
-  11. **Your Choices & Communication Preferences**: Opt-out/unsubscribe controls via email, WhatsApp, or phone (`+91-9318497057`).
+  11. **Your Choices & Communication Preferences**: Opt-out/unsubscribe controls via email, WhatsApp, or phone (`+91 93197 06153` or `+91 93184 97057`).
   12. **Intellectual Property, Consent & Conditions of Use**: Standard platform IP and consent terms.
   13. **Grievance Officer (IT Act, 2000)**:
       - **Email**: `hello@edubate.in`
-      - **Phone**: `+91-9318497057`
+      - **Phone**: `+91 93197 06153` · `+91 93184 97057`
       - **Address**: `C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309`
   14. **Privileged Services (Live Classrooms)**: Explicit consent for camera, microphone, and session recording features when joining live classrooms.
   15. **Governing Law & Jurisdiction**: Indian law; arbitration seated in **Noida, Uttar Pradesh, India**; exclusive jurisdiction of Noida courts.
