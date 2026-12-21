@@ -58,7 +58,8 @@ ORG = {
             {"@id": f"{SITE}/#organization"},
         ],
     },
-    # sameAs: add official social profile URLs here once they are confirmed (footer links are still placeholders).
+    "sameAs": ["https://www.linkedin.com/company/edubate/"],
+    # sameAs: add YouTube/Instagram URLs here once confirmed (those footer links are still placeholders).
 }
 WEBSITE = {
     "@type": "WebSite",
