@@ -15,6 +15,43 @@
     set(k, v) { try { sessionStorage.setItem(k, v); } catch (_) { /* storage blocked */ } },
   };
 
+  // ---------- "Book a demo" pop-up: added to every page, opened by any [data-book-demo] ----------
+  const ORG_OPTIONS = [['school', 'Schools (K-12)'], ['college', 'Colleges & Universities'], ['coaching', 'Coaching Institutes'], ['incubator', 'Incubators'], ['other', 'Corporate L&D & Others']];
+  const ORG_LABEL = Object.fromEntries(ORG_OPTIONS);
+  document.body.insertAdjacentHTML('beforeend', `
+<div id="book-demo-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bk-title">
+  <div class="modal-panel glass-strong relative w-full max-w-4xl rounded-2xl p-7">
+    <button type="button" class="modal-close" data-close aria-label="Close">&times;</button>
+    <h2 id="bk-title" class="display pr-10 text-2xl">Book a demo</h2>
+    <form id="book-demo-form" novalidate>
+      <div class="bk-grid">
+        <div>
+          <div class="bk-cal-head">
+            <button type="button" class="icon-btn" data-bk-prev aria-label="Previous month">‹</button>
+            <p data-bk-month aria-live="polite"></p>
+            <button type="button" class="icon-btn" data-bk-next aria-label="Next month">›</button>
+          </div>
+          <table class="bk-cal"><thead><tr>${[['Mon', 'Monday'], ['Tue', 'Tuesday'], ['Wed', 'Wednesday'], ['Thu', 'Thursday'], ['Fri', 'Friday'], ['Sat', 'Saturday'], ['Sun', 'Sunday']].map((d) => `<th scope="col" abbr="${d[1]}">${d[0]}</th>`).join('')}</tr></thead><tbody data-bk-days></tbody></table>
+          <p class="bk-note">Bookings start from tomorrow. Sundays are closed.</p>
+          <label class="field mt-4"><span>Time (IST) *</span><select class="input" name="time" disabled><option value="">Choose a date first</option></select></label>
+        </div>
+        <div class="grid content-start gap-3">
+          <label class="field"><span>Your name *</span><input class="input" name="name" required autocomplete="name" /></label>
+          <label class="field"><span>Work email *</span><input class="input" type="email" name="email" required autocomplete="email" /></label>
+          <label class="field"><span>Phone (optional)</span><input class="input" type="tel" name="phone" autocomplete="tel" /></label>
+          <label class="field"><span>Organization type *</span><select class="input" name="orgType" required><option value="">Choose a type</option>${ORG_OPTIONS.map(([v, l]) => `<option value="${v}">${l.replace(/&/g, '&amp;')}</option>`).join('')}</select></label>
+          <label class="field"><span>Organization name *</span><input class="input" name="organization" required autocomplete="organization" /></label>
+          <label class="field"><span>What would you like to see? (optional)</span><textarea class="input" name="message" rows="2"></textarea></label>
+        </div>
+      </div>
+      <p id="book-demo-error" class="mt-4 hidden text-sm font-semibold text-red-600" role="alert"></p>
+      <button type="submit" class="btn btn-sun mt-4 w-full">Book a demo</button>
+      <p class="form-legal mt-3 text-xs text-slate-500">We’ll only use these details to arrange your demo. By submitting, you agree to our <a href="${BASE}terms/">Terms &amp; Conditions</a> and <a href="${BASE}privacy/">Privacy Policy</a>.</p>
+    </form>
+    <div id="book-demo-status" class="form-done" role="status" tabindex="-1" hidden></div>
+  </div>
+</div>`);
+
   // ---------- Modals ----------
   let lastFocus = null;
   const isOpen = (m) => m && m.classList.contains('open');
@@ -26,7 +63,7 @@
     lastFocus = document.activeElement;
     m.classList.add('open');
     document.body.classList.add('modal-locked');
-    const f = m.querySelector('input, select, textarea, button:not(.modal-close)');
+    const f = m.querySelector('input:not(:disabled), select:not(:disabled), textarea, button:not(.modal-close):not(:disabled)');
     if (f) setTimeout(() => f.focus({ preventScroll: true }), 30);
     m.dispatchEvent(new CustomEvent('modal:open'));
     return true;
@@ -148,18 +185,188 @@
     return !msg;
   }
 
-  // ---------- Contact / demo form (placeholder until a backend is connected) ----------
-  const demoForm = document.getElementById('demo-form');
-  if (demoForm) {
-    demoForm.addEventListener('submit', (e) => {
+  // ---------- Sending forms ----------
+  // Paste the Google Apps Script web app URL here (the script is tools/google-apps-script.gs) to save every enquiry to a Google Sheet.
+  // While it is empty, forms open the visitor's email app with a message to hello@edubate.in already written.
+  const FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbynKbfuzt_Zzba4m1UwIFsDssDImHYO7AtPeYnog1SocRMzkPqKHvUcGmWF4jbWJ624/exec';
+  const INBOX = 'hello@edubate.in';
+  const escapeHtml = (v) => v.replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
+
+  const postForm = (data, opts = {}) => fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data), ...opts }).then((res) => res.json());
+  const FAILS = {
+    slot_taken: 'That time has just been booked. Please choose another time.',
+    too_many: 'We already have several requests from this email address. Please call +91 93197 06153.',
+  };
+  // Hidden field that people never see; bots fill it in and the script ignores them
+  document.querySelectorAll('#contact-form, #book-demo-form, #org-modal-form').forEach((f) => f.insertAdjacentHTML('beforeend', '<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden" />'));
+
+  async function sendForm({ type, form, errEl, statusEl, subject, rows, sentTitle, sentText }) {
+    const text = rows.filter((r) => r[1]).map(([k, v]) => `${k}: ${v}`).join('\n');
+    const btn = form.querySelector('[type="submit"]');
+    const done = (html) => { form.hidden = true; statusEl.innerHTML = html; statusEl.hidden = false; statusEl.focus(); };
+    if (FORM_ENDPOINT) {
+      btn.disabled = true;
+      try {
+        const out = await postForm({ type, website: form.elements.website.value, ...Object.fromEntries(rows) });
+        if (!out.ok) throw new Error(out.error);
+        done(`<h3>${sentTitle}</h3><p>${sentText}</p><pre>${escapeHtml(text)}</pre>`);
+      } catch (err) {
+        errEl.innerHTML = FAILS[err.message] || `That didn’t go through. Please try again, or write to <a href="mailto:${INBOX}">${INBOX}</a>.`;
+        errEl.classList.remove('hidden');
+      }
+      btn.disabled = false;
+      return;
+    }
+    const mail = `mailto:${INBOX}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
+    done(`<h3>One last step: send the email</h3><p>Your email app should open with these details filled in. Press Send there and it reaches us.</p><pre>${escapeHtml(text)}</pre><p>Nothing opened? <a href="${escapeHtml(mail)}">Open the email again</a>, or copy the details and send them to <a href="mailto:${INBOX}">${INBOX}</a>. You can also call <a href="tel:+919319706153">+91 93197 06153</a>.</p><button type="button" class="btn btn-line" data-copy>Copy details</button>`);
+    statusEl.querySelector('[data-copy]').addEventListener('click', async (e) => {
+      try { await navigator.clipboard.writeText(text); e.target.textContent = 'Copied'; } catch (_) { e.target.textContent = 'Select the text above to copy it'; }
+    });
+    window.location.href = mail;
+  }
+
+  // ---------- Contact form ----------
+  const contactForm = document.getElementById('contact-form');
+  if (contactForm) {
+    const topic = contactForm.elements.topic;
+    const wanted = new URLSearchParams(window.location.search).get('topic');
+    if (wanted && Array.from(topic.options).some((o) => o.value === wanted)) topic.value = wanted;
+    const syncTopic = () => contactForm.querySelectorAll('[data-topic-show]').forEach((el) => { el.hidden = el.dataset.topicShow !== topic.value; });
+    topic.addEventListener('change', syncTopic);
+    window.addEventListener('pageshow', syncTopic);
+    syncTopic();
+    contactForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      if (!validate(demoForm, document.getElementById('demo-form-error'))) return;
-      const st = document.getElementById('demo-form-status');
-      st.textContent = 'Thank you — we’ll be in touch shortly to schedule your walkthrough.';
-      st.classList.remove('hidden');
-      demoForm.reset();
+      const errEl = document.getElementById('contact-form-error');
+      if (!validate(contactForm, errEl)) return;
+      const v = (n) => contactForm.elements[n].value.trim();
+      const topicLabel = topic.selectedOptions[0].textContent;
+      sendForm({
+        type: 'contact', form: contactForm, errEl, statusEl: document.getElementById('contact-form-status'),
+        subject: `Website enquiry: ${topicLabel}`,
+        rows: [['Topic', topicLabel], ['Name', v('name')], ['Email', v('email')], ['Phone', v('phone')], ['Organization', v('organization')], ['Organization type', ORG_LABEL[v('orgType')]], ['Learners', v('learners')], ['Message', v('message')]],
+        sentTitle: 'Message sent', sentText: 'Thank you. We’ll reply by email.',
+      });
     });
   }
+
+  // ---------- Book a demo: calendar and time ----------
+  (function bookDemo() {
+    // Change these to match the team's availability. Dates are YYYY-MM-DD, times are IST.
+    const CLOSED_WEEKDAYS = [0];      // 0 = Sunday
+    const CLOSED_DATES = [];          // holidays, e.g. '2027-01-26'
+    const DAYS_AHEAD = 60;
+    const SLOTS = { from: 10 * 60, to: 18 * 60, every: 30 }; // first slot 10:00 AM, last slot 5:30 PM
+
+    const modal = document.getElementById('book-demo-modal');
+    const form = document.getElementById('book-demo-form');
+    const statusEl = document.getElementById('book-demo-status');
+    const errEl = document.getElementById('book-demo-error');
+    const body = form.querySelector('[data-bk-days]');
+    const label = form.querySelector('[data-bk-month]');
+    const prev = form.querySelector('[data-bk-prev]');
+    const next = form.querySelector('[data-bk-next]');
+    const time = form.elements.time;
+    const DAY = 86400000;
+    const iso = (t) => new Date(t).toISOString().slice(0, 10);
+    const fmt = (t, o) => new Intl.DateTimeFormat('en-IN', { timeZone: 'UTC', ...o }).format(new Date(t));
+    // Days are handled as UTC midnights; "today" is the date in India, whatever the visitor's time zone
+    const today = () => Date.parse(new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()));
+    const isFree = (t) => t > today() && t <= today() + DAYS_AHEAD * DAY && !CLOSED_WEEKDAYS.includes(new Date(t).getUTCDay()) && !CLOSED_DATES.includes(iso(t));
+    let chosen = null; let y; let m;
+
+    function render() {
+      const first = Date.UTC(y, m, 1);
+      const count = new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
+      const lead = (new Date(first).getUTCDay() + 6) % 7; // weeks start on Monday
+      const cells = Array(lead).fill('<td></td>');
+      for (let d = 0; d < count; d += 1) {
+        const t = first + d * DAY;
+        cells.push(`<td><button type="button" class="bk-day" data-day="${t}" aria-label="${fmt(t, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}" aria-pressed="${t === chosen}"${isFree(t) ? '' : ' disabled'}>${d + 1}</button></td>`);
+      }
+      while (cells.length % 7) cells.push('<td></td>');
+      let html = '';
+      for (let k = 0; k < cells.length; k += 7) html += `<tr>${cells.slice(k, k + 7).join('')}</tr>`;
+      body.innerHTML = html;
+      label.textContent = fmt(first, { month: 'long', year: 'numeric' });
+      prev.disabled = first <= today();
+      next.disabled = Date.UTC(y, m + 1, 1) > today() + DAYS_AHEAD * DAY;
+    }
+    function goTo(t) { const d = new Date(t); y = d.getUTCFullYear(); m = d.getUTCMonth(); render(); }
+    const step = (n) => goTo(Date.UTC(y, m + n, 1));
+    prev.addEventListener('click', () => step(-1));
+    next.addEventListener('click', () => step(1));
+
+    function fillTimes() {
+      const keep = time.value;
+      let html = '<option value="">Choose a time</option>';
+      for (let k = SLOTS.from; k < SLOTS.to; k += SLOTS.every) {
+        const h = Math.floor(k / 60);
+        const l = `${h % 12 || 12}:${String(k % 60).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`;
+        html += `<option>${l}</option>`;
+      }
+      time.innerHTML = html; time.disabled = false; time.value = keep;
+    }
+    body.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-day]');
+      if (!b || b.disabled) return;
+      chosen = Number(b.dataset.day);
+      body.querySelectorAll('[data-day]').forEach((d) => d.setAttribute('aria-pressed', String(d === b)));
+      fillTimes();
+    });
+    // Arrow keys move between open days
+    body.addEventListener('keydown', (e) => {
+      const n = { ArrowRight: 1, ArrowLeft: -1, ArrowDown: 7, ArrowUp: -7 }[e.key];
+      const b = e.target.closest('[data-day]');
+      if (!n || !b) return;
+      e.preventDefault();
+      let t = Number(b.dataset.day) + n * DAY;
+      const end = today() + DAYS_AHEAD * DAY;
+      while (t > today() && t <= end && !isFree(t)) t += n * DAY;
+      if (!isFree(t)) return;
+      goTo(t);
+      body.querySelector(`[data-day="${t}"]`).focus();
+    });
+
+    function open(from) {
+      document.querySelectorAll('.modal.open').forEach((x) => closeModal(x)); // never stack pop-ups
+      if (form.hidden) { form.reset(); form.hidden = false; statusEl.hidden = true; chosen = null; time.innerHTML = '<option value="">Choose a date first</option>'; time.disabled = true; }
+      errEl.classList.add('hidden');
+      if (chosen !== null && !isFree(chosen)) chosen = null;
+      let t = chosen; if (t === null) { t = today() + DAY; while (!isFree(t) && t < today() + DAYS_AHEAD * DAY) t += DAY; }
+      goTo(t);
+      // Carry over what we already know: the solution page's type, or what was typed in the contact form
+      const src = from && from.closest('#contact-form');
+      if (src) ['name', 'email', 'phone', 'organization', 'orgType', 'message'].forEach((n) => { if (src.elements[n].value && !form.elements[n].value) form.elements[n].value = src.elements[n].value; });
+      const here = Object.keys(ROUTES).find((k) => window.location.pathname.includes(ROUTES[k]));
+      if (here && !form.elements.orgType.value) form.elements.orgType.value = here;
+      openModal('book-demo-modal');
+    }
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest('[data-book-demo]');
+      if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      open(a);
+    });
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (chosen === null || !time.value) {
+        errEl.textContent = chosen === null ? 'Please choose a date.' : 'Please choose a time.';
+        errEl.classList.remove('hidden');
+        return;
+      }
+      if (!validate(form, errEl)) return;
+      const v = (n) => form.elements[n].value.trim();
+      const day = fmt(chosen, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+      sendForm({
+        type: 'demo', form, errEl, statusEl,
+        subject: `Demo request: ${day}, ${time.value} IST`,
+        rows: [['Date', day], ['Time', `${time.value} IST`], ['Name', v('name')], ['Email', v('email')], ['Phone', v('phone')], ['Organization', v('organization')], ['Organization type', ORG_LABEL[v('orgType')]], ['Would like to see', v('message')]],
+        sentTitle: 'Demo requested', sentText: 'Thank you. We’ll confirm your slot by email.',
+      });
+    });
+  })();
 
   // ---------- Lead modal: only once the visitor scrolls past the comparison table (home, once per session) ----------
   const lead = document.getElementById('org-lead-modal');
@@ -194,7 +401,9 @@
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       if (!validate(form, document.getElementById('org-modal-error'))) return;
-      const type = new FormData(form).get('orgType');
+      const lead = new FormData(form);
+      const type = lead.get('orgType');
+      if (FORM_ENDPOINT) postForm({ type: 'lead', website: lead.get('website'), Name: lead.get('name'), Email: lead.get('email'), Phone: lead.get('phone'), Organization: lead.get('organization'), 'Organization type': ORG_LABEL[type] }, { keepalive: true }).catch(() => {});
       const st = document.getElementById('org-modal-status');
       st.textContent = 'Thanks! Taking you to your Edubate page…';
       st.classList.remove('hidden');

@@ -1,6 +1,6 @@
 # Edubate — full site content
 
-> The complete text of www.edubate.in in Markdown, for AI assistants and search tools. Edubate is a white-labeled SaaS learning platform (LMS) for schools, colleges and universities, coaching institutes, incubators and franchise networks, and corporate training teams. Edubate is an initiative of SNN Eduworld Pvt. Ltd., C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309, India. Contact: hello@edubate.in, +91 93197 06153, +91 93184 97057.
+> The complete text of www.edubate.in in Markdown, for AI assistants and search tools. Edubate is a white-labeled SaaS learning platform (LMS) for schools, colleges and universities, coaching institutes, incubators, and corporate training teams. Edubate is an initiative of SNN Eduworld Pvt. Ltd., C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309, India. Contact: hello@edubate.in, +91 93197 06153, +91 93184 97057.
 
 A shorter map of the site is at https://www.edubate.in/llms.txt. Prices are in INR and exclude 18% GST.
 
@@ -95,19 +95,19 @@ Run batches, 1-to-1 plans and demo webinars, follow every lead to enrolment, and
 
 Explore Coaching →
 
-Incubators & Franchise Networks
+Incubators
 
-#### Consistent quality across every cohort and centre.
+#### Consistent quality across every cohort and programme.
 
-Push one playbook to every cohort or centre. Local moderators run sessions, mentors join when needed, and head office sees it all.
+Push one playbook to every cohort. Moderators run sessions, mentors join when needed, and your programme team sees it all.
 
 - Flexible Live Group: moderator-led, mentor optional
 
 - Central playbooks and rubrics for every cohort
 
-- The same moderation rules enforced across centres
+- The same moderation rules for every cohort
 
-- Head-office analytics with founder and mentor terminology
+- Programme analytics with founder and mentor terminology
 
 Explore Incubators →
 
@@ -187,7 +187,7 @@ Brief → blueprint → lessons, practice and assignments → AI video → human
 
 AI Video Lessons
 
-Narrated, branded videos with in-video checkpoints that record answers; minutes included per plan.
+Narrated, branded videos with in-video checkpoints that record answers.
 
 AI Question Banks & Quizzes
 
@@ -223,8 +223,6 @@ Your logo, favicon, sign-in images and terminology. Sign-in by password, OTP, Wh
 
 WhatsAppGoogle DriveCanvaGoogle Sign-In
 
-Founding 50 offer: the first 50 institutes get AI video built into their plan: 100 min a month on Premium, 250 on Pro, 500 on Max.
-
 Pricing
 
 ### Run your institute on your own learning platform
@@ -250,8 +248,6 @@ Includes
 - 5 teachers
 
 - All 6 class formats (live, webinar, self-paced)
-
-Start free trial
 
 14 days · 30 min AI video · no card needed
 
@@ -279,7 +275,7 @@ Everything in Premium, plus
 
 #### Edubate Max
 
-For multi-centre institutes and franchise networks
+For institutes and incubators with multiple centres
 
 ₹24,999/month+ 18% GST
 
@@ -295,9 +291,7 @@ Everything in Pro, plus
 
 - Up to 10 institutes under one account
 
-- 500 min AI video a month (first 50)
-
-#### Enterprise
+#### Edubate Enterprise
 
 For universities, school groups and government programmes
 
@@ -312,8 +306,6 @@ Everything in Max, plus
 - Custom storage and AI video volume
 
 - SLA and priority infrastructure
-
-Book a sales call
 
 All prices in INR + 18% GST. Yearly billing saves 20%. Free trial on Edubate Premium: 14 days with 30 minutes of AI video, no credit card; phone verified by OTP, one trial per institute.
 
@@ -351,7 +343,7 @@ Teacher only · tutoring, premium plans
 
 Flexible Live Group
 
-Moderator required, teacher optional · franchise centres, clubs, labs
+Moderator required, teacher optional · incubator cohorts, clubs, labs
 
 Live Webinar
 
@@ -493,8 +485,6 @@ URL: https://www.edubate.in/pricing/
 
 > Edubate plans: Premium ₹5,999, Pro ₹12,999 and Max ₹24,999 a month + 18% GST, plus custom Enterprise. Save 20% yearly. Premium has a 14-day free trial.
 
-Founding 50The first 50 institutes get AI video built into their plan: 100 min a month on Premium, 250 on Pro, 500 on Max.
-
 Pricing & plans
 
 ## Run your institute on your own learning platform
@@ -521,13 +511,9 @@ Includes
 
 - All 6 class formats (live, webinar, self-paced)
 
-- 100 min AI video a month (first 50)
-
 - 250 GB video storage
 
 - Your logo and colours
-
-Start free trial
 
 14 days · 30 min AI video · no card needed
 
@@ -553,15 +539,13 @@ Everything in Premium, plus
 
 - Discussion forum and session recordings
 
-- 250 min AI video a month (first 50)
-
 - 1,000 learners, 15 teachers
 
 - 1 TB video storage
 
 #### Edubate Max
 
-For multi-centre institutes and franchise networks
+For institutes and incubators with multiple centres
 
 ₹24,999/month+ 18% GST
 
@@ -577,13 +561,11 @@ Everything in Pro, plus
 
 - Up to 10 institutes under one account
 
-- 500 min AI video a month (first 50)
-
 - 2 TB video storage
 
 - Dedicated success manager
 
-#### Enterprise
+#### Edubate Enterprise
 
 For universities, school groups and government programmes
 
@@ -602,8 +584,6 @@ Everything in Max, plus
 - Onboarding and data migration
 
 - Dedicated account team
-
-Book a sales call
 
 Every plan includes
 
@@ -647,7 +627,6 @@ Compare plans
 | Registration leads + CSV export |  |  |  |  |
 | Certificates | Default | Custom | Custom | Custom |
 | AI |  |  |  |  |
-| AI video minutes / month (first 50 customers) | 100 | 250 | 500 | Custom |
 | AI course builder, quiz generation, assistant |  |  |  |  |
 | Support |  |  |  |  |
 | Support | Email | Priority email + chat | Success manager | Dedicated team + SLA |
@@ -662,10 +641,6 @@ FAQ
 
 Yearly billing saves 20%: you pay 12 months at 80% of the monthly price. Edubate Premium is ₹57,590/year + 18% GST (₹4,799/month), Edubate Pro ₹1,24,790/year + 18% GST (₹10,399/month) and Edubate Max ₹2,39,990/year + 18% GST (₹19,999/month).
 
-**Q:** What is the Founding 50 offer?
-
-The first 50 institutes get AI video built into their plan: 100 minutes a month on Premium, 250 on Pro and 500 on Max.
-
 **Q:** How does the free trial work?
 
 Edubate Premium comes with a 14-day free trial that includes 30 minutes of AI video. No credit card is needed; your phone is verified by OTP, and there is one trial per institute.
@@ -674,13 +649,13 @@ Edubate Premium comes with a 14-day free trial that includes 30 minutes of AI vi
 
 Every plan carries your logo and colours. Full white-label — your own domain and no Edubate branding — starts with Edubate Pro.
 
-**Q:** What does Enterprise include?
+**Q:** What does Edubate Enterprise include?
 
 Everything in Max, plus 5,000+ learners, unlimited institutes, custom storage and AI video volume, an SLA with priority infrastructure, onboarding and data migration, and a dedicated account team — on an annual contract priced to your scale.
 
 **Q:** Are taxes included?
 
-No. All prices are in INR, and 18% GST is added to every plan, including Enterprise.
+No. All prices are in INR, and 18% GST is added to every plan, including Edubate Enterprise.
 
 ---
 
@@ -696,7 +671,7 @@ URL: https://www.edubate.in/solutions/schools/
 
 Classes, homework, notices, admissions and reports in one place at yourschool.edubate.in — with AI that gives teachers their evenings back and moderation parents can trust.
 
-Try the Schools demo portal Book a tailored walkthrough
+Try the Schools demo portal Book a demo
 
 What gets in the way today
 
@@ -780,7 +755,7 @@ URL: https://www.edubate.in/solutions/colleges/
 
 Bring fragmented department tools together with a campus hierarchy, role-based dashboards and rubric-based assessment that stays consistent at scale.
 
-Try the Colleges demo portal Book a tailored walkthrough
+Try the Colleges demo portal Book a demo
 
 What gets in the way today
 
@@ -864,7 +839,7 @@ URL: https://www.edubate.in/solutions/coaching/
 
 A built-in CRM that stops leads going cold, AI that builds notes and test series in days, and every batch format you sell — under your institute’s name.
 
-Try the Coaching demo portal Book a tailored walkthrough
+Try the Coaching demo portal Book a demo
 
 What gets in the way today
 
@@ -937,57 +912,57 @@ Compare all formats →
 
 ---
 
-# LMS for Incubators & Franchise Networks | Edubate
+# LMS for Incubators & Startup Programmes | Edubate
 
 URL: https://www.edubate.in/solutions/incubators/
 
-> Edubate helps incubators and franchise networks push one playbook to every cohort and centre, with local moderators, visiting mentors and a head-office view.
+> Edubate helps incubators push one playbook to every cohort, with moderators running sessions, mentors joining when needed and one view of every programme.
 
-← All organizations Incubators & Franchise Networks
+← All organizations Incubators
 
-## Consistent quality across every cohort and centre.
+## Consistent quality across every cohort and programme.
 
-Push one playbook to every location, let local moderators run sessions while scarce mentors join when needed, and see everything from head office.
+Push one playbook to every cohort, let moderators run sessions while scarce mentors join when needed, and see every programme in one place.
 
-Try the Incubators demo portal Book a tailored walkthrough
+Try the Incubators demo portal Book a demo
 
 What gets in the way today
 
 Uneven quality
 
-Each cohort or centre delivers the programme its own way.
+Each cohort gets a different version of the programme.
 
 Scarce mentors
 
-Experts can’t attend every session at every location.
+Experts can’t attend every session of every cohort.
 
-No head-office view
+No single view
 
-Leadership can’t compare cohorts or centres as they run.
+Programme leads can’t compare cohorts as they run.
 
-Inconsistent local growth
+Scattered applications
 
-Each centre runs its own enquiry and registration process.
+Every intake runs on its own forms and spreadsheets.
 
 How Edubate helps
 
-### Built around how incubators and franchise networks actually work.
+### Built around how incubators actually work.
 
 #### Central playbooks & rubrics
 
-Publish programmes, assignments and rubrics once and push them to every cohort and centre.
+Publish programmes, assignments and rubrics once and push them to every cohort.
 
 #### Flexible Live Group
 
-Local moderators run sessions on schedule; mentors and experts join when they’re most useful.
+Moderators run sessions on schedule; mentors and experts join when they’re most useful.
 
-#### Head-office analytics
+#### Programme analytics
 
 Dashboards across every cohort, plus a daily summary email.
 
 #### Standard registration links
 
-Every centre grows through the same links and windows, so growth is comparable.
+Every intake uses the same links and windows, so cohorts are easy to compare.
 
 #### Consistent evaluation
 
@@ -995,11 +970,11 @@ AI Evaluation scores against your central rubric; mentors review and confirm.
 
 #### Your terminology
 
-Call them founders and mentors, or franchisees and trainers.
+Call them founders and mentors, or startups and experts.
 
 Interactive demo portal
 
-### Try it the way a incubator or franchise network would.
+### Try it the way an incubator would.
 
 Cloned from the real Edubate admin portal, pre-set with founders, mentors and cohorts. Sample data only.
 
@@ -1013,11 +988,11 @@ Compare all formats →
 
 | Format | Best for | Staffing |
 |---|---|---|
-| Flexible Live Group | Franchise centres, labs | Moderator required, teacher optional |
+| Flexible Live Group | Incubator cohorts, labs | Moderator required, teacher optional |
 | Live Webinar | Demos, open days, workshops | Single staff host |
 | Self-Paced Scheduled | Drip programmes, homework | None needed |
 
-### See Edubate set up for your incubator or franchise network — with your name on it.
+### See Edubate set up for your incubator — with your name on it.
 
 ---
 
@@ -1033,7 +1008,7 @@ URL: https://www.edubate.in/solutions/general/
 
 Whether you train employees or teach independently, Edubate replaces the patchwork of apps and lets you scale beyond your live hours.
 
-Try the Corporate & Others demo portal Book a tailored walkthrough
+Try the Corporate & Others demo portal Book a demo
 
 What gets in the way today
 
@@ -1178,11 +1153,9 @@ URL: https://www.edubate.in/contact/
 
 > Book an Edubate demo: hello@edubate.in, +91 93197 06153 or +91 93184 97057. Office: C-26, C Block, Sector 59, Noida. An initiative of SNN Eduworld Pvt. Ltd.
 
-Book a demo · Contact
+## How can we help?
 
-## Let’s set up your portal.
-
-Tell us a little about your organization. We’ll come back with a walkthrough built around your formats, roles and terminology.
+Plans, a free trial, support or a partnership — choose a topic and tell us what you need.
 
 Company
 
@@ -1200,7 +1173,9 @@ Phone
 
 +91 93197 06153 +91 93184 97057
 
-### Request a walkthrough
+### Send us a message
+
+Fields marked * are required.
 
 ---
 
@@ -1442,7 +1417,7 @@ See also: Privacy Policy
 
 ### 1. Introduction
 
-Edubate is an initiative of SNN Eduworld Pvt. Ltd., with its office at C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309 (“Edubate”, “we”, “us”, “our”). Edubate provides a cloud-based, white-labeled Learning Management System (the “Platform” or “Services”) to educational institutions, coaching centres, incubators, franchise networks and independent educators (“Organizations” or “Clients”), and to their authorized staff and learners (“Users” or “Members”).
+Edubate is an initiative of SNN Eduworld Pvt. Ltd., with its office at C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309 (“Edubate”, “we”, “us”, “our”). Edubate provides a cloud-based, white-labeled Learning Management System (the “Platform” or “Services”) to educational institutions, coaching centres, incubators and independent educators (“Organizations” or “Clients”), and to their authorized staff and learners (“Users” or “Members”).
 
 These Terms apply to everyone who visits our website or uses the Platform, including Organizations that subscribe to a plan and Users who access a portal provided by an Organization.
 
@@ -1516,11 +1491,11 @@ Each Organization remains responsible for its own curriculum, teaching staff, co
 
 ### 8. Subscription Plans, Admissions Payments & Taxes
 
-- Organizations subscribe to an Edubate plan — Edubate Premium, Edubate Pro, Edubate Max or Enterprise — billed monthly or yearly as shown on the pricing page or in the Organization’s order form.
+- Organizations subscribe to an Edubate plan — Edubate Premium, Edubate Pro, Edubate Max or Edubate Enterprise — billed monthly or yearly as shown on the pricing page or in the Organization’s order form.
 
 - All prices are in Indian Rupees (INR) and exclude 18% GST, which is charged in addition.
 
-- Each plan includes the learners, teachers, video storage and AI features shown on the pricing page. The Founding 50 AI video allowance applies to the first 50 institutes only. Enterprise is priced on an annual contract.
+- Each plan includes the learners, teachers, video storage and AI features shown on the pricing page. Edubate Enterprise is priced on an annual contract.
 
 - Subscription Fees are payable in advance for each billing period. Unpaid fees may lead to suspension of the Services after notice.
 

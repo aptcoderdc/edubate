@@ -37,7 +37,7 @@ This file provides full context, rules, architecture, and build instructions for
 1. **`features/` (`features/index.html`)**:
    - Eliminate repeated text from `index.html`. Reduce copy length and present capabilities primarily through **pictorial formats, diagrams, generated GIFs, images, and short visual previews**.
 2. **`pricing/` (`pricing/index.html`)**:
-   - Rebuild strictly from **`PRICING_SPEC.md`** (4 plans in one row: **Edubate Premium ₹5,999**, **Edubate Pro ₹12,999**, **Edubate Max ₹24,999**, **Enterprise Custom**; Monthly / Yearly `Save 20%` toggle; `"EVERYTHING IN PREMIUM/PRO/MAX, PLUS"` predecessor bullets; Founding 50 offer banner; `"Every plan includes"` strip; full comparison table; `+ 18% GST` on every price; no payment gateway claims).
+   - Rebuild strictly from **`PRICING_SPEC.md`** (4 plans in one row: **Edubate Premium ₹5,999**, **Edubate Pro ₹12,999**, **Edubate Max ₹24,999**, **Edubate Enterprise Custom**; Monthly / Yearly `Save 20%` toggle; `"EVERYTHING IN PREMIUM/PRO/MAX, PLUS"` predecessor bullets; `"Every plan includes"` strip; full comparison table; `+ 18% GST` on every price; no payment gateway claims).
 3. **`about/` (`about/index.html`)**:
    - Remove repeated content, remove the "Our Ecosystem Partners" ribbon, and remove the "Edubate Admin Dashboard" mockup from `about`.
    - Feature the **official Edubate logo** prominently and craft a fresh, creative story about Edubate & **SNN Eduworld Pvt. Ltd.**

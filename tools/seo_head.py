@@ -103,9 +103,9 @@ PAGES = {
     "solutions/coaching/index.html": ("LMS & Admissions CRM for Coaching Institutes | Edubate",
         "Edubate helps coaching institutes turn enquiries into enrolled students: a built-in CRM, AI-built notes and test series, and every batch format under your name.",
         "WebPage", [("Coaching Institutes", "solutions/coaching/index.html")]),
-    "solutions/incubators/index.html": ("LMS for Incubators & Franchise Networks | Edubate",
-        "Edubate helps incubators and franchise networks push one playbook to every cohort and centre, with local moderators, visiting mentors and a head-office view.",
-        "WebPage", [("Incubators & Franchise Networks", "solutions/incubators/index.html")]),
+    "solutions/incubators/index.html": ("LMS for Incubators & Startup Programmes | Edubate",
+        "Edubate helps incubators push one playbook to every cohort, with moderators running sessions, mentors joining when needed and one view of every programme.",
+        "WebPage", [("Incubators", "solutions/incubators/index.html")]),
     "solutions/general/index.html": ("Corporate Training & L&D Portal | Edubate",
         "Edubate gives corporate L&D teams and independent educators a branded training portal, live in days, replacing scattered apps for calls, files and payments.",
         "WebPage", [("Corporate L&D & Others", "solutions/general/index.html")]),
@@ -122,7 +122,7 @@ PLANS = [  # facts exactly as shown on pricing/index.html (V2)
      "300 active learners; 5 teachers; all 6 class formats (live, webinar, self-paced); 250 GB video storage; your logo and colours; 14-day free trial."),
     ("Edubate Pro", "For growing institutes that want their own brand, domain and admissions", 12999, 124790,
      "Everything in Premium, plus white-label (your domain, no Edubate branding), open registration link for admissions, discussion forum and session recordings, 1,000 learners, 15 teachers, 1 TB video storage."),
-    ("Edubate Max", "For multi-centre institutes and franchise networks", 24999, 239990,
+    ("Edubate Max", "For institutes and incubators with multiple centres", 24999, 239990,
      "Everything in Pro, plus 3,000 learners, 40 teachers, up to 10 institutes under one account, 2 TB video storage and a dedicated success manager."),
 ]
 
@@ -145,7 +145,7 @@ def pricing_nodes():
             })
     return [
         {"@type": "OfferCatalog", "@id": f"{url}#plans", "name": "Edubate plans", "itemListElement": offers,
-         "description": "Prices in INR; 18% GST is added to every plan. Yearly billing saves 20%. Enterprise (universities, school groups and government programmes) is priced on an annual contract."},
+         "description": "Prices in INR; 18% GST is added to every plan. Yearly billing saves 20%. Edubate Enterprise (universities, school groups and government programmes) is priced on an annual contract."},
         {"@type": "FAQPage", "@id": f"{url}#faq", "isPartOf": {"@id": f"{url}#webpage"},
          "mainEntity": [{"@type": "Question", "name": q.rstrip(" +"),
                          "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]},

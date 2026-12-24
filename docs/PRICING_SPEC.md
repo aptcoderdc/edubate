@@ -1,7 +1,6 @@
 # Edubate Pricing Specification (`pricing.html` & Home Pricing Preview)
 
 > **Source**: `Edubate Pricing Premium, Pro, Max.docx` (Dec 5, 2026)
-> **Top Founding Offer Banner**: `Founding 50 offer: the first 50 institutes get AI video built into their plan: 100 min a month on Premium, 250 on Pro, 500 on Max.`
 > **Headline**: `Run your institute on your own learning platform`
 > **Subheadline**: `Live classes, courses, AI course building and video storage in every plan. Go white-label from Pro.`
 
@@ -25,23 +24,23 @@
    - Monthly: **`₹5,999/month + 18% GST`**
    - Yearly: **`₹4,799/month + 18% GST`** *(billed `₹57,590/year + 18% GST`, or `₹5,999/month` billed monthly)*
    - CTA: **`Start free trial`** *(14 days · 30 min AI video · no card needed)*
-   - **INCLUDES**: 300 active learners · 5 teachers · All 6 class formats (live, webinar, self-paced) · 100 min AI video a month (first 50) · 250 GB video storage · Your logo and colours.
+   - **INCLUDES**: 300 active learners · 5 teachers · All 6 class formats (live, webinar, self-paced) · 250 GB video storage · Your logo and colours.
 
 2. **Edubate Pro** *(Most popular)* — *For growing institutes that want their own brand, domain and admissions*
    - Monthly: **`₹12,999/month + 18% GST`**
    - Yearly: **`₹10,399/month + 18% GST`** *(billed `₹1,24,790/year + 18% GST`, or `₹12,999/month` billed monthly)*
    - CTA: **`Book a demo`**
-   - **EVERYTHING IN PREMIUM, PLUS**: White-label: your domain, no Edubate branding · Open registration link for admissions · Discussion forum and session recordings · 250 min AI video a month (first 50) · 1,000 learners, 15 teachers · 1 TB video storage.
+   - **EVERYTHING IN PREMIUM, PLUS**: White-label: your domain, no Edubate branding · Open registration link for admissions · Discussion forum and session recordings · 1,000 learners, 15 teachers · 1 TB video storage.
 
-3. **Edubate Max** — *For multi-centre institutes and franchise networks*
+3. **Edubate Max** — *For institutes and incubators with multiple centres*
    - Monthly: **`₹24,999/month + 18% GST`**
    - Yearly: **`₹19,999/month + 18% GST`** *(billed `₹2,39,990/year + 18% GST`, or `₹24,999/month` billed monthly)*
-   - CTA: **`Talk to sales`**
-   - **EVERYTHING IN PRO, PLUS**: 3,000 learners, 40 teachers · Up to 10 institutes under one account · 500 min AI video a month (first 50) · 2 TB video storage · Dedicated success manager.
+   - CTA: **`Contact sales`**
+   - **EVERYTHING IN PRO, PLUS**: 3,000 learners, 40 teachers · Up to 10 institutes under one account · 2 TB video storage · Dedicated success manager.
 
-4. **Enterprise** — *For universities, school groups and government programmes*
+4. **Edubate Enterprise** — *For universities, school groups and government programmes*
    - Price: **`Custom + 18% GST`** *(annual contract, priced to your scale)*
-   - CTA: **`Book a sales call`**
+   - CTA: **`Contact sales`**
    - **EVERYTHING IN MAX, PLUS**: 5,000+ learners, unlimited institutes · Custom storage and AI video volume · SLA and priority infrastructure · Onboarding and data migration · Dedicated account team.
 
 ---
@@ -81,7 +80,6 @@
 - **Certificates**: `Default` | `Custom` | `Custom` | `Custom`
 
 ### AI
-- **AI video minutes / month (first 50 customers)**: `100` | `250` | `500` | `Custom`
 - **AI course builder, quiz generation, assistant**: `✓` | `✓` | `✓` | `✓`
 
 ### SUPPORT

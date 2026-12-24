@@ -12,7 +12,7 @@
 ## 1. `terms.html` — Terms & Conditions (Edubate)
 - **Effective / Last Updated**: `5 December 2026`
 - **Core Sections to Include (Adapted for Edubate SaaS LMS)**:
-  1. **Introduction**: Edubate (an initiative of **SNN Eduworld Pvt. Ltd.**, office at C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309) provides a cloud-based, white-labeled Learning Management System ("Platform" / "Services") for educational institutions, coaching centres, incubators, franchise networks, and independent educators ("Organizations" / "Clients") and their authorized staff and learners ("Users" / "Members").
+  1. **Introduction**: Edubate (an initiative of **SNN Eduworld Pvt. Ltd.**, office at C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309) provides a cloud-based, white-labeled Learning Management System ("Platform" / "Services") for educational institutions, coaching centres, incubators, and independent educators ("Organizations" / "Clients") and their authorized staff and learners ("Users" / "Members").
   2. **Definitions**: Define *Platform*, *Organization / Client*, *Courses & Classrooms*, *Subscription Fees*, *Client Content*, *Edubate Content*, *Learner / Student*, *Teacher / Faculty / Mentor*, *Taxes (GST)*.
   3. **Terms of Service & Communication Consent**: Binding agreement upon accessing/using the Site or Platform; consent to receive service/onboarding calls and communications from Edubate (SNN Eduworld Pvt. Ltd.) not subject to DND restrictions for requested demos/accounts.
   4. **GDPR Compliance Statement**: Consent clarity, 7-working-day breach notification, Right to Access, Right to be Forgotten, Data Portability, and Privacy by Design / Data Minimization.

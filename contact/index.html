@@ -197,18 +197,18 @@
           </button>
           <div class="org-dropdown-menu glass-strong absolute left-1/2 top-full mt-3 w-[22rem] -translate-x-1/2 rounded-2xl p-2" role="menu" aria-label="Solutions">
             <p class="px-3 pb-1 pt-2 text-[11px] font-bold uppercase tracking-[.14em] text-slate-500">Choose your organization</p>
-            <a href="../solutions/schools/" role="menuitem" data-org-route="school" class="org-item"><span class="ic">K12</span><span><span class="block text-sm font-bold text-ink">Schools (K-12)</span><span class="block text-xs text-slate-500">One safe, branded portal for every grade and section.</span></span></a>
-            <a href="../solutions/colleges/" role="menuitem" data-org-route="college" class="org-item"><span class="ic">UNI</span><span><span class="block text-sm font-bold text-ink">Colleges & Universities</span><span class="block text-xs text-slate-500">Departments, campuses and consistent assessment on one platform.</span></span></a>
-            <a href="../solutions/coaching/" role="menuitem" data-org-route="coaching" class="org-item"><span class="ic">CI</span><span><span class="block text-sm font-bold text-ink">Coaching Institutes</span><span class="block text-xs text-slate-500">Turn enquiries into enrolled, engaged students.</span></span></a>
-            <a href="../solutions/incubators/" role="menuitem" data-org-route="incubator" class="org-item"><span class="ic">INC</span><span><span class="block text-sm font-bold text-ink">Incubators & Franchise Networks</span><span class="block text-xs text-slate-500">Consistent quality across every cohort and centre.</span></span></a>
-            <a href="../solutions/general/" role="menuitem" data-org-route="other" class="org-item"><span class="ic">L&D</span><span><span class="block text-sm font-bold text-ink">Corporate L&D & Others</span><span class="block text-xs text-slate-500">A branded training portal, live in days.</span></span></a>
+            <a href="../solutions/schools/" role="menuitem" data-org-route="school" class="org-item"><span class="ic" aria-hidden="true">🏫</span><span><span class="block text-sm font-bold text-ink">Schools (K-12)</span><span class="block text-xs text-slate-500">One safe, branded portal for every grade and section.</span></span></a>
+            <a href="../solutions/colleges/" role="menuitem" data-org-route="college" class="org-item"><span class="ic" aria-hidden="true">🎓</span><span><span class="block text-sm font-bold text-ink">Colleges & Universities</span><span class="block text-xs text-slate-500">Departments, campuses and consistent assessment on one platform.</span></span></a>
+            <a href="../solutions/coaching/" role="menuitem" data-org-route="coaching" class="org-item"><span class="ic" aria-hidden="true">📚</span><span><span class="block text-sm font-bold text-ink">Coaching Institutes</span><span class="block text-xs text-slate-500">Turn enquiries into enrolled, engaged students.</span></span></a>
+            <a href="../solutions/incubators/" role="menuitem" data-org-route="incubator" class="org-item"><span class="ic" aria-hidden="true">🚀</span><span><span class="block text-sm font-bold text-ink">Incubators</span><span class="block text-xs text-slate-500">Consistent quality across every cohort and programme.</span></span></a>
+            <a href="../solutions/general/" role="menuitem" data-org-route="other" class="org-item"><span class="ic" aria-hidden="true">💼</span><span><span class="block text-sm font-bold text-ink">Corporate L&D & Others</span><span class="block text-xs text-slate-500">A branded training portal, live in days.</span></span></a>
           </div>
         </div>
         <a href="../about/" class="nav-link">About</a>
         <a href="../contact/" class="nav-link" aria-current="page">Contact</a>
     </nav>
     <div class="flex items-center gap-2">
-      <a href="../contact/#book" class="btn btn-sun hidden !py-2.5 sm:inline-flex">Book a Demo</a>
+      <a href="../contact/#book" class="btn btn-sun hidden !py-2.5 sm:inline-flex" data-book-demo>Book a demo</a>
       <button id="mobile-menu-btn" type="button" class="rounded-lg border border-slate-300 p-2 lg:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
         <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-width="2" d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
@@ -226,10 +226,10 @@
         <a href="../solutions/schools/" class="block py-1.5 pl-3 text-sm text-slate-700">Schools (K-12)</a>
             <a href="../solutions/colleges/" class="block py-1.5 pl-3 text-sm text-slate-700">Colleges & Universities</a>
             <a href="../solutions/coaching/" class="block py-1.5 pl-3 text-sm text-slate-700">Coaching Institutes</a>
-            <a href="../solutions/incubators/" class="block py-1.5 pl-3 text-sm text-slate-700">Incubators & Franchise Networks</a>
+            <a href="../solutions/incubators/" class="block py-1.5 pl-3 text-sm text-slate-700">Incubators</a>
             <a href="../solutions/general/" class="block py-1.5 pl-3 text-sm text-slate-700">Corporate L&D & Others</a>
       </div>
-      <a href="../contact/#book" class="btn btn-sun mt-3">Book a Demo</a>
+      <a href="../contact/#book" class="btn btn-sun mt-3" data-book-demo>Book a demo</a>
     </div>
   </div>
 </header>
@@ -237,9 +237,10 @@
 
 <section class="mx-auto grid max-w-site gap-12 px-5 pb-20 pt-14 lg:grid-cols-12 lg:px-8 lg:pt-20">
   <div class="lg:col-span-5">
-    <span class="eyebrow">Book a demo · Contact</span>
-    <h1 class="display mt-5 text-[2.6rem] leading-[1.05] sm:text-6xl">Let’s set up <em>your</em> portal.</h1>
-    <p class="lede mt-6">Tell us a little about your organization. We’ll come back with a walkthrough built around your formats, roles and terminology.</p>
+    <span class="eyebrow">Contact us</span>
+    <h1 class="display mt-5 text-[2.6rem] leading-[1.05] sm:text-6xl lg:text-5xl">How can we <em>help</em>?</h1>
+    <p class="lede mt-6">Plans, a free trial, support or a partnership — choose a topic and tell us what you need.</p>
+    <a href="#book" class="btn btn-sun mt-7" data-book-demo>Book a demo</a>
     <ul class="rule-list mt-10 text-sm">
       <li><p class="font-bold">Company</p><p class="mt-1 text-slate-600"><strong class="text-ink">Edubate</strong> — An initiative of SNN Eduworld Pvt. Ltd.</p></li>
       <li><p class="font-bold">Office</p><address class="mt-1 not-italic text-slate-600">C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309</address></li>
@@ -248,19 +249,23 @@
     </ul>
   </div>
   <div id="book" class="glass scroll-mt-28 rounded-2xl p-7 lg:col-span-7">
-    <h2 class="text-xl font-extrabold">Request a walkthrough</h2>
-    <form id="demo-form" class="mt-6 grid gap-4 sm:grid-cols-2" novalidate>
+    <h2 class="display text-2xl">Send us a message</h2>
+    <p class="mt-1.5 text-sm text-slate-600">Fields marked * are required.</p>
+    <form id="contact-form" class="mt-6 grid gap-4 sm:grid-cols-2" novalidate>
+      <label class="field sm:col-span-2"><span>What is this about? *</span><select class="input" name="topic" required><option value="">Choose a topic</option><option value="sales">Talk to sales: plans and pricing</option><option value="demo">Book a demo</option><option value="trial">Start a free trial</option><option value="support">Product help and support</option><option value="partnership">Partnership</option><option value="other">Something else</option></select></label>
+      <div class="demo-hint sm:col-span-2" data-topic-show="demo" hidden><p>Pick a date and time for your demo on the calendar.</p><button type="button" class="btn btn-sun" data-book-demo>Book a demo</button></div>
       <label class="field"><span>Your name *</span><input class="input" name="name" required autocomplete="name" /></label>
-      <label class="field"><span>Work email *</span><input class="input" type="email" name="email" required autocomplete="email" /></label>
+      <label class="field"><span>Email *</span><input class="input" type="email" name="email" required autocomplete="email" /></label>
       <label class="field"><span>Phone (optional)</span><input class="input" type="tel" name="phone" autocomplete="tel" /></label>
-      <label class="field"><span>Organization type *</span><select class="input" name="orgType" required><option value="school">Schools (K-12)</option><option value="college">Colleges & Universities</option><option value="coaching">Coaching Institutes</option><option value="incubator">Incubators & Franchise Networks</option><option value="other">Corporate L&D & Others</option></select></label>
-      <label class="field sm:col-span-2"><span>Organization name</span><input class="input" name="organization" autocomplete="organization" /></label>
-      <label class="field sm:col-span-2"><span>What would you like to see?</span><textarea class="input" name="message" rows="4" placeholder="e.g. Live batches for 600 students across 3 centres, with online admissions"></textarea></label>
-      <p id="demo-form-error" class="hidden text-sm font-semibold text-red-600 sm:col-span-2" role="alert"></p>
-      <button type="submit" class="btn btn-sun sm:col-span-2">Request walkthrough</button>
-      <p class="form-legal text-xs text-slate-500 sm:col-span-2">We’ll only use these details to arrange your walkthrough. By submitting, you agree to our <a href="../terms/">Terms &amp; Conditions</a> and <a href="../privacy/">Privacy Policy</a>.</p>
+      <label class="field"><span>Organization name *</span><input class="input" name="organization" required autocomplete="organization" /></label>
+      <label class="field"><span>Organization type *</span><select class="input" name="orgType" required><option value="">Choose a type</option><option value="school">Schools (K-12)</option><option value="college">Colleges &amp; Universities</option><option value="coaching">Coaching Institutes</option><option value="incubator">Incubators</option><option value="other">Corporate L&amp;D &amp; Others</option></select></label>
+      <label class="field"><span>Number of learners (optional)</span><select class="input" name="learners"><option value="">Choose a range</option><option>Up to 300</option><option>301 to 1,000</option><option>1,001 to 3,000</option><option>3,001 to 5,000</option><option>More than 5,000</option></select></label>
+      <label class="field sm:col-span-2"><span>Message *</span><textarea class="input" name="message" rows="4" required placeholder="Tell us what you need"></textarea></label>
+      <p id="contact-form-error" class="hidden text-sm font-semibold text-red-600 sm:col-span-2" role="alert"></p>
+      <button type="submit" class="btn btn-sun sm:col-span-2">Send message</button>
+      <p class="form-legal text-xs text-slate-500 sm:col-span-2">We’ll only use these details to reply to you. By submitting, you agree to our <a href="../terms/">Terms &amp; Conditions</a> and <a href="../privacy/">Privacy Policy</a>.</p>
     </form>
-    <p id="demo-form-status" class="mt-4 hidden font-semibold text-sky-700" role="status"></p>
+    <div id="contact-form-status" class="form-done" role="status" tabindex="-1" hidden></div>
   </div>
 </section>
 <section class="mx-auto max-w-site px-5 pb-20 lg:px-8">
@@ -283,7 +288,7 @@
     </div>
     <div class="lg:col-span-3">
       <h3>Solutions</h3>
-      <ul class="space-y-2.5 text-sm"><li><a href="../solutions/schools/">Schools (K-12)</a></li><li><a href="../solutions/colleges/">Colleges & Universities</a></li><li><a href="../solutions/coaching/">Coaching Institutes</a></li><li><a href="../solutions/incubators/">Incubators & Franchise Networks</a></li><li><a href="../solutions/general/">Corporate L&D & Others</a></li></ul>
+      <ul class="space-y-2.5 text-sm"><li><a href="../solutions/schools/">Schools (K-12)</a></li><li><a href="../solutions/colleges/">Colleges & Universities</a></li><li><a href="../solutions/coaching/">Coaching Institutes</a></li><li><a href="../solutions/incubators/">Incubators</a></li><li><a href="../solutions/general/">Corporate L&D & Others</a></li></ul>
     </div>
     <div class="lg:col-span-3">
       <h3>Get in Touch</h3>

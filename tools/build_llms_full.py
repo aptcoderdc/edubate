@@ -96,7 +96,7 @@ class MD(HTMLParser):
             self.buf += d
 
 
-CTAS = {"Book a demo", "Book a Demo", "All features →", "Talk to sales", "Start 14-day free trial", "Book a tailored walkthrough",
+CTAS = {"Book a demo", "Book a Demo", "All features →", "Contact sales", "Start free trial", "Start 14-day free trial", "Book a tailored walkthrough",
         "Contact us", "See full comparison →", "← All organizations", "Get Directions →"}
 
 
@@ -127,7 +127,7 @@ def page_md(path):
 
 header = """# Edubate — full site content
 
-> The complete text of www.edubate.in in Markdown, for AI assistants and search tools. Edubate is a white-labeled SaaS learning platform (LMS) for schools, colleges and universities, coaching institutes, incubators and franchise networks, and corporate training teams. Edubate is an initiative of SNN Eduworld Pvt. Ltd., C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309, India. Contact: hello@edubate.in, +91 93197 06153, +91 93184 97057.
+> The complete text of www.edubate.in in Markdown, for AI assistants and search tools. Edubate is a white-labeled SaaS learning platform (LMS) for schools, colleges and universities, coaching institutes, incubators, and corporate training teams. Edubate is an initiative of SNN Eduworld Pvt. Ltd., C-26, C Block, Sector 59, Noida, Uttar Pradesh 201309, India. Contact: hello@edubate.in, +91 93197 06153, +91 93184 97057.
 
 A shorter map of the site is at https://www.edubate.in/llms.txt. Prices are in INR and exclude 18% GST.
 """

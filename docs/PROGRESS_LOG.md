@@ -135,3 +135,14 @@
 - **Redirect files** for the 11 old `.html` URLs → clean folders (canonical + meta refresh + JS), so Google's known URLs don't 404.
 - **sitemap.xml** rebuilt with clean URLs + 8 portal screenshot image entries; **llms.txt** updated to clean URLs and V2 pricing; **llms-full.txt** regenerated from V2 pages and added to the deploy `cp` line; **site.webmanifest** restored (id/start_url/scope/lang/description).
 - **CLAUDE.md**: added "SEO Essentials — Keep These" section. APTCODER footer line / JSON-LD entry NOT re-added (V2 CLAUDE.md forbids AptCoder) pending confirmation.
+
+## 2026-12-24 — CTAs, booking pop-up, contact form, heading layout
+- Removed the Founding 50 offer everywhere, including the per-plan "AI video minutes (first 50)" lines. The trial's 30 minutes of AI video stays.
+- One demo CTA site-wide: "Book a demo" (`data-book-demo`) opens the booking pop-up built in `script.js`. Max and Edubate Enterprise use "Contact sales" → `contact/?topic=sales#book`.
+- Booking rules (closed weekdays, `CLOSED_DATES`, time slots, 60 days ahead) are constants in `bookDemo()` in `script.js`.
+- Contact form is general, with a topic dropdown. `FORM_ENDPOINT` in `script.js` is empty: until it is set, forms open the visitor's email app addressed to hello@edubate.in.
+- Section headings fit one line on desktop (`one-line` classes in `styles.css`); organization codes (K12, UNI…) replaced with emoji.
+- Added `tools/google-apps-script.gs` (runs inside the Google Sheet): saves demo bookings, enquiries and home pop-up leads, emails the team and the visitor, and refuses a demo slot that is already taken. Goes live once its /exec URL is in `FORM_ENDPOINT`.
+- Franchise networks removed from the site: the segment is now "Incubators" only. Organization name is required in every form, including the home pop-up.
+- Apps Script: team alerts now go to the addresses ticked in the sheet tab "Email settings" (Team, Sales, others); each row records who was emailed. Emails are sent from the Zoho mailbox hello@edubate.in once `zohoConnect` has run; team alerts fall back to Google if Zoho fails.
+- Forms connected: `FORM_ENDPOINT` in `script.js` points to the Apps Script web app; a test booking from the site was saved.
